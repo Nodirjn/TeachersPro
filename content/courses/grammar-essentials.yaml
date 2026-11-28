@@ -1,0 +1,46 @@
+# Free public course: anyone who opens the Mini App can study it.
+# Public courses may use YouTube videos:
+#   video: { provider: youtube, id: <VIDEO_ID>, duration: "8:30" }
+
+slug: grammar-essentials
+title: Grammar Essentials
+subtitle: Free short lessons on the most common grammar topics
+level: A1–B1
+cover_url: /covers/grammar-essentials.svg
+access: public
+sequential: false
+published: true
+position: 2
+
+units:
+  - number: 1
+    title: Tenses
+    lessons:
+      - number: 1
+        title: Present simple vs present continuous
+        activities:
+          - key: quiz
+            kind: quiz
+            title: Quick Quiz
+            questions:
+              - id: q1
+                prompt: Look! It ___.
+                options: [snows, is snowing, snow]
+                answer: 1
+                explanation: Present continuous for actions happening now.
+              - id: q2
+                prompt: Water ___ at 100 °C.
+                options: [boils, is boiling, boil]
+                answer: 0
+                explanation: Present simple for facts.
+      - number: 2
+        title: Past simple
+        activities:
+          - key: quiz
+            kind: quiz
+            title: Quick Quiz
+            questions:
+              - id: q1
+                prompt: I ___ my keys yesterday.
+                options: [lose, lost, losed]
+                answer: 1

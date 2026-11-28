@@ -1,0 +1,97 @@
+# Critical Thinking Gym — 9. Spot the Weak Argument
+# pairs: two arguments, which is stronger, and the weakness of the weaker one.
+# weaknesses: hasty_generalisation, false_dilemma, ad_hominem, appeal_to_popularity,
+# unsupported_assumption, slippery_slope. rewrite: the student improves one weak argument.
+
+activity: weak_argument
+weaknesses:
+  hasty_generalisation: Hasty generalisation — a big conclusion from too few cases.
+  false_dilemma: False dilemma — only two options when more exist.
+  ad_hominem: Ad hominem — attacking the person instead of the idea.
+  appeal_to_popularity: Appeal to popularity — "many people do it, so it's right".
+  unsupported_assumption: Unsupported assumption — a claim with no reason or evidence.
+  slippery_slope: Slippery slope — one step will surely lead to a disaster.
+
+sets:
+  - id: wa-social-media
+    title: Social media
+    topic: Technology
+    grades: [10, 11]
+    level: beginner
+    pairs:
+      - a: Social media is harmful because everyone uses it too much.
+        b: Excessive social media use can hurt concentration because frequent notifications interrupt studying.
+        stronger: b
+        weakness: hasty_generalisation
+        why: A says "everyone" with no evidence; B explains the cause (notifications) and the effect (lost concentration).
+      - a: Either you delete all your apps, or you will fail your exams.
+        b: Limiting app time before exams can give students more time for revision.
+        stronger: b
+        weakness: false_dilemma
+        why: A offers only two extreme options; B suggests a realistic middle way.
+      - a: We should use this learning app because it has five million downloads.
+        b: We should use this learning app because it repeats words at the moment we start to forget them.
+        stronger: b
+        weakness: appeal_to_popularity
+        why: Popularity doesn't prove quality; B explains how the app helps learning.
+    rewrite:
+      weak: Video games are bad because all gamers are lazy.
+      keywords: [game, games, time, sleep, homework, eyes, exercise, hours, because, study]
+      model: Playing video games for many hours on school nights can be harmful because it reduces sleep and time for homework.
+
+  - id: wa-school-rules
+    title: School rules
+    topic: School life
+    grades: [10, 11]
+    level: intermediate
+    pairs:
+      - a: The new homework rule is pointless — the head teacher who made it can't even use a computer.
+        b: The new homework rule may not work because many students have no quiet place to study at home.
+        stronger: b
+        weakness: ad_hominem
+        why: A attacks the head teacher, not the rule; B gives a reason about the rule itself.
+      - a: If we let students use phones at break, next they will use them in every lesson and stop learning completely.
+        b: Using phones at break can reduce face-to-face conversation, so a short no-phone time might help friendships.
+        stronger: b
+        weakness: slippery_slope
+        why: A jumps to an extreme chain of events; B makes a limited, reasonable claim.
+      - a: School uniforms improve discipline.
+        b: School uniforms may improve discipline because students treat school as a formal place, similar to a workplace dress code.
+        stronger: b
+        weakness: unsupported_assumption
+        why: A gives no reason at all; B explains the mechanism.
+    rewrite:
+      weak: If we allow trainers at school, soon nobody will respect the teachers.
+      keywords: [trainers, shoes, comfortable, sport, feet, rule, respect, because, walk, health]
+      model: Allowing trainers could make long school days more comfortable because students walk and stand a lot, and comfort does not reduce respect.
+
+  - id: wa-society
+    title: Society and choices
+    topic: Society
+    grades: [11]
+    level: advanced
+    pairs:
+      - a: Cities with more police officers usually report lower street crime, so extra officers may help reduce crime.
+        b: My neighbourhood has no police and nothing bad happens, so the police are unnecessary.
+        stronger: a
+        weakness: hasty_generalisation
+        why: B builds a big conclusion from one neighbourhood; A uses a pattern across cities and a careful "may".
+      - a: You either support building the new stadium or you don't care about young people.
+        b: The new stadium could help young people stay active, but the same money could also fund several smaller sports grounds.
+        stronger: b
+        weakness: false_dilemma
+        why: A forces two choices; B weighs alternatives.
+      - a: Her plan to recycle more is wrong because she drives an old car.
+        b: Her plan to recycle more may be too expensive for the city because new sorting machines are costly.
+        stronger: b
+        weakness: ad_hominem
+        why: A attacks the person's car, not the plan; B discusses the plan's cost.
+      - a: Millions of people drink energy drinks, so they must be safe.
+        b: Health organisations warn that the high caffeine in energy drinks can be risky for teenagers.
+        stronger: b
+        weakness: appeal_to_popularity
+        why: Popularity doesn't prove safety; B cites expert advice.
+    rewrite:
+      weak: Everyone knows that online friends are never real friends.
+      keywords: [online, friend, friends, meet, trust, support, because, some, may, can, real]
+      model: Online friendships can be weaker than face-to-face ones because people may hide parts of themselves, but some online friends do give real support.

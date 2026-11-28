@@ -1,0 +1,35 @@
+# Daily speaking topics. One topic per day, in order; the list repeats when it ends.
+# Students answer with a voice message in the bot and get instant AI feedback.
+# Editing this file takes effect without a restart.
+
+start_date: 2026-11-09   # day 1 of the rotation (a Monday)
+
+prompts:
+  - title: A memorable trip
+    prompt: Talk about a trip you remember well. Where did you go? Who were you with? What did you like most?
+  - title: My daily routine
+    prompt: Describe a typical weekday for you, from morning to evening. Which part of the day do you enjoy most and why?
+  - title: A person I admire
+    prompt: Who is a person you admire? Describe them and explain what you have learned from them.
+  - title: My favourite food
+    prompt: What is your favourite dish? Describe how it tastes, when you eat it, and how it is made.
+  - title: Weekend plans
+    prompt: What are you going to do this weekend? Talk about your plans and who you will spend time with.
+  - title: My hometown
+    prompt: Describe the town or city where you grew up. What is special about it? Would you like to live there in the future?
+  - title: Learning English
+    prompt: Why are you learning English? What is the most difficult part for you, and how do you practise?
+  - title: A good book or film
+    prompt: Tell me about a book you read or a film you watched recently. What was it about, and would you recommend it?
+  - title: Technology in my life
+    prompt: How do you use your phone and the internet every day? Do you think we spend too much time online?
+  - title: A difficult day
+    prompt: Describe a day when something went wrong. What happened, and how did you solve the problem?
+  - title: My dream job
+    prompt: What is your dream job? Explain why you want to do it and what you need to do to get there.
+  - title: Healthy habits
+    prompt: What do you do to stay healthy? Talk about food, sport and sleep. What would you like to change?
+  - title: A special celebration
+    prompt: Describe a holiday or celebration in your family, for example Navruz or a wedding. What do people do?
+  - title: The future
+    prompt: How do you think your life will be different in five years? Talk about your studies, work and family.

@@ -1,0 +1,462 @@
+# Critical Thinking games ("Think Like a Detective") for grades 10–11.
+# Each case: a short B1 text, then 8 questions — 2 per component:
+#   analyzing → comparing → reasoning → conclusion
+# `answer` is the letter of the correct option (A–D). Answers never leave the server
+# before the student has chosen.
+
+instructions:
+  analyzing: Read carefully and find the key information.
+  comparing: Look at both sides. What is the same? What is different?
+  reasoning: Think about why. Choose the best explanation.
+  conclusion: Decide. Choose the best conclusion or solution.
+
+games:
+  - id: 1
+    title: Smart Shopper
+    emoji: "🛍️"
+    units: "G10: U2 In fashion, U9 Shop till you drop · G11: U1 Going shopping"
+    text: |-
+      Malika needs a warm jacket for winter. It is November and she has $50.
+      Jacket A (online shop "TrendStar"): $25, very fashionable this season, polyester, delivery in 10 days, no returns. Rating 3.1/5 – "Looks great in photos, but the zip broke after a month."
+      Jacket B (local market): $45, classic style, wool, she can take it home today, 1-year guarantee. Rating 4.6/5 – "Warm and strong. I've worn it for three winters."
+    questions:
+      - component: analyzing
+        question: What does Malika need most?
+        options: [A jacket from the internet, The cheapest jacket, A warm jacket for winter, The most fashionable jacket]
+        answer: C
+        explanation: The text says she needs a warm jacket for winter. Price and fashion are less important.
+      - component: analyzing
+        question: Which sentence is an opinion, not a fact?
+        options: [Jacket A costs $25., Jacket B has a 1-year guarantee., Delivery for Jacket A takes 10 days., "\"It's warm and strong.\""]
+        answer: D
+        explanation: "\"Warm and strong\" is what one customer feels. The others can be checked."
+      - component: comparing
+        question: How are the two jackets different?
+        options: [Jacket A is more expensive, Jacket B has better reviews and a guarantee, Only Jacket A arrives today, Jacket A is made of wool]
+        answer: B
+        explanation: B has 4.6/5 and a 1-year guarantee; A has 3.1/5 and no returns.
+      - component: comparing
+        question: What do the two jackets have in common?
+        options: [Both arrive today, Both have a guarantee, Both cost less than $50, Both are made of wool]
+        answer: C
+        explanation: $25 and $45 are both inside Malika's budget.
+      - component: reasoning
+        question: Why is Jacket A a risky choice?
+        options: [It is not fashionable, "It may break, and she can't return it", It is too expensive for her, It has too many good reviews]
+        answer: B
+        explanation: A review says the zip broke, and the shop has no returns.
+      - component: reasoning
+        question: Why is the 1-year guarantee important?
+        options: [It makes delivery faster, It makes the jacket cheaper, "If the jacket breaks, it can be fixed or replaced", It makes the jacket more fashionable]
+        answer: C
+        explanation: A guarantee protects the buyer if something goes wrong.
+      - component: conclusion
+        question: Which jacket should Malika buy?
+        options: [Jacket A – it is cheaper, Neither – she should wait until spring, Jacket A – it is more fashionable, "Jacket B – it is warm, strong and she can wear it today"]
+        answer: D
+        explanation: B matches her real need (warmth, winter now) and is still in her budget.
+      - component: conclusion
+        question: What is the best general lesson?
+        options: [Fashionable things are always good quality, The cheapest product is not always the best value, Never read customer reviews, Always buy things online]
+        answer: B
+        explanation: Paying a bit more for quality can save money later.
+
+  - id: 2
+    title: Fit for Life
+    emoji: "🏃"
+    units: "G10: U4 Champions, U11 A healthy future · G11: U3 Fun and games, U6 Take care of yourself"
+    text: |-
+      Aziz plays football three times a week. He sleeps about 6 hours, drinks cola every day and plays computer games until midnight. He says he feels tired every morning.
+      Dilnoza walks to school (20 minutes each way) and does yoga twice a week. She sleeps 8 hours, drinks water and eats fruit at break. She only feels tired before exams.
+    questions:
+      - component: analyzing
+        question: Which detail best explains why Aziz is tired every morning?
+        options: [He plays football, He walks to school, He goes to bed late and sleeps only 6 hours, He eats fruit at break]
+        answer: C
+        explanation: Late games and short sleep are the main cause of morning tiredness.
+      - component: analyzing
+        question: What kind of exercise does Dilnoza do?
+        options: [Team sports like football, Only exercise before exams, No exercise at all, "Light, everyday exercise like walking and yoga"]
+        answer: D
+        explanation: Walking every day and yoga twice a week are light, regular activities.
+      - component: comparing
+        question: Which sentence is true about both students?
+        options: [Both feel tired every day, Both do some exercise every week, Both sleep 8 hours, Both drink cola]
+        answer: B
+        explanation: Aziz plays football and Dilnoza walks and does yoga.
+      - component: comparing
+        question: What is a big difference between their habits?
+        options: [Dilnoza plays football more often, Aziz sleeps more than Dilnoza, Dilnoza plays more computer games, "Aziz drinks cola, but Dilnoza drinks water"]
+        answer: D
+        explanation: Their drinks are very different; sugar can affect energy.
+      - component: reasoning
+        question: Why does Dilnoza feel tired before exams?
+        options: [She plays football every day, She stops sleeping completely, She probably studies more and feels stressed, She drinks too much cola]
+        answer: C
+        explanation: Exams usually mean more study and stress, which make people tired.
+      - component: reasoning
+        question: Why is sport alone not enough to be healthy?
+        options: [Sport is bad for the body, Football makes people tired, Sleep and food are also important for health, Only yoga is healthy]
+        answer: C
+        explanation: Aziz does sport but is still tired, because of his sleep and diet.
+      - component: conclusion
+        question: What should Aziz change first?
+        options: [Stop playing football, Play computer games in the morning, Drink more cola for energy, Stop games earlier and go to bed earlier]
+        answer: D
+        explanation: Sleep is the clearest problem in his routine.
+      - component: conclusion
+        question: What is the best conclusion?
+        options: ["A healthy life needs a balance of exercise, sleep and good food", People who play football are always tired, Yoga is better than every other sport, Students should not take exams]
+        answer: A
+        explanation: Dilnoza has all three parts of the balance; Aziz has only one.
+
+  - id: 3
+    title: City or Country?
+    emoji: "🏙️"
+    units: "G10: U6 City life · G11: U15 City or country?"
+    text: |-
+      The Karimov family must choose a new home. The parents work in Tashkent city centre. They have two children (8 and 15). Grandmother needs to see a doctor every week.
+      Flat in Tashkent: 10 minutes' walk to school and hospital, metro nearby, $400 a month, noisy street, bad air in winter, small balcony.
+      House in a village: big garden, fresh air, quiet, $150 a month, school 3 km away, a bus every hour, hospital 25 km away.
+    questions:
+      - component: analyzing
+        question: What are the family's most important needs?
+        options: ["Easy access to work, school and a doctor", A cheap home, A big garden, A quiet street]
+        answer: A
+        explanation: Parents work in the centre and grandmother sees a doctor weekly.
+      - component: analyzing
+        question: Which is a disadvantage of the city flat?
+        options: [The school is 3 km away, Noise and bad air, It is far from the hospital, There is no metro]
+        answer: B
+        explanation: The text says noisy street and bad air in winter.
+      - component: comparing
+        question: How much cheaper is the village house per month?
+        options: ["$550", "$250", "$400", "$150"]
+        answer: B
+        explanation: $400 − $150 = $250.
+      - component: comparing
+        question: What is better in the village than in the city?
+        options: [Distance to school, Transport, Distance to the hospital, "Fresh air, quiet and a garden"]
+        answer: D
+        explanation: The village wins on environment, the city wins on access.
+      - component: reasoning
+        question: Why could the village be difficult for the parents?
+        options: [They would spend a lot of time travelling to work, The rent is too high, They don't like gardens, There is too much noise]
+        answer: A
+        explanation: Their jobs are in the city centre and the bus comes only once an hour.
+      - component: reasoning
+        question: Why is the hospital distance so important for this family?
+        options: [The children are often ill, Grandmother needs to see a doctor every week, The parents work in a hospital, Hospitals are noisy]
+        answer: B
+        explanation: A weekly 25 km trip would be very hard for her.
+      - component: conclusion
+        question: Which home is the better choice for now?
+        options: [Neither home is suitable, The village house – it is cheaper, The village house – it has a garden, "The city flat – work, school and hospital are close"]
+        answer: D
+        explanation: Access to work and the doctor matters more than price for this family.
+      - component: conclusion
+        question: Which new fact could change the decision?
+        options: [The village bus becomes red, The parents start working from home, The children get new bikes, The flat gets a bigger balcony]
+        answer: B
+        explanation: If parents don't travel to work, the village becomes much more practical.
+
+  - id: 4
+    title: Going Away
+    emoji: "🚆"
+    units: "G10: U8 Going away · G11: U12 Getting around"
+    text: |-
+      Four students are travelling from Tashkent to Samarkand. They must arrive before 11:00 for a museum tour. Each student has 600,000 so'm.
+      Fast train: 7:30 → 9:40, 250,000 so'm, must be booked online at least 3 days before, only 6 seats left.
+      Bus: 6:00 → 11:00, 90,000 so'm, often 30 minutes late.
+      Shared taxi: about 4 hours, leaves any time, 200,000 so'm per person, the driver drives very fast.
+    questions:
+      - component: analyzing
+        question: What is the most important condition for this trip?
+        options: [They must travel at night, "They must arrive before 11:00", They must spend all their money, They must travel together by taxi]
+        answer: B
+        explanation: "The museum tour starts at 11:00."
+      - component: analyzing
+        question: What is the problem with the train?
+        options: ["It costs more than 600,000 so'm", It is too slow, "It arrives after 11:00", It must be booked early and few seats are left]
+        answer: D
+        explanation: Only 6 seats left and booking 3 days before is required.
+      - component: comparing
+        question: Which option is the fastest?
+        options: [The train, The bus, They all take the same time, The taxi]
+        answer: A
+        explanation: "Train: 2h10m; taxi: about 4h; bus: 5h."
+      - component: comparing
+        question: Compared with the bus, the taxi is…
+        options: [faster but more expensive, slower and cheaper, slower but safer, the same price]
+        answer: A
+        explanation: "Taxi ~4h for 200,000; bus 5h for 90,000."
+      - component: reasoning
+        question: Why is the bus a risky choice?
+        options: [It leaves too late at night, It is too expensive, It has no seats, "It is often late, so they might miss the tour"]
+        answer: D
+        explanation: "Scheduled for 11:00 and often 30 minutes late."
+      - component: reasoning
+        question: Why might a teacher or parent not like the taxi?
+        options: [It is the cheapest option, "The driver drives very fast, which is unsafe", It arrives too early, It must be booked 3 days before]
+        answer: B
+        explanation: Safety is a key part of evaluating travel options.
+      - component: conclusion
+        question: Which option is best?
+        options: [They should not go, "The bus, because it is cheapest", "The taxi, because it leaves any time", "The train, if they book now"]
+        answer: D
+        explanation: "The train is fast, safe, affordable and arrives in time."
+      - component: conclusion
+        question: What should the students do first?
+        options: [Book four train tickets online today, Ask the taxi driver to drive faster, Wait until the day of the trip, Buy bus tickets and hope it's on time]
+        answer: A
+        explanation: "Seats are limited, so booking quickly is the key action."
+
+  - id: 5
+    title: Taste This!
+    emoji: "🍲"
+    units: "G10: U10 Taste this!, U11 A healthy future · G11: U14 Let's cook!"
+    text: |-
+      A school canteen offers two lunches.
+      Lunch A: burger, chips and cola – 1,100 calories, 45 g sugar, 25,000 so'm.
+      Lunch B: soup, bread, salad and an apple – 650 calories, 12 g sugar, 20,000 so'm.
+      Survey: 70% of students choose Lunch A because it is "tasty and fast". After Lunch A, 60% of students say they feel sleepy in afternoon lessons. After Lunch B, only 25% do.
+    questions:
+      - component: analyzing
+        question: What does the survey show about students' choices?
+        options: [Half choose A and half choose B, Most students choose Lunch B, Most students choose Lunch A, Students don't eat lunch]
+        answer: C
+        explanation: 70% choose Lunch A.
+      - component: analyzing
+        question: Why do students choose Lunch A?
+        options: [It is cheaper, Teachers tell them to, They think it is tasty and fast, It is healthier]
+        answer: C
+        explanation: "The survey quotes \"tasty and fast\"."
+      - component: comparing
+        question: How much less sugar does Lunch B have?
+        options: [12 g, 45 g, 33 g, 57 g]
+        answer: C
+        explanation: 45 g − 12 g = 33 g.
+      - component: comparing
+        question: What is the difference in sleepiness after the two lunches?
+        options: ["25% after A, 60% after B", Nobody feels sleepy, "60% after A, but only 25% after B", It is the same for both]
+        answer: C
+        explanation: More than twice as many students feel sleepy after Lunch A.
+      - component: reasoning
+        question: What is a likely reason students feel sleepy after Lunch A?
+        options: [It is a heavy meal with a lot of sugar, It has too much fruit, It is too small, It is too cheap]
+        answer: A
+        explanation: "Heavy, sugary meals can make energy go up and then down."
+      - component: reasoning
+        question: "Which evidence best supports \"Lunch B is better for learning\"?"
+        options: [It has an apple, "It costs 20,000 so'm", Fewer students choose it, Fewer students feel sleepy after it]
+        answer: D
+        explanation: Sleepiness in lessons is directly linked to learning.
+      - component: conclusion
+        question: What is the best idea for the school?
+        options: [Make Lunch B tastier and tell students why it helps, Stop selling all lunches, Make Lunch A even bigger, Ban apples]
+        answer: A
+        explanation: It keeps choice but improves the healthy option.
+      - component: conclusion
+        question: Which conclusion is supported by the information?
+        options: [Food can affect how well students feel in lessons, Cheap food is always healthy, Students never like healthy food, All burgers are dangerous]
+        answer: A
+        explanation: The other options are too strong and not supported.
+
+  - id: 6
+    title: Wild World
+    emoji: "🐆"
+    units: "G10: U12 Incredible wildlife · G11: U4 Extreme weather, U10 Animals in danger"
+    text: |-
+      Snow leopards live high in the mountains of Central Asia, including Uzbekistan. In one national park, scientists counted 20 snow leopards in 2015 and 12 in 2025. Threats: hunters, fewer wild goats (their main food) and warmer winters that change their mountain home.
+      Plan 1: Catch the leopards and keep them in a big zoo.
+      Plan 2: Protect wild goats and pay local people to work as park rangers.
+    questions:
+      - component: analyzing
+        question: How did the number of snow leopards in the park change?
+        options: [It fell by 8, It stayed the same, It grew by 8, It fell by 20]
+        answer: A
+        explanation: "20 in 2015 → 12 in 2025: a fall of 8."
+      - component: analyzing
+        question: Which is NOT a threat in the text?
+        options: [Warmer winters, Fewer wild goats, Too many tourists, Hunters]
+        answer: C
+        explanation: Tourists are not mentioned.
+      - component: comparing
+        question: What is the main difference between the two plans?
+        options: [Plan 2 kills hunters, Both plans use zoos, "Plan 1 takes leopards out of nature; Plan 2 protects their natural home", "Plan 1 is about goats; Plan 2 is about zoos"]
+        answer: C
+        explanation: One moves animals; the other protects their habitat.
+      - component: comparing
+        question: Which plan also helps local people?
+        options: [Both plans equally, Neither plan, Plan 2, Plan 1]
+        answer: C
+        explanation: Plan 2 gives local people jobs as rangers.
+      - component: reasoning
+        question: Why does protecting wild goats help snow leopards?
+        options: [Goats are their main food, Leopards and goats live in zoos, Goats make winters colder, Goats protect leopards from hunters]
+        answer: A
+        explanation: "If there is more food, more leopards can survive."
+      - component: reasoning
+        question: Why could paying local people as rangers reduce hunting?
+        options: [Hunters are paid to hunt, Rangers like hunting more, It makes leopards dangerous, "They earn money by protecting animals, not hunting them"]
+        answer: D
+        explanation: It gives people a reason to protect wildlife.
+      - component: conclusion
+        question: Which plan is better in the long term?
+        options: [Plan 2, Plan 1, Move the leopards to another country, Neither – do nothing]
+        answer: A
+        explanation: "It solves the causes (food, hunting) and keeps leopards wild."
+      - component: conclusion
+        question: What is the best general conclusion?
+        options: ["Snow leopards don't need help", "To save an animal, we must protect its whole environment", Wild goats are dangerous, Zoos are the only way to save animals]
+        answer: B
+        explanation: The leopards' problems come from their environment.
+
+  - id: 7
+    title: Digital Detective
+    emoji: "🔎"
+    units: "G10: U15 Digital life, U16 Amazing science, U20 Seeing is believing · G11: U13 #no filter"
+    text: |-
+      Post A: "BREAKING!!! Scientists say phones will be BANNED in all schools from tomorrow!!! Share before they delete it!" – account created last week, no link, no source.
+      Post B: "Ministry of Education: new rules on phone use in schools will start on 1 September. Read the full document on our official website." – verified official account, with a link and a date.
+    questions:
+      - component: analyzing
+        question: What makes Post A look suspicious?
+        options: ["No source, capital letters, and a very new account", It has a link, It gives a date, It comes from a verified account]
+        answer: A
+        explanation: These are typical signs of unreliable posts.
+      - component: analyzing
+        question: "What is the purpose of \"Share before they delete it!\"?"
+        options: [To make people share quickly without checking, To explain the new rules, To give the source of the news, To ask people to delete the post]
+        answer: A
+        explanation: It creates urgency so readers don't think carefully.
+      - component: comparing
+        question: What is the main difference between the posts?
+        options: [Post A is from the Ministry, Post B uses more capital letters, Post A has more facts, Post B gives an official source and a link]
+        answer: D
+        explanation: Reliability depends on clear sources.
+      - component: comparing
+        question: What do both posts talk about?
+        options: [School holidays, Exam results, New school buildings, Phone rules in schools]
+        answer: D
+        explanation: "Same topic, very different reliability."
+      - component: reasoning
+        question: "Why does fake news often use words like BREAKING and \"!!!\"?"
+        options: [Because official sources use them, To create strong emotions and a feeling of urgency, To make the post shorter, Because the news is always true]
+        answer: B
+        explanation: Strong emotions stop people from checking facts.
+      - component: reasoning
+        question: Why is it useful to check the date of a post?
+        options: [Only fake posts have dates, Dates show how many people liked it, Dates make posts look nicer, Old news can be shared as if it is new]
+        answer: D
+        explanation: "A real story can still mislead if it's old."
+      - component: conclusion
+        question: What should you do when you see Post A?
+        options: [Share it with all your friends, Delete your phone, Believe it because it says scientists, Check an official source before sharing]
+        answer: D
+        explanation: Checking first stops fake news spreading.
+      - component: conclusion
+        question: Which conclusion is best?
+        options: [Posts with links are always true, Verified accounts never make mistakes, All posts on social media are fake, "A post is more reliable when it has a clear, official source"]
+        answer: D
+        explanation: The other options are too extreme.
+
+  - id: 8
+    title: Stars & Screens
+    emoji: "🎬"
+    units: "G10: U14 On screen, U17 Talented · G11: U16 Lights, camera, action!, U18 We love celebs!"
+    text: |-
+      Star A is a singer with 20 million followers. She posts every day about expensive cars and clothes, advertises an energy drink and rarely talks about her music.
+      Star B is an actor with 2 million followers. He posts behind-the-scenes videos, explains how he trained for two years for his last role and raised money for a children's hospital.
+      A survey of teenagers: 65% follow Star A, but when asked "Who is a good role model?", 70% choose Star B.
+    questions:
+      - component: analyzing
+        question: What does the survey show?
+        options: [Everyone follows both stars, "Teens don't like Star B", Star A is the best role model, "More teens follow A, but more see B as a role model"]
+        answer: D
+        explanation: "65% follow A; 70% choose B as a role model."
+      - component: analyzing
+        question: What does Star B mainly post about?
+        options: [His work and his charity, Fashion, Energy drinks, Expensive cars]
+        answer: A
+        explanation: "Behind-the-scenes, training and the hospital fundraiser."
+      - component: comparing
+        question: How many more followers does Star A have?
+        options: [18 million, 2 million, 22 million, 20 million]
+        answer: A
+        explanation: 20M − 2M = 18M.
+      - component: comparing
+        question: How is their content different?
+        options: ["A talks about music; B talks about cars", They post the same things, "A shows lifestyle and adverts; B shows hard work and helping others", B advertises energy drinks]
+        answer: C
+        explanation: Their posts show very different values.
+      - component: reasoning
+        question: Why might teens follow Star A even if she is not a role model?
+        options: [Her posts are exciting and entertaining to watch, She raised money for a hospital, She explains her training, She has fewer followers]
+        answer: A
+        explanation: "People follow for entertainment, not only for values."
+      - component: reasoning
+        question: Why can advertising energy drinks be a problem for a star with young fans?
+        options: [It gives her fewer followers, Fans may copy unhealthy habits, Energy drinks are expensive to film, It is good for their health]
+        answer: B
+        explanation: Young fans often copy the people they admire.
+      - component: conclusion
+        question: Which conclusion is supported?
+        options: [Actors are always better than singers, Teens should not use social media, Being popular and being a good role model are not the same, The star with more followers is always better]
+        answer: C
+        explanation: The survey shows these are two different things.
+      - component: conclusion
+        question: "What should a teen ask before following a celebrity's advice?"
+        options: ["How often do they post?", "Does this person really know about it, and is it good for me?", "How many followers do they have?", "How expensive is their car?"]
+        answer: B
+        explanation: Expertise and personal benefit matter more than fame.
+
+  - id: 9
+    title: Future Plans
+    emoji: "🎓"
+    units: "G10: U18 The world of work · G11: U19 The world of work, U20 Making plans"
+    text: |-
+      Sardor is 17. He loves computers, built a website for his school and has excellent maths grades. His family needs some help with money.
+      Option A: Study IT at a university in Tashkent for 4 years. It costs 15 million so'm a year, but he can get a free grant if his test score is high. IT jobs are growing fast.
+      Option B: Work in his uncle's shop now for 3 million so'm a month. He can start tomorrow, but there are few chances to learn or grow.
+    questions:
+      - component: analyzing
+        question: What are Sardor's main strengths?
+        options: [Sport, Selling in shops, Cooking, Maths and computers]
+        answer: D
+        explanation: "Excellent maths, built a school website."
+      - component: analyzing
+        question: What is the main problem in his choice?
+        options: [His uncle has no shop, "University costs money, but his family needs income now", His maths grades are bad, "He doesn't like computers"]
+        answer: B
+        explanation: Two needs pull in different directions.
+      - component: comparing
+        question: How are the options different in time?
+        options: ["A gives money now; B is for the future", "B gives money now; A gives better chances in the future", Both cost 15 million a year, Both give the same future]
+        answer: B
+        explanation: Short-term vs long-term benefit.
+      - component: comparing
+        question: In which option will Sardor use his skills more?
+        options: [Option A, Option B, Neither, Both equally]
+        answer: A
+        explanation: IT study fits his computer and maths skills.
+      - component: reasoning
+        question: Why could a grant change everything?
+        options: [It makes the course shorter, It removes the cost of university, "It means he doesn't need to study", It makes the shop pay more]
+        answer: B
+        explanation: "Without the cost, the main problem with A disappears."
+      - component: reasoning
+        question: Why could working only in the shop be a problem later?
+        options: [He will earn too much money, "He will have few chances to grow and won't use his skills", He will become too good at maths, Shops will close tomorrow]
+        answer: B
+        explanation: The text says there are few chances to learn or grow.
+      - component: conclusion
+        question: What is the best plan for Sardor?
+        options: [Do nothing for a year, Ask his family to pay 15 million a year, Try for a grant and do part-time website work to help his family, Stop studying and work in the shop forever]
+        answer: C
+        explanation: "It meets both needs: future career and money now."
+      - component: conclusion
+        question: What is the best general conclusion?
+        options: [University is the only path to success, Family needs never matter, Good decisions think about both today and the future, Money now is always more important]
+        answer: C
+        explanation: Balancing short- and long-term needs is the key.

@@ -1,0 +1,514 @@
+{
+  "nav": {
+    "overview": "개요",
+    "inbox": "검토할 항목",
+    "students": "학생",
+    "classes": "반",
+    "gradebook": "성적부",
+    "requests": "요청",
+    "announcements": "공지",
+    "reading": "읽기",
+    "content": "강좌와 단어",
+    "settings": "설정",
+    "history": "기록",
+    "teachers": "선생님",
+    "platform": "플랫폼",
+    "profile": "언어와 메뉴",
+    "practice": "추가 연습",
+    "marathons": "마라톤",
+    "resources": "자료실",
+    "leaderboard": "순위",
+    "billing": "결제",
+    "console": "결제 콘솔",
+    "signOut": "로그아웃",
+    "language": "관리자 언어",
+    "groupSchool": "학원",
+    "groupContent": "콘텐츠",
+    "groupBusiness": "비즈니스",
+    "sections": "섹션 만들기",
+    "leads": "가입 신청",
+    "apps": "섹션",
+    "groupOwner": "플랫폼"
+  },
+  "common": {
+    "save": "저장",
+    "saved": "저장됨 ✓",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "편집",
+    "add": "추가",
+    "create": "만들기",
+    "published": "공개",
+    "draft": "초안",
+    "error": "문제가 생겼어요",
+    "confirmDelete": "삭제할까요? 되돌릴 수 없어요.",
+    "back": "뒤로",
+    "days": "일",
+    "none": "아직 없어요.",
+    "tips": "도움말",
+    "students": "명",
+    "open": "열기"
+  },
+  "profile": {
+    "title": "언어와 메뉴",
+    "sub": "가르치는 언어, 앱의 언어, 학생에게 보이는 메뉴를 정하세요.",
+    "target": "가르치는 언어",
+    "targetHint": "발음 음성과 콘텐츠의 문자를 정해요.",
+    "ui": "학생용 앱 언어",
+    "uiHint": "학생은 앱에서 이 언어들 사이를 바꿀 수 있어요.",
+    "default": "기본 언어",
+    "sections": "홈 화면 메뉴",
+    "sectionsHint": "끈 메뉴는 앱에서 사라져요.",
+    "alwaysOn": "항상 켜짐",
+    "leaderboard": "순위 기간",
+    "week": "주",
+    "month": "월",
+    "all": "전체"
+  },
+  "setup": {
+    "title": "환영합니다! 학원을 설정해요",
+    "sub": "짧은 4단계예요. 나중에 모두 바꿀 수 있어요.",
+    "step1": "이름과 디자인",
+    "step2": "언어",
+    "step3": "메뉴",
+    "step4": "첫 콘텐츠",
+    "next": "다음",
+    "back": "이전",
+    "finish": "완료",
+    "skip": "나중에",
+    "appTitle": "앱 이름",
+    "tagline": "슬로건",
+    "color": "색상",
+    "firstContent": "준비된 템플릿으로 시작하세요 — 내용은 나중에 채워요:",
+    "courseTpl": "강좌 구조",
+    "marathonTpl": "마라톤",
+    "importTpl": "문법책(JSON)을 연습 세트로 가져오기",
+    "created": "만들었어요 ✓",
+    "doneTitle": "학원 준비 완료 🎉",
+    "doneText": "봇 링크로 학생을 초대한 뒤 콘텐츠를 채워 보세요.",
+    "step5": "텔레그램 봇",
+    "botIntro": "학생들은 선생님의 봇으로 앱을 엽니다. 1분이면 됩니다:",
+    "bot1": "텔레그램에서 @BotFather를 열고 /newbot을 보내세요.",
+    "bot2": "이름과 “bot”으로 끝나는 username을 정하세요.",
+    "bot3": "BotFather가 준 토큰을 여기에 붙여넣으세요.",
+    "botConnect": "봇 연결",
+    "botOk": "봇 연결됨: @{{name}}",
+    "botLater": "나중에 “언어와 섹션” 페이지에서도 할 수 있어요."
+  },
+  "billing": {
+    "title": "결제",
+    "sub": "요금제, 결제, 청구서.",
+    "platform": "플랫폼",
+    "platformHint": "학생용 앱과 관리자 패널.",
+    "ai": "AI 추가 기능",
+    "aiHint": "말하기를 AI가 평가해요. 끄면 답변이 선생님께 검토용으로 와요.",
+    "setup": "가입비 (1회)",
+    "setupText": "학원 개설, 관리자 패널, 교육, 첫 달이 포함돼요.",
+    "payNow": "결제하기",
+    "state": {
+      "active": "이용 중",
+      "grace": "결제 지연",
+      "suspended": "일시 중지",
+      "unpaid": "미결제",
+      "off": "꺼짐",
+      "exempt": "무료 (플랫폼 학원)"
+    },
+    "paidUntil": "{{date}}까지 결제됨",
+    "daysLeft": "{{days}}일 남음",
+    "overdue": "{{days}}일 지연 — {{date}}에 중지돼요",
+    "trial": "무료 체험",
+    "buy": "연장",
+    "months": "{{count}}개월",
+    "perMonth": "/ 월",
+    "off10": "−10%",
+    "off20": "−20%",
+    "payCard": "카드로 결제",
+    "cardNumber": "카드 번호",
+    "testCards": "테스트 카드: {{ok}} 결제 성공, {{bad}} 거절.",
+    "pay": "${{amount}} 결제",
+    "transfer": "계좌/카드 이체로 결제했어요",
+    "transferNote": "이체 정보",
+    "transferHint": "날짜, 금액, 카드 끝 4자리 — 운영자가 확인 후 승인해요.",
+    "send": "확인 요청 보내기",
+    "invoices": "청구서",
+    "number": "번호",
+    "product": "상품",
+    "amount": "금액",
+    "status": "상태",
+    "method": "방법",
+    "inv": {
+      "open": "결제 대기",
+      "pending_review": "확인 대기",
+      "paid": "결제 완료",
+      "rejected": "거절됨",
+      "void": "취소됨"
+    },
+    "prod": {
+      "setup": "가입",
+      "platform": "플랫폼",
+      "ai": "AI"
+    },
+    "aiOn": "AI 켜기",
+    "aiOff": "AI 끄기",
+    "exempt": "이 학원은 결제가 필요 없어요.",
+    "fail": {
+      "insufficient_funds": "거절: 잔액 부족",
+      "card_expired": "거절: 카드 만료",
+      "invalid_card": "카드 번호는 16자리여야 해요",
+      "unknown_test_card": "테스트 카드 중 하나를 입력하세요"
+    },
+    "paid": "결제 완료 ✓",
+    "sent": "보냈어요. 운영자가 확인할 거예요."
+  },
+  "console": {
+    "title": "결제 콘솔",
+    "sub": "모든 학원의 요금제, 승인할 이체, 테스트 시계.",
+    "schools": "학원",
+    "pending": "승인할 이체",
+    "noPending": "승인할 항목이 없어요.",
+    "confirm": "승인",
+    "reject": "거절",
+    "reason": "사유 (선택)",
+    "revenue": "매출 (결제 완료)",
+    "extend": "일수 변경",
+    "exempt": "무료",
+    "clock": "테스트 시계",
+    "clockHint": "시간을 앞당겨 알림, 유예 기간, 중지를 확인하세요. 테스트 전용이에요.",
+    "clockNow": "플랫폼 시간: {{date}} ({{days}}일 이동)",
+    "reset": "오늘로 되돌리기",
+    "newSchool": "새 학원 (봇 없이, 테스트용)",
+    "slug": "짧은 ID (예: hangeul)",
+    "name": "학원 이름",
+    "adminId": "선생님 텔레그램 ID",
+    "target": "가르치는 언어",
+    "recent": "최근 결제",
+    "setupPaid": "가입비 결제",
+    "setupUnpaid": "가입비 미결제"
+  },
+  "practice": {
+    "title": "추가 연습",
+    "sub": "학생이 ‘추가 연습’에서 푸는 문제 세트예요. 채점은 서버에서 해요.",
+    "new": "새 세트",
+    "titleField": "제목",
+    "description": "규칙 또는 안내",
+    "skill": "영역",
+    "level": "수준",
+    "group": "묶음 (예: 1단원)",
+    "questions": "문제",
+    "addQuestion": "문제 추가",
+    "type": "유형",
+    "question": "질문",
+    "options": "보기 (한 줄에 하나)",
+    "answer": "정답",
+    "answers": "인정되는 답 (한 줄에 하나)",
+    "sentence": "문장 — 빈칸은 ___ 로 표시",
+    "errorWord": "틀린 단어 (문장과 똑같이)",
+    "fixes": "고칠 보기 (한 줄에 하나, 정답을 맨 위에)",
+    "instruction": "안내",
+    "source": "바꿔 쓸 문장",
+    "words": "올바른 순서의 단어 (한 줄에 하나)",
+    "explanation": "오답 후 보여 줄 설명",
+    "import": "JSON 가져오기",
+    "importHint": "문법책 파일(단원 → 주제 → 연습)을 주제별 세트로 만들어요.",
+    "imported": "세트 {{count}}개를 가져왔어요 ✓",
+    "count": "{{count}}문제",
+    "average": "평균 {{score}}%",
+    "types": {
+      "mcq": "객관식",
+      "gap_fill": "빈칸 채우기",
+      "error_correction": "틀린 곳 고치기",
+      "transformation": "바꿔 쓰기",
+      "word_order": "문장 만들기"
+    },
+    "sheetTitle": "파일을 올리면 나머지는 시스템이 합니다",
+    "sheetText": "Excel 또는 CSV: 한 행에 한 문제. 열: unit, topic, question, options 또는 A/B/C/D, answer, explanation. 열 이름은 우즈벡어, 영어, 러시아어, 한국어, 터키어로 인식됩니다. 문제는 단원 → 주제별 세트로 나뉘고 단원마다 종합 테스트가 추가됩니다.",
+    "sheetTemplate": "예시 파일",
+    "sheetDrop": "파일을 여기로 끌어오거나 클릭하세요",
+    "sheetFound": "단원 {{groups}}개 · 세트 {{sets}}개 · 문제 {{questions}}개",
+    "sheetAi": "AI가 열을 인식함",
+    "sheetSkipped_other": "건너뛴 행 {{count}}개:",
+    "sheetSave": "세트 {{count}}개 저장"
+  },
+  "marathons": {
+    "title": "마라톤",
+    "sub": "N일 챌린지: 학생이 참가하면 하루에 하루씩 열려요.",
+    "new": "빈 마라톤",
+    "fromTemplate": "템플릿으로",
+    "dayPoints": "하루 점수",
+    "prize": "상품",
+    "days": "일차",
+    "addDay": "일차 추가",
+    "dayTitle": "일차 제목",
+    "addTask": "과제 추가",
+    "taskText": "과제",
+    "taskLink": "링크",
+    "taskPractice": "연습 세트",
+    "url": "https://…",
+    "chooseSet": "세트 선택",
+    "participants": "참가자 {{count}}명",
+    "dayN": "{{day}}일차",
+    "kind": "마라톤 종류",
+    "kinds": {
+      "tasks": "매일 과제",
+      "streak": "연속 학습",
+      "points": "포인트 레이스",
+      "collection": "섹션 완주"
+    },
+    "kindText": {
+      "tasks": "직접 쓴 과제가 하루씩 열립니다.",
+      "streak": "N일 연속 아무 연습이나 — 앱이 셉니다.",
+      "points": "기간 안에 포인트를 가장 많이 모은 사람이 우승.",
+      "collection": "기간 안에 섹션 단어를 외우는 레이스."
+    },
+    "streakDays": "연속 일수",
+    "length": "기간 (일)",
+    "start": "시작일",
+    "collection": "섹션"
+  },
+  "resources": {
+    "title": "자료실",
+    "sub": "학생을 위한 링크, 영상, 파일, 메모.",
+    "new": "자료 추가",
+    "kind": "유형",
+    "url": "링크 (https://…)",
+    "body": "내용",
+    "tag": "태그 (예: 문법)",
+    "kinds": {
+      "link": "링크",
+      "video": "영상",
+      "audio": "오디오",
+      "pdf": "PDF",
+      "note": "메모"
+    }
+  },
+  "leaderboard": {
+    "title": "순위",
+    "sub": "점수: 수업 10, 활동 2, 연습 세트 최대 20, 마라톤 하루 10.",
+    "empty": "아직 점수가 없어요."
+  },
+  "builder": {
+    "title": "섹션 만들기",
+    "sub": "어떤 언어로든 나만의 섹션을 만드세요: 단어 길, 단원별 게임, 형태 표, 외부 활동. 학생 화면은 Laylo와 같습니다.",
+    "pickEngine": "1. 섹션 종류 선택",
+    "yours": "내 섹션",
+    "none": "아직 섹션이 없어요 — 위에서 종류를 고르세요.",
+    "example": "예시",
+    "kinds": {
+      "word_path": {
+        "title": "단어 길 (일차)",
+        "text": "매일 새 단어; 하루를 끝내면 다음 날이 열립니다."
+      },
+      "word_units": {
+        "title": "단어 게임 (단원)",
+        "text": "교재 단원별 단어와 5가지 게임."
+      },
+      "forms": {
+        "title": "형태 표",
+        "text": "불규칙 동사처럼: 열 이름을 직접 정합니다."
+      },
+      "embed": {
+        "title": "외부 활동",
+        "text": "H5P, Wordwall, Quizlet, YouTube — 링크로 앱 안에서."
+      }
+    },
+    "placements": {
+      "practice": "Extra Practice",
+      "games": "게임",
+      "both": "Extra Practice와 게임",
+      "course": "강좌 안에서만"
+    },
+    "rows_other": "{{count}}행",
+    "learners_other": "학생 {{count}}명",
+    "confirmDelete": "“{{title}}”와 학생 결과를 삭제할까요?",
+    "titleField": "이름 (예: 한국어 1000)",
+    "subtitleField": "짧은 설명 (카드에 표시)",
+    "descriptionField": "설명 (섹션 페이지)",
+    "icon": "아이콘",
+    "color": "색상",
+    "where": "표시 위치",
+    "placement": "위치",
+    "course": "강좌에 연결",
+    "noCourse": "연결 안 함",
+    "courseHint": "연결하면 강좌 페이지의 “강좌 자료”에도 나옵니다. “강좌 안에서만”은 수강생에게만 보입니다.",
+    "url": "활동 링크",
+    "urlHint": "임베드(iframe) 링크를 넣으세요. 열리지 않으면 학생이 브라우저에서 엽니다.",
+    "games": "게임",
+    "gameNames": {
+      "flashcards": "플래시카드",
+      "quiz": "퀴즈",
+      "reverse": "거꾸로 퀴즈",
+      "match": "짝 맞추기",
+      "typing": "받아쓰기"
+    },
+    "formNames": "열(형태) 이름",
+    "formNamesHint": "예: 기본형 · 현재 · 과거 · 미래 (가다 · 가요 · 갔어요 · 갈 거예요).",
+    "addColumn": "열",
+    "perDay": "하루 단어 수",
+    "battle": "이 단어로 Battle 가능",
+    "saveAndAdd": "저장하고 단어 추가",
+    "back": "목록으로",
+    "preview": "학생 화면 미리보기",
+    "content": "2. 내용",
+    "contentHint": "열: {{columns}}. 필수: {{required}}. Excel/CSV 업로드, 표에서 붙여넣기 또는 직접 입력.",
+    "upload": "Excel / CSV 업로드",
+    "template": "예시 파일",
+    "pasteHint": "Excel이나 Google Sheets에서 행을 복사해 여기에 붙여넣으세요 (Ctrl+V)",
+    "uploaded": "저장됨: {{count}}행",
+    "addRow": "행 추가",
+    "saveRows": "{{count}}행 저장",
+    "columns": {
+      "day": "일차",
+      "unit": "단원",
+      "group": "그룹",
+      "term": "단어",
+      "translation": "번역",
+      "transcription": "발음",
+      "example": "예문",
+      "example_translation": "예문 번역"
+    },
+    "fromVocab": {
+      "title": "단어는 이제 “섹션 만들기”에서",
+      "text": "어떤 언어든: 일차별 단어, 단원 게임, 형태 표 — 강좌에 연결도 가능."
+    }
+  },
+  "leads": {
+    "title": "가입 신청",
+    "sub": "/start에서 가입한 사람과 자동으로 열린 학교.",
+    "none": "아직 없어요.",
+    "who": "이름",
+    "organisation": "기관",
+    "students": "학생 수",
+    "contact": "연락처",
+    "result": "결과",
+    "when": "일시",
+    "created": "학교 #{{id}} 개설",
+    "audience": {
+      "tutor": "개인 강사",
+      "center": "학원",
+      "university": "대학교"
+    }
+  },
+  "apps": {
+    "title": "섹션",
+    "sub": "학생이 보는 앱 그대로입니다. 섹션을 눌러 채우세요.",
+    "off": "꺼짐",
+    "toggle": "섹션 켜기 / 끄기",
+    "soon": "곧 출시",
+    "extraSub": "학생이 Extra Practice를 열면 이 6가지 기술이 보입니다. 기술을 눌러 내용을 추가하세요.",
+    "tiles": {
+      "courses": {
+        "title": "내 강좌",
+        "text": "강좌, 단원, 수업, 영상"
+      },
+      "extra_practice": {
+        "title": "Extra Practice",
+        "text": "어휘, 문법, 읽기…"
+      },
+      "daily_task": {
+        "title": "Daily Task",
+        "text": "매일 말하기 주제"
+      },
+      "marathons": {
+        "title": "마라톤",
+        "text": "과제, 연속 학습, 레이스"
+      },
+      "games": {
+        "title": "게임",
+        "text": "단원 게임과 Battle"
+      },
+      "progress": {
+        "title": "진도",
+        "text": "성적부: 학생별"
+      },
+      "leaderboard": {
+        "title": "순위",
+        "text": "포인트와 우승자"
+      },
+      "resources": {
+        "title": "자료",
+        "text": "링크, 영상, PDF, 오디오"
+      }
+    },
+    "skills": {
+      "vocabulary": {
+        "title": "Vocabulary",
+        "text": "단어 섹션 (Excel)"
+      },
+      "grammar": {
+        "title": "Grammar",
+        "text": "문제 세트 (Excel)"
+      },
+      "reading": {
+        "title": "Reading",
+        "text": "책 (PDF)과 과제"
+      },
+      "listening": {
+        "title": "Listening",
+        "text": "듣기 연습"
+      },
+      "speaking": {
+        "title": "Speaking",
+        "text": "Daily Task 주제"
+      },
+      "writing": {
+        "title": "Writing",
+        "text": "쓰기 과제"
+      }
+    },
+    "count": {
+      "sections_other": "섹션 {{count}}개",
+      "sets_other": "세트 {{count}}개",
+      "books_other": "책 {{count}}권",
+      "daily": "Daily Task"
+    },
+    "pageSub": {
+      "courses": "강좌, 단원, 수업, 영상.",
+      "topics": "매일, 레벨별(A2–C1) 주제. 비워 둔 날은 AI가 씁니다."
+    }
+  },
+  "vocab": {
+    "title": "Vocabulary",
+    "sub": "어휘 유형을 만드세요 (예: Beginner 1000, Enterprise 3). 각각 CSV 하나만 올리면 단원과 게임이 자동으로 만들어집니다.",
+    "new": "새 어휘 유형",
+    "name": "이름 (예: Enterprise 3)",
+    "line": "짧은 설명 (선택)",
+    "create": "만들고 CSV 올리기",
+    "empty": "아직 CSV 없음",
+    "perDay": "하루 단어 수",
+    "unitsLine": "단어 {{words}}개 · 단원 {{units}}개",
+    "pathLine": "단어 {{words}}개 · {{days}}일",
+    "kinds": {
+      "word_units": {
+        "title": "단원별 게임",
+        "text": "Enterprise 3처럼: 모든 단원 열림, 단원마다 게임 4개"
+      },
+      "word_path": {
+        "title": "하루 단어 길",
+        "text": "Beginner 1000처럼: 매일 새 단어"
+      }
+    },
+    "uploadTitle": "CSV 올리기",
+    "drop": "CSV를 여기에 끌어오거나 클릭",
+    "replace": "새 CSV 올리기 (기존 것을 바꿈, 학생 진도는 유지)",
+    "reading": "읽는 중…",
+    "uploaded": "완료: 단어 {{words}}개, 단원 {{units}}개.",
+    "formatTitle": "CSV에 들어갈 내용",
+    "cols": {
+      "unit": "단원 번호 (1, 2, 3…). 빈칸은 위 단원을 이어감; 열이 없으면 20개씩 자동",
+      "day": "일차 번호. 열이 없으면 하루 단어 수대로 자동",
+      "word": "배울 단어 ({{lang}}) — 필수",
+      "translation": "번역 (학생 언어)",
+      "definition": "정의 — 번역이 없을 때 사용 (둘 중 하나는 필수)",
+      "example": "예문 하나; 단어가 들어 있으면 “빈칸 채우기” 문제가 만들어짐"
+    },
+    "formatNote": "첫 행은 열 이름입니다 (영어, 우즈벡어, 러시아어, 한국어, 터키어). Excel (.xlsx)도 됩니다.",
+    "template": "예시 파일 받기",
+    "result": "단원 {{units}}개 · 단어 {{words}}개",
+    "unit": "{{n}}단원",
+    "day": "{{n}}일차",
+    "words_other": "단어 {{count}}개",
+    "gamesNote": "각 단원에서 학생은 플래시카드 + 퀴즈, 빈칸 채우기, 짝 맞추기, 철자 스프린트와 두 방향을 봅니다.",
+    "hide": "숨기기",
+    "show": "학생에게 보이기"
+  }
+}

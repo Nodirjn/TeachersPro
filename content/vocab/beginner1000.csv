@@ -1,0 +1,1001 @@
+unit,english,uzbek,pos,definition,example,topic,gap,gap_wrong
+1,hello,salom,,,"Hello, my name is Ali.",Greetings & phrases,"___, my name is Ali.",nice to meet you|fine|thanks
+1,hi,salom,,,Hi! How are you?,Greetings & phrases,___! How are you?,maybe|see you|happy birthday
+1,goodbye,xayr,,,"Goodbye, see you tomorrow.",Greetings & phrases,"___, see you tomorrow.",thank you|congratulations|fine
+1,bye,xayr,,,"Bye, Mum!",Greetings & phrases,"___, Mum!",see you|goodbye|hello
+1,please,iltimos,,,"Can I have some water, please?",Greetings & phrases,"Can I have some water, ___?",fine|no|goodbye
+1,thank you,rahmat,,,Thank you for your help.,Greetings & phrases,___ for your help.,of course|no|sorry
+1,thanks,rahmat,,,Thanks for the gift!,Greetings & phrases,___ for the gift!,good morning|bye|yes
+1,sorry,kechirasiz,,,"I'm sorry, I'm late.",Greetings & phrases,"I'm ___, I'm late.",good afternoon|goodbye|good night
+1,excuse me,kechirasiz (murojaat),,,"Excuse me, where is the bank?",Greetings & phrases,"___, where is the bank?",thanks|hi|sorry
+1,yes,ha,,,"Yes, I like tea.",Greetings & phrases,"___, I like tea.",welcome|good evening|see you
+2,no,yo‘q,,,"No, I don't have a car.",Greetings & phrases,"___, I don't have a car.",fine|congratulations|of course
+2,okay,"mayli, xo‘p",,,"Okay, let's go.",Greetings & phrases,"___, let's go.",good afternoon|nice to meet you|hello
+2,welcome,xush kelibsiz,,,Welcome to our school!,Greetings & phrases,___ to our school!,good morning|fine|sorry
+2,good morning,xayrli tong,,,"Good morning, teacher!",Greetings & phrases,"___, teacher!",excuse me|maybe|thank you
+2,good afternoon,xayrli kun,,,"Good afternoon, everyone.",Greetings & phrases,"___, everyone.",congratulations|hi|good evening
+2,good evening,xayrli kech,,,"Good evening! Come in, please.",Greetings & phrases,"___! Come in, please.",hi|please|sorry
+2,good night,xayrli tun,,,"Good night, sleep well.",Greetings & phrases,"___, sleep well.",happy birthday|thanks|good afternoon
+2,see you,ko‘rishguncha,,,See you on Monday!,Greetings & phrases,___ on Monday!,excuse me|good evening|thanks
+2,how are you,qalaysiz,,,"Hi Sara, how are you?",Greetings & phrases,"Hi Sara, ___?",thank you|nice to meet you|sorry
+2,fine,yaxshi,,,"I'm fine, thank you.",Greetings & phrases,"I'm ___, thank you.",of course|good morning|yes
+3,nice to meet you,tanishganimdan xursandman,,,I'm Tom. Nice to meet you.,Greetings & phrases,I'm Tom. ___.,excuse me|congratulations|happy birthday
+3,congratulations,tabriklayman,,,Congratulations on your new job!,Greetings & phrases,___ on your new job!,bye|fine|good morning
+3,happy birthday,tug‘ilgan kuning bilan,,,"Happy birthday, Aziz!",Greetings & phrases,"___, Aziz!",good afternoon|how are you|goodbye
+3,of course,albatta,,,Of course you can use my pen.,Greetings & phrases,___ you can use my pen.,good afternoon|bye|goodbye
+3,maybe,balki,,,Maybe it will rain today.,Greetings & phrases,___ it will rain today.,yes|happy birthday|good afternoon
+3,zero,nol,,,My phone number starts with zero.,Numbers,My phone number starts with ___.,fifteen|seventy|ninety
+3,one,bir,,,I have one brother.,Numbers,I have ___ brother.,ninety|half|twenty
+3,two,ikki,,,She has two cats.,Numbers,She has ___ cats.,six|fifteen|ninety
+3,three,uch,,,There are three chairs in the room.,Numbers,There are ___ chairs in the room.,eighty|five|first
+3,four,to‘rt,,,We have four lessons today.,Numbers,We have ___ lessons today.,eighteen|nineteen|eighty
+4,five,besh,,,I wake up at five o'clock.,Numbers,I wake up at ___ o'clock.,six|twelve|fifty
+4,six,olti,,,My son is six years old.,Numbers,My son is ___ years old.,two|hundred|eleven
+4,seven,yetti,,,There are seven days in a week.,Numbers,There are ___ days in a week.,thirty|seventy|ten
+4,eight,sakkiz,,,The shop opens at eight.,Numbers,The shop opens at ___.,seventy|fifth|fourth
+4,nine,to‘qqiz,,,I go to bed at nine.,Numbers,I go to bed at ___.,ten|first|one
+4,ten,o‘n,,,I have ten fingers.,Numbers,I have ___ fingers.,million|two|three
+4,eleven,o‘n bir,,,My sister is eleven.,Numbers,My sister is ___.,nine|hundred|fourteen
+4,twelve,o‘n ikki,,,There are twelve months in a year.,Numbers,There are ___ months in a year.,ninety|nine|sixteen
+4,thirteen,o‘n uch,,,He is thirteen years old.,Numbers,He is ___ years old.,thirty|fifth|zero
+4,fourteen,o‘n to‘rt,,,We have fourteen students in our class.,Numbers,We have ___ students in our class.,seventeen|forty|thousand
+5,fifteen,o‘n besh,,,The bus comes in fifteen minutes.,Numbers,The bus comes in ___ minutes.,eighty|thousand|pair
+5,sixteen,o‘n olti,,,My cousin is sixteen.,Numbers,My cousin is ___.,number|million|thirty
+5,seventeen,o‘n yetti,,,There are seventeen books on the shelf.,Numbers,There are ___ books on the shelf.,ten|pair|seventy
+5,eighteen,o‘n sakkiz,,,She is eighteen today.,Numbers,She is ___ today.,thousand|four|million
+5,nineteen,o‘n to‘qqiz,,,I was nineteen in 2020.,Numbers,I was ___ in 2020.,eighteen|thirty|second
+5,twenty,yigirma,,,This bag costs twenty dollars.,Numbers,This bag costs ___ dollars.,five|ten|third
+5,thirty,o‘ttiz,,,My father is thirty-five.,Numbers,My father is ___-five.,three|eighty|ten
+5,forty,qirq,,,There are forty people at the party.,Numbers,There are ___ people at the party.,thirteen|number|eighteen
+5,fifty,ellik,,,I walk fifty minutes every day.,Numbers,I walk ___ minutes every day.,eighteen|three|last
+5,sixty,oltmish,,,There are sixty minutes in an hour.,Numbers,There are ___ minutes in an hour.,first|eleven|pair
+6,seventy,yetmish,,,My grandfather is seventy.,Numbers,My grandfather is ___.,first|four|one
+6,eighty,sakson,,,My grandmother is eighty years old.,Numbers,My grandmother is ___ years old.,last|thousand|sixty
+6,ninety,to‘qson,,,The test has ninety questions.,Numbers,The test has ___ questions.,seven|six|eighteen
+6,hundred,yuz,,,There are a hundred students in our school.,Numbers,There are a ___ students in our school.,eighty|thirteen|zero
+6,thousand,ming,,,This phone costs a thousand dollars.,Numbers,This phone costs a ___ dollars.,fifth|nine|four
+6,million,million,,,Tashkent has about three million people.,Numbers,Tashkent has about three ___ people.,seventy|sixty|eight
+6,first,birinchi,,,January is the first month.,Numbers,January is the ___ month.,seventeen|five|seven
+6,second,ikkinchi,,,My office is on the second floor.,Numbers,My office is on the ___ floor.,number|last|nine
+6,third,uchinchi,,,This is my third English lesson.,Numbers,This is my ___ English lesson.,fifty|twenty|eighty
+6,fourth,to‘rtinchi,,,Thursday is the fourth day of the week.,Numbers,Thursday is the ___ day of the week.,twenty|thirteen|four
+7,fifth,beshinchi,,,He is in the fifth class.,Numbers,He is in the ___ class.,thousand|five|six
+7,last,oxirgi,,,December is the last month of the year.,Numbers,December is the ___ month of the year.,fifty|fifteen|sixteen
+7,half,yarim,,,I eat half an apple.,Numbers,I eat ___ an apple.,second|sixty|pair
+7,number,"raqam, son",,,What is your phone number?,Numbers,What is your phone ___?,six|eighty|ninety
+7,pair,juft,,,I need a new pair of shoes.,Numbers,I need a new ___ of shoes.,fifth|twenty|one
+7,time,vaqt,,,What time is it?,Time,What ___ is it?,night|clock|day
+7,hour,soat (60 daqiqa),,,The lesson is one hour long.,Time,The lesson is one ___ long.,yesterday|tomorrow|late
+7,minute,daqiqa,,,"Wait a minute, please.",Time,"Wait a ___, please.",ago|time|evening
+7,second (time),soniya,,,"Wait one second, please.",Time,"Wait one ___, please.",today|past|calendar
+7,clock,soat (devor soati),,,The clock on the wall is slow.,Time,The ___ on the wall is slow.,watch|month|day
+8,watch,qo‘l soati,,,My watch is new.,Time,My ___ is new.,calendar|weekend|day
+8,o'clock,soat (aniq vaqt),,,It's three o'clock.,Time,It's three ___.,date|night|week
+8,quarter,chorak,,,It's a quarter past ten.,Time,It's a ___ past ten.,calendar|holiday|year
+8,day,kun,,,I work every day.,Time,I work every ___.,noon|year|late
+8,night,tun,,,I sleep at night.,Time,I sleep at ___.,noon|quarter|year
+8,morning,ertalab,,,I drink tea in the morning.,Time,I drink tea in the ___.,day|tomorrow|soon
+8,afternoon,tushdan keyin,,,I play football in the afternoon.,Time,I play football in the ___.,time|age|minute
+8,evening,kechqurun,,,We watch TV in the evening.,Time,We watch TV in the ___.,holiday|birthday|morning
+8,midnight,yarim tun,,,I go to bed at midnight.,Time,I go to bed at ___.,birthday|now|past
+8,noon,tush payti,,,We have lunch at noon.,Time,We have lunch at ___.,afternoon|o'clock|clock
+9,today,bugun,,,Today is Monday.,Time,___ is Monday.,moment|time|late
+9,tomorrow,ertaga,,,See you tomorrow!,Time,See you ___!,minute|morning|afternoon
+9,yesterday,kecha,,,I was at home yesterday.,Time,I was at home ___.,date|minute|early
+9,week,hafta,,,I go to the gym three times a week.,Time,I go to the gym three times a ___.,clock|age|night
+9,weekend,dam olish kunlari,,,What do you do at the weekend?,Time,What do you do at the ___?,soon|midnight|then
+9,month,oy,,,My birthday is next month.,Time,My birthday is next ___.,then|birthday|night
+9,year,yil,,,I started English this year.,Time,I started English this ___.,time|o'clock|morning
+9,date,sana,,,What's the date today?,Time,What's the ___ today?,evening|yesterday|night
+9,calendar,taqvim,,,Look at the calendar on the wall.,Time,Look at the ___ on the wall.,late|date|weekend
+9,birthday,tug‘ilgan kun,,,My birthday is in May.,Time,My ___ is in May.,month|midnight|weekend
+10,holiday,"bayram, ta‘til",,,Navruz is a big holiday in Uzbekistan.,Time,Navruz is a big ___ in Uzbekistan.,then|now|week
+10,now,hozir,,,I'm busy now.,Time,I'm busy ___.,clock|holiday|today
+10,then,"keyin, o‘shanda",,,"First I eat breakfast, then I go to work.",Time,"First I eat breakfast, ___ I go to work.",day|second|today
+10,soon,tez orada,,,The bus will come soon.,Time,The bus will come ___.,early|minute|second
+10,early,erta,,,I get up early.,Time,I get up ___.,afternoon|late|o'clock
+10,late,kech,,,Don't be late for the lesson.,Time,Don't be ___ for the lesson.,moment|today|midnight
+10,ago,oldin,,,I came here two years ago.,Time,I came here two years ___.,past|month|date
+10,past,o‘tmish,,,Don't think about the past.,Time,Don't think about the ___.,now|month|calendar
+10,future,kelajak,,,I want to be a doctor in the future.,Time,I want to be a doctor in the ___.,holiday|month|morning
+10,moment,lahza,,,"Just a moment, please.",Time,"Just a ___, please.",calendar|date|weekend
+11,age,yosh,,,What is your age?,Time,What is your ___?,watch|date|clock
+11,Monday,dushanba,,,I have English on Monday.,"Days, months & seasons",I have English on ___.,Wednesday|July|Thursday
+11,Tuesday,seshanba,,,We play football on Tuesday.,"Days, months & seasons",We play football on ___.,September|Monday|Wednesday
+11,Wednesday,chorshanba,,,Today is Wednesday.,"Days, months & seasons",Today is ___.,June|Sunday|April
+11,Thursday,payshanba,,,The test is on Thursday.,"Days, months & seasons",The test is on ___.,Friday|March|January
+11,Friday,juma,,,I go to the mosque on Friday.,"Days, months & seasons",I go to the mosque on ___.,Thursday|season|October
+11,Saturday,shanba,,,I visit my grandmother on Saturday.,"Days, months & seasons",I visit my grandmother on ___.,winter|spring|March
+11,Sunday,yakshanba,,,I relax on Sunday.,"Days, months & seasons",I relax on ___.,winter|August|Friday
+11,January,yanvar,,,It's very cold in January.,"Days, months & seasons",It's very cold in ___.,Sunday|Monday|June
+11,February,fevral,,,February is a short month.,"Days, months & seasons",___ is a short month.,May|winter|July
+12,March,mart,,,Navruz is in March.,"Days, months & seasons",Navruz is in ___.,June|July|October
+12,April,aprel,,,It often rains in April.,"Days, months & seasons",It often rains in ___.,autumn|Thursday|October
+12,May,may,,,My birthday is in May.,"Days, months & seasons",My birthday is in ___.,summer|March|January
+12,June,iyun,,,School finishes in June.,"Days, months & seasons",School finishes in ___.,July|autumn|October
+12,July,iyul,,,It's very hot in July.,"Days, months & seasons",It's very hot in ___.,Sunday|December|autumn
+12,August,avgust,,,We go to the mountains in August.,"Days, months & seasons",We go to the mountains in ___.,spring|March|February
+12,September,sentabr,,,School starts in September.,"Days, months & seasons",School starts in ___.,Saturday|March|Thursday
+12,October,oktabr,,,October is in autumn.,"Days, months & seasons",___ is in autumn.,February|June|July
+12,November,noyabr,,,It's November now.,"Days, months & seasons",It's ___ now.,summer|Wednesday|Friday
+12,December,dekabr,,,It snows in December.,"Days, months & seasons",It snows in ___.,February|autumn|October
+13,spring,bahor,,,Flowers grow in spring.,"Days, months & seasons",Flowers grow in ___.,winter|Monday|December
+13,summer,yoz,,,I swim in summer.,"Days, months & seasons",I swim in ___.,winter|March|Thursday
+13,autumn,kuz,,,Leaves are yellow in autumn.,"Days, months & seasons",Leaves are yellow in ___.,Friday|winter|Monday
+13,winter,qish,,,It's cold in winter.,"Days, months & seasons",It's cold in ___.,March|June|Tuesday
+13,season,fasl,,,My favourite season is spring.,"Days, months & seasons",My favourite ___ is spring.,Sunday|August|Saturday
+13,family,oila,,,I have a big family.,Family & people,I have a big ___.,neighbour|baby|grandfather
+13,mother,ona,,,My mother is a teacher.,Family & people,My ___ is a teacher.,wedding|daughter|name
+13,father,ota,,,My father works in a bank.,Family & people,My ___ works in a bank.,wedding|neighbour|person
+13,mum,oyi,,,"Mum, where are my keys?",Family & people,"___, where are my keys?",woman|uncle|daughter
+13,dad,dada,,,My dad cooks plov on Sunday.,Family & people,My ___ cooks plov on Sunday.,sister|men|people
+14,parents,ota-ona,,,My parents live in Samarkand.,Family & people,My ___ live in Samarkand.,grandson|cousin|teenager
+14,brother,"aka, uka",,,My brother is older than me.,Family & people,My ___ is older than me.,husband|adult|woman
+14,sister,"opa, singil",,,My sister is a student.,Family & people,My ___ is a student.,grandfather|daughter|parents
+14,son,o‘g‘il,,,Their son is five.,Family & people,Their ___ is five.,father|people|grandson
+14,daughter,qiz (farzand),,,She has one daughter.,Family & people,She has one ___.,men|family|uncle
+14,child,bola,,,He is a happy child.,Family & people,He is a happy ___.,children|people|grandmother
+14,children,bolalar,,,The children are in the park.,Family & people,The ___ are in the park.,surname|girl|woman
+14,baby,chaqaloq,,,The baby is sleeping.,Family & people,The ___ is sleeping.,adult|mother|people
+14,grandmother,buvi,,,My grandmother makes good bread.,Family & people,My ___ makes good bread.,aunt|husband|surname
+14,grandfather,bobo,,,My grandfather is very kind.,Family & people,My ___ is very kind.,mother|friend|baby
+15,grandparents,bobo-buvi,,,I visit my grandparents every week.,Family & people,I visit my ___ every week.,mother|wedding|daughter
+15,grandson,nevara (o‘g‘il),,,He is her only grandson.,Family & people,He is her only ___.,person|child|guest
+15,granddaughter,nevara (qiz),,,Her granddaughter is three.,Family & people,Her ___ is three.,women|wife|uncle
+15,aunt,"xola, amma",,,My aunt lives in Bukhara.,Family & people,My ___ lives in Bukhara.,daughter|brother|boy
+15,uncle,"amaki, tog‘a",,,My uncle has a big car.,Family & people,My ___ has a big car.,guest|woman|dad
+15,cousin,"amakivachcha, xolavachcha",,,My cousin is my best friend.,Family & people,My ___ is my best friend.,baby|friend|woman
+15,husband,er,,,Her husband is a doctor.,Family & people,Her ___ is a doctor.,surname|cousin|mum
+15,wife,xotin,,,His wife is from Fergana.,Family & people,His ___ is from Fergana.,girl|mum|adult
+15,wedding,to‘y,,,We are going to a wedding on Sunday.,Family & people,We are going to a ___ on Sunday.,child|sister|children
+15,man,erkak,,,That man is my teacher.,Family & people,That ___ is my teacher.,boy|husband|teenager
+16,woman,ayol,,,The woman in the red dress is my aunt.,Family & people,The ___ in the red dress is my aunt.,children|dad|sister
+16,men,erkaklar,,,Two men are at the door.,Family & people,Two ___ are at the door.,grandfather|man|surname
+16,women,ayollar,,,Many women work in this office.,Family & people,Many ___ work in this office.,teenager|grandson|adult
+16,boy,o‘g‘il bola,,,The boy is playing football.,Family & people,The ___ is playing football.,aunt|grandparents|women
+16,girl,qiz bola,,,The girl has long hair.,Family & people,The ___ has long hair.,wife|friend|wedding
+16,person,inson,,,She is a nice person.,Family & people,She is a nice ___.,wife|mum|man
+16,people,odamlar,,,There are many people in the market.,Family & people,There are many ___ in the market.,aunt|wedding|grandparents
+16,friend,do‘st,,,Ali is my friend.,Family & people,Ali is my ___.,parents|women|men
+16,neighbour,qo‘shni,,,Our neighbour has a big dog.,Family & people,Our ___ has a big dog.,men|aunt|women
+16,guest,mehmon,,,We have a guest tonight.,Family & people,We have a ___ tonight.,wedding|cousin|women
+17,teenager,o‘smir,,,My son is a teenager now.,Family & people,My son is a ___ now.,brother|neighbour|mum
+17,adult,katta yoshli,,,The ticket is $5 for an adult.,Family & people,The ticket is $5 for an ___.,baby|family|guest
+17,name,ism,,,What's your name?,Family & people,What's your ___?,men|uncle|teenager
+17,surname,familiya,,,My surname is Karimov.,Family & people,My ___ is Karimov.,children|guest|cousin
+17,body,tana,,,Exercise is good for your body.,Body,Exercise is good for your ___.,hair|hand|bone
+17,head,bosh,,,I have a pain in my head.,Body,I have a pain in my ___.,leg|eye|heart
+17,face,yuz,,,Wash your face.,Body,Wash your ___.,bone|skin|shoulder
+17,hair,soch,,,She has black hair.,Body,She has black ___.,arm|stomach|face
+17,eye,ko‘z,,,I have a pain in my eye.,Body,I have a pain in my ___.,blood|foot|stomach
+17,ear,quloq,,,My ear hurts.,Body,My ___ hurts.,body|tooth|teeth
+18,nose,burun,,,My nose is cold.,Body,My ___ is cold.,neck|stomach|feet
+18,mouth,og‘iz,,,"Open your mouth, please.",Body,"Open your ___, please.",blood|head|arm
+18,lip,lab,,,I have a cut on my lip.,Body,I have a cut on my ___.,bone|face|tooth
+18,tooth,tish,,,My tooth hurts.,Body,My ___ hurts.,neck|finger|shoulder
+18,teeth,tishlar,,,Brush your teeth every day.,Body,Brush your ___ every day.,tongue|arm|back
+18,tongue,til (a‘zo),,,Don't show your tongue!,Body,Don't show your ___!,beard|foot|teeth
+18,neck,bo‘yin,,,The giraffe has a long neck.,Body,The giraffe has a long ___.,feet|lip|finger
+18,shoulder,yelka,,,My shoulder hurts.,Body,My ___ hurts.,hair|leg|skin
+18,arm,qo‘l (yelkadan),,,He broke his arm.,Body,He broke his ___.,finger|beard|lip
+18,hand,qo‘l (kaft),,,"Raise your hand, please.",Body,"Raise your ___, please.",nose|back|head
+19,finger,barmoq,,,I cut my finger.,Body,I cut my ___.,shoulder|head|foot
+19,leg,oyoq,,,My leg is tired.,Body,My ___ is tired.,knee|beard|body
+19,foot,oyoq (panja),,,I hurt my foot.,Body,I hurt my ___.,shoulder|tooth|face
+19,feet,oyoqlar,,,My feet are cold.,Body,My ___ are cold.,foot|head|nose
+19,knee,tizza,,,He fell and hurt his knee.,Body,He fell and hurt his ___.,tooth|bone|mouth
+19,back,"orqa, bel",,,My back hurts.,Body,My ___ hurts.,arm|blood|tooth
+19,stomach,"qorin, oshqozon",,,I have a pain in my stomach.,Body,I have a pain in my ___.,hair|teeth|leg
+19,heart,yurak,,,Your heart is in your chest.,Body,Your ___ is in your chest.,foot|nose|finger
+19,blood,qon,,,Blood is red.,Body,___ is red.,foot|heart|tongue
+19,skin,teri,,,Her skin is soft.,Body,Her ___ is soft.,tongue|hand|eye
+20,bone,suyak,,,The dog has a bone.,Body,The dog has a ___.,head|hand|mouth
+20,beard,soqol,,,My grandfather has a white beard.,Body,My grandfather has a white ___.,foot|skin|feet
+20,health,sog‘liq,,,Sport is good for your health.,Health,Sport is good for your ___.,fever|doctor|cold
+20,healthy,sog‘lom,,,Fruit is healthy food.,Health,Fruit is ___ food.,nurse|hospital|headache
+20,ill,kasal,,,I'm ill today.,Health,I'm ___ today.,toothache|pain|accident
+20,sick,kasal,,,My son is sick at home.,Health,My son is ___ at home.,hurt|cold|headache
+20,doctor,shifokor,,,I need to see a doctor.,Health,I need to see a ___.,pharmacy|headache|medicine
+20,nurse,hamshira,,,The nurse is very kind.,Health,The ___ is very kind.,pharmacy|cough|health
+20,hospital,kasalxona,,,My uncle is in hospital.,Health,My uncle is in ___.,nurse|cough|doctor
+20,medicine,dori,,,Take this medicine twice a day.,Health,Take this ___ twice a day.,pain|hospital|sick
+21,pharmacy,dorixona,,,Is there a pharmacy near here?,Health,Is there a ___ near here?,fever|healthy|tired
+21,pain,og‘riq,,,I have a pain in my back.,Health,I have a ___ in my back.,healthy|ill|headache
+21,headache,bosh og‘rig‘i,,,I have a headache.,Health,I have a ___.,healthy|doctor|tired
+21,toothache,tish og‘rig‘i,,,He has a toothache.,Health,He has a ___.,healthy|pharmacy|cold
+21,cold (illness),shamollash,,,I have a cold.,Health,I have a ___.,hospital|headache|hurt
+21,fever,isitma,,,The baby has a fever.,Health,The baby has a ___.,pain|health|cough
+21,cough,yo‘tal,,,She has a bad cough.,Health,She has a bad ___.,pain|toothache|doctor
+21,tired,charchagan,,,I'm very tired after work.,Health,I'm very ___ after work.,pharmacy|pain|ill
+21,hurt,"og‘rimoq, jarohatlamoq",,,Did you hurt your leg?,Health,Did you ___ your leg?,tired|sick|pain
+21,accident,baxtsiz hodisa,,,There was an accident on the road.,Health,There was an ___ on the road.,tired|headache|cough
+22,colour,rang,,,What colour is your car?,Colours,What ___ is your car?,light|orange|red
+22,red,qizil,,,I like red apples.,Colours,I like ___ apples.,white|grey|green
+22,blue,ko‘k,,,The sky is blue.,Colours,The sky is ___.,dark|brown|white
+22,green,yashil,,,Grass is green.,Colours,Grass is ___.,light|grey|pink
+22,yellow,sariq,,,Bananas are yellow.,Colours,Bananas are ___.,white|brown|light
+22,black,qora,,,My cat is black.,Colours,My cat is ___.,white|colour|pink
+22,white,oq,,,Snow is white.,Colours,Snow is ___.,light|brown|orange
+22,brown,jigarrang,,,He has brown eyes.,Colours,He has ___ eyes.,red|light|colour
+22,orange (colour),to‘q sariq,,,She has an orange dress.,Colours,She has an ___ dress.,light|white|dark
+22,pink,pushti,,,My daughter likes pink.,Colours,My daughter likes ___.,green|white|blue
+23,purple,binafsharang,,,This flower is purple.,Colours,This flower is ___.,yellow|light|red
+23,grey,kulrang,,,The sky is grey today.,Colours,The sky is ___ today.,brown|pink|yellow
+23,dark,"to‘q, qorong‘i",,,It's dark outside.,Colours,It's ___ outside.,red|pink|grey
+23,light,"och, yorug‘",,,The room is light and big.,Colours,The room is ___ and big.,white|green|colour
+23,big,katta,,,They have a big house.,Adjectives,They have a ___ house.,old|special|pretty
+23,small,kichik,,,My flat is small.,Adjectives,My flat is ___.,new|worst|strong
+23,large,yirik,,,I want a large pizza.,Adjectives,I want a ___ pizza.,heavy|cheap|big
+23,little,kichkina,,,We have a little garden.,Adjectives,We have a ___ garden.,best|deep|rich
+23,long,uzun,,,She has long hair.,Adjectives,She has ___ hair.,nice|great|soft
+23,short,"qisqa, past bo‘yli",,,My brother is short.,Adjectives,My brother is ___.,large|difficult|quiet
+24,tall,baland bo‘yli,,,My father is tall.,Adjectives,My father is ___.,narrow|noisy|kind
+24,high,baland,,,The mountain is very high.,Adjectives,The mountain is very ___.,lovely|fast|'false
+24,low,past,,,The table is low.,Adjectives,The table is ___.,weak|clever|free
+24,old,"qari, eski",,,My grandfather is old.,Adjectives,My grandfather is ___.,'true|modern|lovely
+24,new,yangi,,,I have a new phone.,Adjectives,I have a ___ phone.,thin|narrow|interesting
+24,young,yosh,,,My mother is young.,Adjectives,My mother is ___.,easy|cold|funny
+24,good,yaxshi,,,This is a good book.,Adjectives,This is a ___ book.,modern|easy|important
+24,bad,yomon,,,The weather is bad today.,Adjectives,The weather is ___ today.,modern|wonderful|small
+24,better,yaxshiroq,,,This film is better than that one.,Adjectives,This film is ___ than that one.,great|worse|heavy
+24,best,eng yaxshi,,,She is my best friend.,Adjectives,She is my ___ friend.,hard|special|dry
+25,worse,yomonroq,,,My English is worse than yours.,Adjectives,My English is ___ than yours.,heavy|favourite|quiet
+25,worst,eng yomon,,,It was the worst day of my life.,Adjectives,It was the ___ day of my life.,little|delicious|hot
+25,hot,issiq,,,It's hot in summer.,Adjectives,It's ___ in summer.,handsome|popular|dry
+25,cold,sovuq,,,The water is cold.,Adjectives,The water is ___.,soft|clever|large
+25,warm,iliq,,,It's warm today.,Adjectives,It's ___ today.,fat|'true|big
+25,cool,salqin,,,It's cool in the evening.,Adjectives,It's ___ in the evening.,short|free|dangerous
+25,fast,tez,,,The train is fast.,Adjectives,The train is ___.,great|cheap|open
+25,slow,sekin,,,The old bus is slow.,Adjectives,The old bus is ___.,friendly|popular|modern
+25,easy,oson,,,English is easy!,Adjectives,English is ___!,weak|closed|cool
+25,difficult,qiyin,,,This test is difficult.,Adjectives,This test is ___.,tall|narrow|real
+26,hard,"qattiq, qiyin",,,The bed is too hard.,Adjectives,The bed is too ___.,deep|pretty|quiet
+26,soft,yumshoq,,,The pillow is soft.,Adjectives,The pillow is ___.,nice|fast|lovely
+26,clean,toza,,,My room is clean.,Adjectives,My room is ___.,strong|great|busy
+26,dirty,iflos,,,Your shoes are dirty.,Adjectives,Your shoes are ___.,cool|hard|salty
+26,cheap,arzon,,,Bread is cheap here.,Adjectives,Bread is ___ here.,warm|fat|wide
+26,expensive,qimmat,,,This car is very expensive.,Adjectives,This car is very ___.,empty|different|modern
+26,rich,boy,,,He is a rich man.,Adjectives,He is a ___ man.,pretty|lazy|expensive
+26,poor,kambag‘al,,,They are poor but happy.,Adjectives,They are ___ but happy.,hot|better|young
+26,beautiful,chiroyli,,,Samarkand is a beautiful city.,Adjectives,Samarkand is a ___ city.,funny|worst|noisy
+26,pretty,go‘zal,,,She is a pretty girl.,Adjectives,She is a ___ girl.,safe|high|worse
+27,ugly,xunuk,,,That building is ugly.,Adjectives,That building is ___.,right|wonderful|closed
+27,handsome,kelishgan,,,He is very handsome.,Adjectives,He is very ___.,tall|narrow|little
+27,nice,yoqimli,,,Your teacher is nice.,Adjectives,Your teacher is ___.,polite|old|lovely
+27,lovely,"ajoyib, yoqimli",,,What a lovely day!,Adjectives,What a ___ day!,slow|thin|soft
+27,great,"zo‘r, buyuk",,,That's a great idea!,Adjectives,That's a ___ idea!,fast|important|difficult
+27,wonderful,ajoyib,,,We had a wonderful holiday.,Adjectives,We had a ___ holiday.,high|long|big
+27,interesting,qiziqarli,,,This book is interesting.,Adjectives,This book is ___.,'true|short|lovely
+27,boring,zerikarli,,,The film was boring.,Adjectives,The film was ___.,near|sweet|ugly
+27,funny,kulgili,,,My uncle is very funny.,Adjectives,My uncle is very ___.,'false|famous|large
+27,strong,kuchli,,,My brother is strong.,Adjectives,My brother is ___.,pretty|same|'false
+28,weak,zaif,,,I feel weak today.,Adjectives,I feel ___ today.,friendly|little|closed
+28,heavy,og‘ir,,,This bag is heavy.,Adjectives,This bag is ___.,low|warm|short
+28,fat,semiz,,,Our cat is fat.,Adjectives,Our cat is ___.,best|worse|loud
+28,thin,ozg‘in,,,She is tall and thin.,Adjectives,She is tall and ___.,great|salty|worse
+28,full,to‘la,,,The bus is full.,Adjectives,The bus is ___.,cheap|quiet|short
+28,empty,bo‘sh,,,The fridge is empty.,Adjectives,The fridge is ___.,wonderful|great|friendly
+28,open,ochiq,,,The shop is open.,Adjectives,The shop is ___.,strong|worst|'false
+28,closed,yopiq,,,The bank is closed on Sunday.,Adjectives,The bank is ___ on Sunday.,nice|dangerous|high
+28,right,"to‘g‘ri, o‘ng",,,Your answer is right.,Adjectives,Your answer is ___.,busy|open|delicious
+28,wrong,noto‘g‘ri,,,"Sorry, wrong number.",Adjectives,"Sorry, ___ number.",best|nice|warm
+29,'true,rost,,,Is it true?,Adjectives,Is it ___?,different|bad|right
+29,'false,yolg‘on,,,That answer is false.,Adjectives,That answer is ___.,handsome|deep|high
+29,same,bir xil,,,We are in the same class.,Adjectives,We are in the ___ class.,ready|wonderful|ugly
+29,different,har xil,,,We are very different.,Adjectives,We are very ___.,hot|clean|young
+29,important,muhim,,,English is important for my job.,Adjectives,English is ___ for my job.,easy|salty|clean
+29,famous,mashhur,,,He is a famous singer.,Adjectives,He is a ___ singer.,good|large|best
+29,favourite,sevimli,,,My favourite colour is blue.,Adjectives,My ___ colour is blue.,big|same|sweet
+29,free,"bo‘sh, bepul",,,Are you free tonight?,Adjectives,Are you ___ tonight?,clean|young|wide
+29,busy,band,,,I'm busy today.,Adjectives,I'm ___ today.,worst|short|near
+29,quiet,tinch,,,The library is quiet.,Adjectives,The library is ___.,hot|bad|safe
+30,loud,baland (ovoz),,,The music is too loud.,Adjectives,The music is too ___.,fat|nice|clever
+30,noisy,shovqinli,,,Our street is noisy.,Adjectives,Our street is ___.,clever|important|weak
+30,safe,xavfsiz,,,This city is safe.,Adjectives,This city is ___.,lovely|little|warm
+30,dangerous,xavfli,,,Snakes are dangerous.,Adjectives,Snakes are ___.,heavy|small|handsome
+30,ready,tayyor,,,Dinner is ready!,Adjectives,Dinner is ___!,loud|safe|delicious
+30,possible,mumkin,,,Is it possible?,Adjectives,Is it ___?,bad|fat|soft
+30,real,haqiqiy,,,Is this a real diamond?,Adjectives,Is this a ___ diamond?,clever|different|fast
+30,special,maxsus,,,Today is a special day.,Adjectives,Today is a ___ day.,lazy|safe|possible
+30,popular,"mashhur, ommabop",,,Football is popular in Uzbekistan.,Adjectives,Football is ___ in Uzbekistan.,different|warm|weak
+30,modern,zamonaviy,,,They live in a modern flat.,Adjectives,They live in a ___ flat.,low|bad|pretty
+31,wet,ho‘l,,,My hair is wet.,Adjectives,My hair is ___.,big|long|funny
+31,dry,quruq,,,The clothes are dry now.,Adjectives,The clothes are ___ now.,short|handsome|cold
+31,sweet,shirin,,,This melon is very sweet.,Adjectives,This melon is very ___.,short|funny|wet
+31,salty,sho‘r,,,The soup is too salty.,Adjectives,The soup is too ___.,small|special|delicious
+31,delicious,mazali,,,Your plov is delicious!,Adjectives,Your plov is ___!,hard|soft|important
+31,near,yaqin,,,The school is near my house.,Adjectives,The school is ___ my house.,kind|noisy|worse
+31,far,uzoq,,,The airport is far from here.,Adjectives,The airport is ___ from here.,best|pretty|fat
+31,wide,keng,,,This is a wide street.,Adjectives,This is a ___ street.,deep|free|weak
+31,narrow,tor,,,The road is narrow.,Adjectives,The road is ___.,polite|right|good
+31,deep,chuqur,,,The lake is deep.,Adjectives,The lake is ___.,weak|real|lovely
+32,kind,mehribon,,,My teacher is very kind.,Adjectives,My teacher is very ___.,noisy|warm|thin
+32,friendly,do‘stona,,,People here are friendly.,Adjectives,People here are ___.,short|safe|heavy
+32,clever,aqlli,,,She is a clever student.,Adjectives,She is a ___ student.,heavy|worse|slow
+32,lazy,dangasa,,,My brother is lazy.,Adjectives,My brother is ___.,modern|fat|empty
+32,polite,xushmuomala,,,Be polite to old people.,Adjectives,Be ___ to old people.,fat|interesting|best
+32,happy,xursand,,,I'm happy today.,Feelings,I'm ___ today.,scared|excited|afraid
+32,sad,xafa,,,Why are you sad?,Feelings,Why are you ___?,afraid|glad|worried
+32,angry,jahldor,,,My father is angry with me.,Feelings,My father is ___ with me.,nervous|worried|bored
+32,afraid,qo‘rqqan,,,I'm afraid of dogs.,Feelings,I'm ___ of dogs.,lonely|proud|nervous
+32,scared,qo‘rqib ketgan,,,The child is scared of the dark.,Feelings,The child is ___ of the dark.,bored|love|excited
+33,worried,xavotirli,,,I'm worried about the exam.,Feelings,I'm ___ about the exam.,angry|bored|nervous
+33,excited,hayajonlangan,,,I'm excited about my trip!,Feelings,I'm ___ about my trip!,sleepy|lonely|happy
+33,bored,zerikkan,,,I'm bored. Let's go out.,Feelings,I'm ___. Let's go out.,hungry|angry|excited
+33,surprised,hayron,,,I was surprised to see him.,Feelings,I was ___ to see him.,sleepy|thirsty|feeling
+33,hungry,och (qorni),,,I'm hungry. Let's eat.,Feelings,I'm ___. Let's eat.,love|sleepy|angry
+33,thirsty,chanqagan,,,I'm thirsty. Can I have some water?,Feelings,I'm ___. Can I have some water?,surprised|proud|excited
+33,sleepy,uyqusi kelgan,,,The baby is sleepy.,Feelings,The baby is ___.,happy|proud|hungry
+33,lonely,yolg‘iz,,,He feels lonely in a new city.,Feelings,He feels ___ in a new city.,love|scared|surprised
+33,nervous,asabiy,,,I'm nervous before exams.,Feelings,I'm ___ before exams.,surprised|thirsty|excited
+33,proud,faxrlangan,,,I'm proud of my son.,Feelings,I'm ___ of my son.,sleepy|angry|afraid
+34,glad,mamnun,,,I'm glad to see you.,Feelings,I'm ___ to see you.,scared|nervous|love
+34,feeling,his-tuyg‘u,,,I have a good feeling about this.,Feelings,I have a good ___ about this.,worried|bored|sad
+34,love,sevgi,,,Love is important in a family.,Feelings,___ is important in a family.,thirsty|worried|afraid
+34,food,ovqat,,,Uzbek food is delicious.,Food,Uzbek ___ is delicious.,garlic|dessert|cheese
+34,bread,non,,,We buy bread every morning.,Food,We buy ___ every morning.,sweets|cake|pear
+34,rice,guruch,,,Plov is made with rice.,Food,Plov is made with ___.,pepper|cake|sweets
+34,meat,go‘sht,,,I don't eat a lot of meat.,Food,I don't eat a lot of ___.,lemon|pepper|peach
+34,beef,mol go‘shti,,,I like beef more than chicken.,Food,I like ___ more than chicken.,sweets|strawberry|chocolate
+34,chicken,tovuq,,,We have chicken for dinner.,Food,We have ___ for dinner.,lunch|beef|oil
+34,fish,baliq,,,Fish is healthy.,Food,___ is healthy.,pepper|lunch|butter
+35,egg,tuxum,,,I eat an egg for breakfast.,Food,I eat an ___ for breakfast.,salt|ice cream|meat
+35,cheese,pishloq,,,I like bread and cheese.,Food,I like bread and ___.,snack|meat|orange
+35,butter,sariyog‘,,,Put some butter on the bread.,Food,Put some ___ on the bread.,beef|sweets|meal
+35,oil,yog‘,,,Cook the onions in oil.,Food,Cook the onions in ___.,dinner|food|beef
+35,salt,tuz,,,"Pass me the salt, please.",Food,"Pass me the ___, please.",fruit|honey|carrot
+35,sugar,shakar,,,I don't take sugar in my tea.,Food,I don't take ___ in my tea.,fruit|pear|snack
+35,pepper,qalampir,,,Add salt and pepper.,Food,Add salt and ___.,salt|cucumber|strawberry
+35,soup,sho‘rva,,,I want a bowl of soup.,Food,I want a bowl of ___.,pizza|nuts|salad
+35,salad,salat,,,This salad is fresh.,Food,This ___ is fresh.,oil|pasta|orange
+35,sandwich,sendvich,,,I eat a sandwich for lunch.,Food,I eat a ___ for lunch.,oil|fruit|cheese
+36,pizza,pitsa,,,Let's order pizza tonight.,Food,Let's order ___ tonight.,snack|melon|pasta
+36,pasta,makaron,,,My children love pasta.,Food,My children love ___.,chocolate|watermelon|fruit
+36,cake,tort,,,Mum made a birthday cake.,Food,Mum made a birthday ___.,fruit|apple|lunch
+36,biscuit,pechenye,,,Do you want a biscuit with your tea?,Food,Do you want a ___ with your tea?,chocolate|cucumber|cheese
+36,chocolate,shokolad,,,I love chocolate.,Food,I love ___.,lemon|vegetables|dinner
+36,ice cream,muzqaymoq,,,Children like ice cream.,Food,Children like ___.,banana|beef|cabbage
+36,sweets,shirinliklar,,,Don't eat too many sweets.,Food,Don't eat too many ___.,cherry|sugar|salt
+36,honey,asal,,,I put honey in my tea.,Food,I put ___ in my tea.,soup|carrot|potato
+36,fruit,meva,,,Eat fruit every day.,Food,Eat ___ every day.,cake|banana|melon
+36,apple,olma,,,An apple a day is good for you.,Food,An ___ a day is good for you.,carrot|dessert|rice
+37,banana,banan,,,I have a banana for breakfast.,Food,I have a ___ for breakfast.,cucumber|pasta|apple
+37,orange,apelsin,,,Can I have an orange?,Food,Can I have an ___?,sweets|fruit|chocolate
+37,grapes,uzum,,,Uzbek grapes are very sweet.,Food,Uzbek ___ are very sweet.,cake|chocolate|pasta
+37,melon,qovun,,,We eat melon in summer.,Food,We eat ___ in summer.,sugar|beef|rice
+37,watermelon,tarvuz,,,This watermelon is big.,Food,This ___ is big.,cherry|butter|vegetables
+37,lemon,limon,,,I like tea with lemon.,Food,I like tea with ___.,pepper|salad|pear
+37,cherry,gilos,,,This cherry is very sweet.,Food,This ___ is very sweet.,salt|snack|beef
+37,pear,nok,,,This pear is soft.,Food,This ___ is soft.,carrot|grapes|beef
+37,peach,shaftoli,,,"I want a peach, please.",Food,"I want a ___, please.",honey|butter|dessert
+37,apricot,o‘rik,,,We have apricot trees in our garden.,Food,We have ___ trees in our garden.,apple|salad|sugar
+38,strawberry,qulupnay,,,Strawberry ice cream is my favourite.,Food,___ ice cream is my favourite.,cabbage|fish|oil
+38,vegetables,sabzavotlar,,,Vegetables are good for you.,Food,___ are good for you.,food|pasta|pepper
+38,potato,kartoshka,,,I need one big potato.,Food,I need one big ___.,snack|beans|salt
+38,tomato,pomidor,,,Cut the tomato for the salad.,Food,Cut the ___ for the salad.,meal|ice cream|banana
+38,cucumber,bodring,,,I like cucumber and tomato salad.,Food,I like ___ and tomato salad.,vegetables|snack|lunch
+38,onion,piyoz,,,Plov needs a lot of onion.,Food,Plov needs a lot of ___.,food|pepper|vegetables
+38,carrot,sabzi,,,The rabbit is eating a carrot.,Food,The rabbit is eating a ___.,vegetables|dessert|cherry
+38,cabbage,karam,,,Cabbage is cheap in winter.,Food,___ is cheap in winter.,banana|oil|lemon
+38,garlic,sarimsoq,,,Don't put garlic in the soup.,Food,Don't put ___ in the soup.,egg|sugar|beans
+38,beans,loviya,,,I don't like beans.,Food,I don't like ___.,cheese|peach|snack
+39,nuts,yong‘oq,,,Nuts are healthy.,Food,___ are healthy.,chicken|vegetables|onion
+39,breakfast,nonushta,,,What do you have for breakfast?,Food,What do you have for ___?,snack|beef|strawberry
+39,lunch,tushlik,,,We have lunch at one o'clock.,Food,We have ___ at one o'clock.,pasta|vegetables|grapes
+39,dinner,kechki ovqat,,,Dinner is at seven.,Food,___ is at seven.,vegetables|meal|lemon
+39,meal,taom,,,Breakfast is my favourite meal.,Food,Breakfast is my favourite ___.,dinner|banana|pizza
+39,snack,yengil tamaddi,,,I have a snack after school.,Food,I have a ___ after school.,orange|salad|pear
+39,dessert,desert,,,What's for dessert?,Food,What's for ___?,salad|grapes|banana
+39,water,suv,,,Drink a lot of water.,Drinks & kitchen,Drink a lot of ___.,knife|tea|pan
+39,tea,choy,,,Would you like some tea?,Drinks & kitchen,Would you like some ___?,glass|pan|fork
+39,coffee,qahva,,,I drink coffee in the morning.,Drinks & kitchen,I drink ___ in the morning.,bowl|knife|juice
+40,milk,sut,,,Children need milk.,Drinks & kitchen,Children need ___.,juice|bowl|bottle
+40,juice,sharbat,,,"Can I have orange juice, please?",Drinks & kitchen,"Can I have orange ___, please?",menu|drink|spoon
+40,drink,ichimlik,,,What would you like to drink?,Drinks & kitchen,What would you like to ___?,glass|cup|spoon
+40,cup,"piyola, chashka",,,"A cup of tea, please.",Drinks & kitchen,"A ___ of tea, please.",bill|coffee|bowl
+40,glass,stakan,,,Can I have a glass of water?,Drinks & kitchen,Can I have a ___ of water?,drink|juice|plate
+40,bottle,shisha (idish),,,Buy a bottle of water.,Drinks & kitchen,Buy a ___ of water.,menu|pan|juice
+40,plate,likopcha,,,Put the bread on the plate.,Drinks & kitchen,Put the bread on the ___.,drink|milk|coffee
+40,bowl,kosa,,,I eat soup from a bowl.,Drinks & kitchen,I eat soup from a ___.,spoon|milk|glass
+40,knife,pichoq,,,Be careful with the knife.,Drinks & kitchen,Be careful with the ___.,tea|cup|coffee
+40,fork,sanchqi,,,"I need a fork, please.",Drinks & kitchen,"I need a ___, please.",tea|water|bill
+41,spoon,qoshiq,,,Give me a spoon for the soup.,Drinks & kitchen,Give me a ___ for the soup.,drink|plate|glass
+41,pan,tova,,,Put the eggs in the pan.,Drinks & kitchen,Put the eggs in the ___.,glass|milk|cup
+41,pot,qozon,,,The soup is in the pot.,Drinks & kitchen,The soup is in the ___.,bowl|menu|pan
+41,menu,menyu,,,"Can I see the menu, please?",Drinks & kitchen,"Can I see the ___, please?",tea|pot|drink
+41,bill,hisob (to‘lov),,,"Can we have the bill, please?",Drinks & kitchen,"Can we have the ___, please?",juice|cup|glass
+41,house,uy,,,I live in a big house.,House & home,I live in a big ___.,sofa|bath|address
+41,home,uy (xonadon),,,I'm at home now.,House & home,I'm at ___ now.,mirror|roof|shower
+41,flat,kvartira,,,We live in a flat.,House & home,We live in a ___.,table|chair|carpet
+41,apartment,kvartira,,,Their apartment is on the fifth floor.,House & home,Their ___ is on the fifth floor.,table|picture|house
+41,room,xona,,,My room is small.,House & home,My ___ is small.,window|wall|table
+42,kitchen,oshxona,,,Mum is in the kitchen.,House & home,Mum is in the ___.,fridge|floor|clock
+42,bathroom,hammom,,,The bathroom is next to my room.,House & home,The ___ is next to my room.,floor|pillow|washing machine
+42,bedroom,yotoqxona,,,My bedroom is small.,House & home,My ___ is small.,shower|bath|stairs
+42,living room,mehmonxona (xona),,,We watch TV in the living room.,House & home,We watch TV in the ___.,home|bed|floor
+42,toilet,hojatxona,,,"Where is the toilet, please?",House & home,"Where is the ___, please?",roof|garden|table
+42,garden,bog‘,,,There are flowers in our garden.,House & home,There are flowers in our ___.,toilet|washing machine|wall
+42,yard,hovli,,,Children play in the yard.,House & home,Children play in the ___.,room|mirror|pillow
+42,door,eshik,,,"Close the door, please.",House & home,"Close the ___, please.",cooker|kitchen|chair
+42,window,deraza,,,"Open the window, please.",House & home,"Open the ___, please.",mirror|cupboard|bath
+42,wall,devor,,,There is a picture on the wall.,House & home,There is a picture on the ___.,bag|pillow|floor
+43,floor,"pol, qavat",,,Our flat is on the third floor.,House & home,Our flat is on the third ___.,picture|box|clock
+43,roof,tom,,,There is a cat on the roof.,House & home,There is a cat on the ___.,house|chair|lamp
+43,stairs,zinapoya,,,Go up the stairs.,House & home,Go up the ___.,fridge|box|window
+43,key,kalit,,,I can't find my key.,House & home,I can't find my ___.,bath|rubbish|bedroom
+43,table,stol,,,The book is on the table.,House & home,The book is on the ___.,window|flat|sofa
+43,chair,stul,,,"Sit on the chair, please.",House & home,"Sit on the ___, please.",pillow|towel|apartment
+43,bed,karavot,,,I go to bed at ten.,House & home,I go to ___ at ten.,bathroom|living room|door
+43,sofa,divan,,,Dad is sleeping on the sofa.,House & home,Dad is sleeping on the ___.,door|bag|cooker
+43,carpet,gilam,,,We have a red carpet.,House & home,We have a red ___.,shower|washing machine|room
+43,cupboard,shkaf,,,The cups are in the cupboard.,House & home,The cups are in the ___.,box|blanket|wall
+44,shelf,javon,,,Put the books on the shelf.,House & home,Put the books on the ___.,picture|address|washing machine
+44,mirror,oyna (ko‘zgu),,,Look in the mirror.,House & home,Look in the ___.,room|blanket|table
+44,lamp,chiroq,,,"Turn on the lamp, please.",House & home,"Turn on the ___, please.",bathroom|living room|cooker
+44,light (lamp),"yorug‘lik, chiroq",,,Turn off the light.,House & home,Turn off the ___.,bedroom|mirror|roof
+44,picture,rasm,,,This is a picture of my family.,House & home,This is a ___ of my family.,washing machine|key|house
+44,clock (wall),devor soati,,,The wall clock says nine.,House & home,The wall ___ says nine.,cooker|garden|bedroom
+44,fridge,muzlatgich,,,The milk is in the fridge.,House & home,The milk is in the ___.,flat|cupboard|shelf
+44,cooker,plita,,,The soup is on the cooker.,House & home,The soup is on the ___.,fridge|box|yard
+44,washing machine,kir yuvish mashinasi,,,Put the clothes in the washing machine.,House & home,Put the clothes in the ___.,sofa|yard|picture
+44,shower,dush,,,I have a shower every morning.,House & home,I have a ___ every morning.,key|flat|towel
+45,bath,vanna,,,The baby is in the bath.,House & home,The baby is in the ___.,washing machine|toilet|shower
+45,towel,sochiq,,,Can I have a towel?,House & home,Can I have a ___?,washing machine|fridge|toilet
+45,soap,sovun,,,Wash your hands with soap.,House & home,Wash your hands with ___.,stairs|living room|clock
+45,blanket,adyol,,,It's cold. I need a blanket.,House & home,It's cold. I need a ___.,mirror|address|toilet
+45,pillow,yostiq,,,I need a soft pillow.,House & home,I need a soft ___.,clock|box|shower
+45,box,quti,,,The toys are in the box.,House & home,The toys are in the ___.,bed|clock|home
+45,bag,sumka,,,My bag is black.,House & home,My ___ is black.,box|lamp|bed
+45,rubbish,axlat,,,"Take out the rubbish, please.",House & home,"Take out the ___, please.",clock|bathroom|toilet
+45,address,manzil,,,What's your address?,House & home,What's your ___?,blanket|garden|house
+45,school,maktab,,,My school is near my house.,School & study,My ___ is near my house.,maths|letter|class
+46,class,sinf,,,There are 20 students in my class.,School & study,There are 20 students in my ___.,maths|language|notebook
+46,classroom,sinfxona,,,Our classroom is on the first floor.,School & study,Our ___ is on the first floor.,ruler|language|exam
+46,lesson,dars,,,The lesson starts at nine.,School & study,The ___ starts at nine.,page|mistake|pencil
+46,teacher,o‘qituvchi,,,Our teacher is from London.,School & study,Our ___ is from London.,idea|sentence|homework
+46,student,"talaba, o‘quvchi",,,I'm a student.,School & study,I'm a ___.,exam|classroom|pen
+46,pupil,o‘quvchi,,,She is a good pupil.,School & study,She is a good ___.,class|sentence|science
+46,book,kitob,,,"Open your book, please.",School & study,"Open your ___, please.",board|sport|homework
+46,notebook,daftar,,,Write it in your notebook.,School & study,Write it in your ___.,sport|question|rubber
+46,pen,ruchka,,,Can I borrow your pen?,School & study,Can I borrow your ___?,exam|lesson|story
+46,pencil,qalam,,,I draw with a pencil.,School & study,I draw with a ___.,letter|answer|ruler
+47,rubber,o‘chirg‘ich,,,Can I use your rubber?,School & study,Can I use your ___?,school|classroom|pen
+47,ruler,chizg‘ich,,,I need a ruler.,School & study,I need a ___.,exam|geography|pen
+47,desk,parta,,,My book is on the desk.,School & study,My book is on the ___.,sport|homework|pen
+47,board,doska,,,Look at the board.,School & study,Look at the ___.,history|notebook|book
+47,homework,uy vazifasi,,,Do your homework.,School & study,Do your ___.,English|science|idea
+47,exam,imtihon,,,I have an exam tomorrow.,School & study,I have an ___ tomorrow.,sentence|pen|ruler
+47,test,test,,,The test is easy.,School & study,The ___ is easy.,maths|answer|school
+47,question,savol,,,Can I ask a question?,School & study,Can I ask a ___?,sport|idea|university
+47,answer,javob,,,What's the answer?,School & study,What's the ___?,board|pencil|art
+47,word,so‘z,,,What does this word mean?,School & study,What does this ___ mean?,mistake|sentence|letter
+48,sentence,gap,,,Write a sentence with this word.,School & study,Write a ___ with this word.,maths|test|science
+48,page,sahifa,,,Open your book at page ten.,School & study,Open your book at ___ ten.,history|pen|sentence
+48,letter,"xat, harf",,,I write a letter to my friend.,School & study,I write a ___ to my friend.,word|ruler|English
+48,dictionary,lug‘at,,,Look it up in the dictionary.,School & study,Look it up in the ___.,example|English|student
+48,language,til,,,English is an international language.,School & study,English is an international ___.,pencil|exam|geography
+48,English,ingliz tili,,,I study English.,School & study,I study ___.,story|pen|notebook
+48,maths,matematika,,,Maths is my favourite subject.,School & study,___ is my favourite subject.,history|geography|notebook
+48,history,tarix,,,I like history lessons.,School & study,I like ___ lessons.,idea|mistake|sentence
+48,science,fan,,,We have science on Monday.,School & study,We have ___ on Monday.,test|class|dictionary
+48,geography,geografiya,,,We learn about countries in geography.,School & study,We learn about countries in ___.,word|question|art
+49,music,musiqa,,,I listen to music every day.,School & study,I listen to ___ every day.,sport|ruler|board
+49,art,san‘at,,,I love art lessons.,School & study,I love ___ lessons.,ruler|letter|story
+49,sport,sport,,,Sport is good for you.,School & study,___ is good for you.,college|notebook|book
+49,university,universitet,,,My sister studies at university.,School & study,My sister studies at ___.,pen|word|homework
+49,college,kollej,,,He goes to college.,School & study,He goes to ___.,art|science|rubber
+49,mistake,xato,,,"Sorry, it was my mistake.",School & study,"Sorry, it was my ___.",exam|dictionary|book
+49,example,misol,,,Can you give me an example?,School & study,Can you give me an ___?,exam|language|pupil
+49,idea,"fikr, g‘oya",,,I have an idea!,School & study,I have an ___!,pupil|maths|letter
+49,story,hikoya,,,Tell me a story.,School & study,Tell me a ___.,English|desk|music
+49,job,ish,,,What's your job?,Jobs & work,What's your ___?,salary|manager|mechanic
+50,work,ish,,,I go to work by bus.,Jobs & work,I go to ___ by bus.,office|meeting|soldier
+50,office,ofis,,,My office is in the city centre.,Jobs & work,My ___ is in the city centre.,meeting|writer|dentist
+50,boss,boshliq,,,My boss is very kind.,Jobs & work,My ___ is very kind.,waiter|chef|actor
+50,worker,ishchi,,,He is a hard worker.,Jobs & work,He is a hard ___.,builder|actor|pilot
+50,driver,haydovchi,,,My uncle is a taxi driver.,Jobs & work,My uncle is a taxi ___.,office|builder|company
+50,police officer,politsiyachi,,,The police officer helped me.,Jobs & work,The ___ helped me.,artist|waiter|manager
+50,cook,oshpaz,,,My mum is a good cook.,Jobs & work,My mum is a good ___.,businessman|singer|actor
+50,chef,bosh oshpaz,,,The chef makes great food.,Jobs & work,The ___ makes great food.,manager|businessman|singer
+50,farmer,"fermer, dehqon",,,My grandfather is a farmer.,Jobs & work,My grandfather is a ___.,pilot|shop assistant|programmer
+50,engineer,muhandis,,,My father is an engineer.,Jobs & work,My father is an ___.,worker|work|soldier
+51,dentist,tish shifokori,,,I go to the dentist twice a year.,Jobs & work,I go to the ___ twice a year.,farmer|cook|builder
+51,waiter,ofitsiant,,,The waiter brings the menu.,Jobs & work,The ___ brings the menu.,shop assistant|businessman|writer
+51,shop assistant,sotuvchi,,,The shop assistant is friendly.,Jobs & work,The ___ is friendly.,worker|cook|actor
+51,businessman,tadbirkor,,,He is a businessman.,Jobs & work,He is a ___.,waiter|hairdresser|salary
+51,manager,menejer,,,I want to speak to the manager.,Jobs & work,I want to speak to the ___.,actor|police officer|office
+51,pilot,uchuvchi,,,I want to be a pilot.,Jobs & work,I want to be a ___.,programmer|worker|police officer
+51,soldier,askar,,,My brother is a soldier.,Jobs & work,My brother is a ___.,builder|driver|farmer
+51,artist,rassom,,,She is a famous artist.,Jobs & work,She is a famous ___.,engineer|businessman|actor
+51,singer,qo‘shiqchi,,,He is my favourite singer.,Jobs & work,He is my favourite ___.,worker|farmer|shop assistant
+51,actor,aktyor,,,That actor is very famous.,Jobs & work,That ___ is very famous.,salary|soldier|pilot
+52,writer,yozuvchi,,,She is a writer.,Jobs & work,She is a ___.,boss|driver|worker
+52,builder,quruvchi,,,My uncle is a builder.,Jobs & work,My uncle is a ___.,cook|salary|office
+52,mechanic,mexanik,,,The mechanic fixed my car.,Jobs & work,The ___ fixed my car.,worker|work|builder
+52,programmer,dasturchi,,,My cousin is a programmer.,Jobs & work,My cousin is a ___.,police officer|pilot|work
+52,hairdresser,sartarosh,,,I go to the hairdresser every month.,Jobs & work,I go to the ___ every month.,police officer|chef|artist
+52,company,kompaniya,,,He works for a big company.,Jobs & work,He works for a big ___.,shop assistant|waiter|dentist
+52,meeting,uchrashuv,,,I have a meeting at ten.,Jobs & work,I have a ___ at ten.,manager|boss|programmer
+52,salary,maosh,,,His salary is good.,Jobs & work,His ___ is good.,job|office|writer
+52,clothes,kiyim,,,I need new clothes.,Clothes,I need new ___.,glasses|cap|shoes
+52,shirt,ko‘ylak (erkaklar),,,He is wearing a white shirt.,Clothes,He is wearing a white ___.,clothes|glasses|scarf
+53,T-shirt,futbolka,,,I wear a T-shirt in summer.,Clothes,I wear a ___ in summer.,pocket|trousers|shirt
+53,trousers,shim,,,These trousers are too long.,Clothes,These ___ are too long.,socks|boots|ring
+53,jeans,jinsi shim,,,I like blue jeans.,Clothes,I like blue ___.,pocket|jacket|gloves
+53,dress,ko‘ylak (ayollar),,,She has a beautiful dress.,Clothes,She has a beautiful ___.,socks|coat|sweater
+53,skirt,yubka,,,Her skirt is black.,Clothes,Her ___ is black.,jeans|ring|umbrella
+53,jacket,kurtka,,,Take your jacket. It's cold.,Clothes,Take your ___. It's cold.,clothes|scarf|belt
+53,coat,palto,,,I wear a coat in winter.,Clothes,I wear a ___ in winter.,clothes|ring|uniform
+53,sweater,sviter,,,This sweater is warm.,Clothes,This ___ is warm.,gloves|boots|size
+53,shoes,"tufli, poyabzal",,,These shoes are new.,Clothes,These ___ are new.,skirt|size|trainers
+53,boots,etik,,,I wear boots in winter.,Clothes,I wear ___ in winter.,cap|dress|trainers
+54,trainers,krossovka,,,I run in my trainers.,Clothes,I run in my ___.,trousers|jacket|jeans
+54,socks,paypoq,,,Where are my socks?,Clothes,Where are my ___?,cap|jacket|scarf
+54,hat,"shlyapa, qalpoq",,,He is wearing a hat.,Clothes,He is wearing a ___.,umbrella|clothes|boots
+54,cap,kepka,,,My son has a red cap.,Clothes,My son has a red ___.,shirt|hat|boots
+54,scarf,sharf,,,Wear your scarf. It's windy.,Clothes,Wear your ___. It's windy.,ring|skirt|gloves
+54,gloves,qo‘lqop,,,My hands are cold. Where are my gloves?,Clothes,My hands are cold. Where are my ___?,jeans|trousers|pocket
+54,belt,kamar,,,I need a new belt.,Clothes,I need a new ___.,cap|clothes|trainers
+54,tie,galstuk,,,My father wears a tie to work.,Clothes,My father wears a ___ to work.,trainers|glasses|shoes
+54,pocket,cho‘ntak,,,My phone is in my pocket.,Clothes,My phone is in my ___.,trainers|hat|shirt
+54,glasses,ko‘zoynak,,,I can't read without my glasses.,Clothes,I can't read without my ___.,jeans|sweater|uniform
+55,umbrella,soyabon,,,Take an umbrella. It's raining.,Clothes,Take an ___. It's raining.,jacket|belt|cap
+55,ring,uzuk,,,She has a gold ring.,Clothes,She has a gold ___.,boots|shirt|uniform
+55,uniform,forma,,,Students wear a uniform.,Clothes,Students wear a ___.,sweater|jeans|cap
+55,size,o‘lcham,,,What size are your shoes?,Clothes,What ___ are your shoes?,socks|skirt|cap
+55,city,shahar,,,Tashkent is a big city.,Places in town,Tashkent is a big ___.,street|theatre|capital
+55,town,shaharcha,,,I live in a small town.,Places in town,I live in a small ___.,park|street|theatre
+55,village,qishloq,,,My grandparents live in a village.,Places in town,My grandparents live in a ___.,capital|supermarket|factory
+55,country,mamlakat,,,Uzbekistan is a beautiful country.,Places in town,Uzbekistan is a beautiful ___.,theatre|hotel|street
+55,capital,poytaxt,,,Tashkent is the capital of Uzbekistan.,Places in town,Tashkent is the ___ of Uzbekistan.,street|mosque|museum
+55,street,ko‘cha,,,I live on Navoi Street.,Places in town,I live on Navoi ___.,village|bank|post office
+56,road,yo‘l,,,Be careful on the road.,Places in town,Be careful on the ___.,square|factory|bank
+56,shop,do‘kon,,,The shop opens at eight.,Places in town,The ___ opens at eight.,village|city|museum
+56,supermarket,supermarket,,,I buy food at the supermarket.,Places in town,I buy food at the ___.,park|town|bus stop
+56,market,bozor,,,We buy fruit at the market.,Places in town,We buy fruit at the ___.,village|police station|station
+56,bank,bank,,,The bank is next to the school.,Places in town,The ___ is next to the school.,capital|bridge|library
+56,post office,pochta,,,Where is the post office?,Places in town,Where is the ___?,restaurant|mosque|zoo
+56,park,"bog‘, park",,,Let's go to the park.,Places in town,Let's go to the ___.,hotel|swimming pool|bus stop
+56,cinema,kinoteatr,,,Let's go to the cinema tonight.,Places in town,Let's go to the ___ tonight.,stadium|supermarket|zoo
+56,theatre,teatr,,,We went to the theatre yesterday.,Places in town,We went to the ___ yesterday.,shop|stadium|place
+56,museum,muzey,,,The museum is closed on Monday.,Places in town,The ___ is closed on Monday.,police station|city|capital
+57,library,kutubxona,,,I read books in the library.,Places in town,I read books in the ___.,stadium|museum|village
+57,restaurant,restoran,,,Let's eat in a restaurant.,Places in town,Let's eat in a ___.,bank|town|park
+57,café,kafe,,,Let's meet at the café.,Places in town,Let's meet at the ___.,place|market|airport
+57,hotel,mehmonxona,,,Our hotel is near the beach.,Places in town,Our ___ is near the beach.,city|airport|station
+57,mosque,masjid,,,The mosque is very old.,Places in town,The ___ is very old.,traffic lights|bus stop|centre
+57,church,cherkov,,,There is an old church in the city.,Places in town,There is an old ___ in the city.,factory|traffic lights|village
+57,bridge,ko‘prik,,,Walk over the bridge.,Places in town,Walk over the ___.,airport|theatre|café
+57,square,maydon,,,There is a big square in the city centre.,Places in town,There is a big ___ in the city centre.,bus stop|building|café
+57,centre,markaz,,,I work in the city centre.,Places in town,I work in the city ___.,zoo|bus stop|swimming pool
+57,building,bino,,,That building is very tall.,Places in town,That ___ is very tall.,country|centre|shop
+58,factory,zavod,,,My father works in a factory.,Places in town,My father works in a ___.,church|swimming pool|police station
+58,airport,aeroport,,,How do I get to the airport?,Places in town,How do I get to the ___?,town|hotel|church
+58,station,"bekat, vokzal",,,The train station is far.,Places in town,The train ___ is far.,museum|shop|gym
+58,bus stop,avtobus bekati,,,I'm waiting at the bus stop.,Places in town,I'm waiting at the ___.,country|park|church
+58,police station,politsiya bo‘limi,,,Where is the police station?,Places in town,Where is the ___?,restaurant|street|place
+58,zoo,hayvonot bog‘i,,,Children love the zoo.,Places in town,Children love the ___.,theatre|museum|street
+58,stadium,stadion,,,The match is at the stadium.,Places in town,The match is at the ___.,street|city|police station
+58,gym,sport zali,,,I go to the gym every day.,Places in town,I go to the ___ every day.,police station|street|airport
+58,swimming pool,basseyn,,,Is there a swimming pool in the hotel?,Places in town,Is there a ___ in the hotel?,police station|gym|corner
+58,corner,burchak,,,The shop is on the corner.,Places in town,The shop is on the ___.,factory|library|police station
+59,traffic lights,svetofor,,,Turn left at the traffic lights.,Places in town,Turn left at the ___.,country|road|market
+59,place,joy,,,This is a nice place.,Places in town,This is a nice ___.,bank|country|restaurant
+59,car,mashina,,,My father has a white car.,Transport & travel,My father has a white ___.,plane|ship|north
+59,bus,avtobus,,,I go to school by bus.,Transport & travel,I go to school by ___.,straight|fly|south
+59,taxi,taksi,,,Let's take a taxi.,Transport & travel,Let's take a ___.,south|journey|travel
+59,train,poyezd,,,The train leaves at six.,Transport & travel,The ___ leaves at six.,luggage|drive|car
+59,plane,samolyot,,,The plane is late.,Transport & travel,The ___ is late.,arrive|south|truck
+59,bike,velosiped,,,I ride my bike in the park.,Transport & travel,I ride my ___ in the park.,journey|south|east
+59,motorbike,mototsikl,,,He has a red motorbike.,Transport & travel,He has a red ___.,bus|map|train
+59,metro,metro,,,The metro is fast and cheap.,Transport & travel,The ___ is fast and cheap.,left|train|map
+60,ship,kema,,,The ship is very big.,Transport & travel,The ___ is very big.,leave|passport|straight
+60,boat,qayiq,,,We went on a boat on the lake.,Transport & travel,We went on a ___ on the lake.,luggage|arrive|straight
+60,truck,yuk mashinasi,,,A big truck is on the road.,Transport & travel,A big ___ is on the road.,boat|north|motorbike
+60,ticket,chipta,,,I need a ticket to Samarkand.,Transport & travel,I need a ___ to Samarkand.,plane|tourist|fly
+60,passport,pasport,,,Don't forget your passport.,Transport & travel,Don't forget your ___.,right|journey|east
+60,luggage,yuk,,,My luggage is heavy.,Transport & travel,My ___ is heavy.,straight|tourist|south
+60,suitcase,chamadon,,,My suitcase is in the car.,Transport & travel,My ___ is in the car.,luggage|south|car
+60,map,xarita,,,Look at the map.,Transport & travel,Look at the ___.,holiday|way|west
+60,trip,sayohat,,,We had a nice trip.,Transport & travel,We had a nice ___.,motorbike|east|bike
+60,journey,safar,,,The journey takes two hours.,Transport & travel,The ___ takes two hours.,truck|taxi|east
+61,travel,sayohat qilmoq,,,I love to travel.,Transport & travel,I love to ___.,bus|taxi|holiday
+61,holiday (trip),ta‘til,,,We go on holiday in summer.,Transport & travel,We go on ___ in summer.,suitcase|right|truck
+61,tourist,sayyoh,,,He is a tourist from Germany.,Transport & travel,He is a ___ from Germany.,visit|train|fly
+61,visit,tashrif buyurmoq,,,I want to visit London.,Transport & travel,I want to ___ London.,train|north|ticket
+61,arrive,yetib kelmoq,,,When do you arrive?,Transport & travel,When do you ___?,west|truck|bike
+61,leave,"ketmoq, tark etmoq",,,I leave home at eight.,Transport & travel,I ___ home at eight.,fly|arrive|ticket
+61,fly,uchmoq,,,We fly to Istanbul tomorrow.,Transport & travel,We ___ to Istanbul tomorrow.,train|tourist|straight
+61,drive,mashina haydamoq,,,Can you drive?,Transport & travel,Can you ___?,taxi|bike|straight
+61,ride,minmoq,,,I ride a horse in the village.,Transport & travel,I ___ a horse in the village.,south|leave|trip
+61,way,"yo‘l, usul",,,Is this the way to the station?,Transport & travel,Is this the ___ to the station?,fly|bike|west
+62,left,chap,,,Turn left here.,Transport & travel,Turn ___ here.,holiday|motorbike|truck
+62,right (direction),o‘ng,,,The bank is on the right.,Transport & travel,The bank is on the ___.,trip|way|west
+62,straight,to‘g‘ri,,,Go straight on.,Transport & travel,Go ___ on.,motorbike|car|south
+62,north,shimol,,,Tashkent is in the north-east.,Transport & travel,Tashkent is in the ___-east.,passport|leave|travel
+62,south,janub,,,It's warm in the south.,Transport & travel,It's warm in the ___.,car|motorbike|ride
+62,east,sharq,,,The sun rises in the east.,Transport & travel,The sun rises in the ___.,ship|travel|taxi
+62,west,g‘arb,,,The sun sets in the west.,Transport & travel,The sun sets in the ___.,ship|way|ride
+62,weather,ob-havo,,,What's the weather like today?,Nature & weather,What's the ___ like today?,moon|stone|snowy
+62,sun,quyosh,,,The sun is hot today.,Nature & weather,The ___ is hot today.,nature|moon|river
+62,moon,oy (osmondagi),,,The moon is beautiful tonight.,Nature & weather,The ___ is beautiful tonight.,cloud|tree|leaf
+63,star,yulduz,,,Look at that star!,Nature & weather,Look at that ___!,desert|nature|rain
+63,sky,osmon,,,The sky is blue.,Nature & weather,The ___ is blue.,mountain|fire|flower
+63,cloud,bulut,,,There's a big cloud in the sky.,Nature & weather,There's a big ___ in the sky.,wind|degree|hill
+63,rain,yomg‘ir,,,I like the rain.,Nature & weather,I like the ___.,moon|nature|mountain
+63,snow,qor,,,Children play in the snow.,Nature & weather,Children play in the ___.,flower|fire|weather
+63,wind,shamol,,,The wind is strong today.,Nature & weather,The ___ is strong today.,star|world|snow
+63,storm,bo‘ron,,,There was a big storm last night.,Nature & weather,There was a big ___ last night.,weather|mountain|sea
+63,sunny,quyoshli,,,It's sunny today.,Nature & weather,It's ___ today.,sea|earth|field
+63,rainy,yomg‘irli,,,It's rainy and cold.,Nature & weather,It's ___ and cold.,desert|lake|flower
+63,cloudy,bulutli,,,It's cloudy today.,Nature & weather,It's ___ today.,hill|temperature|forest
+64,windy,shamolli,,,It's windy outside.,Nature & weather,It's ___ outside.,world|star|degree
+64,snowy,qorli,,,It's snowy in the mountains.,Nature & weather,It's ___ in the mountains.,sun|star|leaf
+64,temperature,harorat,,,The temperature is 30 degrees.,Nature & weather,The ___ is 30 degrees.,rain|mountain|degree
+64,degree,daraja,,,It's one degree today. Very cold!,Nature & weather,It's one ___ today. Very cold!,fire|grass|plant
+64,nature,tabiat,,,I love nature.,Nature & weather,I love ___.,weather|earth|tree
+64,tree,daraxt,,,There is a big tree in our garden.,Nature & weather,There is a big ___ in our garden.,air|plant|river
+64,flower,gul,,,This flower smells nice.,Nature & weather,This ___ smells nice.,snow|plant|nature
+64,grass,"o‘t, maysa",,,Don't walk on the grass.,Nature & weather,Don't walk on the ___.,flower|sand|fire
+64,leaf,barg,,,A leaf fell from the tree.,Nature & weather,A ___ fell from the tree.,fire|rainy|world
+64,plant,o‘simlik,,,"Water the plant, please.",Nature & weather,"Water the ___, please.",windy|flower|mountain
+65,forest,o‘rmon,,,There are many trees in the forest.,Nature & weather,There are many trees in the ___.,earth|flower|world
+65,mountain,tog‘,,,This mountain is very high.,Nature & weather,This ___ is very high.,snow|grass|rain
+65,hill,tepalik,,,Our house is on a hill.,Nature & weather,Our house is on a ___.,wind|moon|stone
+65,river,daryo,,,The river is long.,Nature & weather,The ___ is long.,wind|field|snowy
+65,lake,ko‘l,,,We swim in the lake.,Nature & weather,We swim in the ___.,snowy|sand|leaf
+65,sea,dengiz,,,I want to swim in the sea.,Nature & weather,I want to swim in the ___.,sunny|mountain|snow
+65,beach,plyaj,,,Let's go to the beach.,Nature & weather,Let's go to the ___.,fire|river|sunny
+65,desert,cho‘l,,,There is a big desert in Uzbekistan.,Nature & weather,There is a big ___ in Uzbekistan.,mountain|degree|cloud
+65,field,dala,,,The cows are in the field.,Nature & weather,The cows are in the ___.,sun|temperature|weather
+65,stone,tosh,,,Don't throw that stone.,Nature & weather,Don't throw that ___.,wind|flower|degree
+66,sand,qum,,,Children play in the sand.,Nature & weather,Children play in the ___.,leaf|grass|nature
+66,fire,olov,,,Don't play with fire.,Nature & weather,Don't play with ___.,rainy|world|sand
+66,air,havo,,,The air is fresh in the mountains.,Nature & weather,The ___ is fresh in the mountains.,cloudy|windy|field
+66,earth,yer,,,The earth goes around the sun.,Nature & weather,The ___ goes around the sun.,hill|air|river
+66,world,dunyo,,,I want to travel around the world.,Nature & weather,I want to travel around the ___.,rain|flower|star
+66,animal,hayvon,,,What's your favourite animal?,Animals,What's your favourite ___?,camel|insect|horse
+66,cat,mushuk,,,I have a black cat.,Animals,I have a black ___.,horse|fly|rabbit
+66,dog,"it, kuchuk",,,My dog is very friendly.,Animals,My ___ is very friendly.,pig|snake|rabbit
+66,bird,qush,,,The bird is singing.,Animals,The ___ is singing.,pig|monkey|wing
+66,horse,ot,,,My grandfather has a horse.,Animals,My grandfather has a ___.,animal|fly|insect
+67,cow,sigir,,,The cow gives milk.,Animals,The ___ gives milk.,monkey|bee|insect
+67,sheep,qo‘y,,,There are many sheep in the field.,Animals,There are many ___ in the field.,lion|bird|donkey
+67,goat,echki,,,The goat is eating grass.,Animals,The ___ is eating grass.,duck|bee|tiger
+67,pig,cho‘chqa,,,The pig is pink.,Animals,The ___ is pink.,tiger|bee|duck
+67,donkey,eshak,,,The donkey is carrying a bag.,Animals,The ___ is carrying a bag.,sheep|tiger|cow
+67,camel,tuya,,,A camel can live in the desert.,Animals,A ___ can live in the desert.,mouse|bee|cow
+67,rabbit,quyon,,,The rabbit has long ears.,Animals,The ___ has long ears.,cat|mouse|duck
+67,mouse,sichqon,,,The cat is chasing a mouse.,Animals,The cat is chasing a ___.,bird|fly|horse
+67,duck,o‘rdak,,,There is a duck on the lake.,Animals,There is a ___ on the lake.,horse|dog|wolf
+67,lion,sher,,,The lion is the king of animals.,Animals,The ___ is the king of animals.,donkey|butterfly|pet
+68,tiger,yo‘lbars,,,The tiger is orange and black.,Animals,The ___ is orange and black.,pet|elephant|rabbit
+68,bear,ayiq,,,The bear is big and brown.,Animals,The ___ is big and brown.,cow|insect|mouse
+68,wolf,bo‘ri,,,The wolf lives in the forest.,Animals,The ___ lives in the forest.,tail|dog|butterfly
+68,fox,tulki,,,The fox is red.,Animals,The ___ is red.,duck|donkey|wing
+68,elephant,fil,,,The elephant is very big.,Animals,The ___ is very big.,bird|lion|fly
+68,monkey,maymun,,,The monkey likes bananas.,Animals,The ___ likes bananas.,rabbit|duck|cow
+68,snake,ilon,,,I'm afraid of that snake.,Animals,I'm afraid of that ___.,dog|bear|donkey
+68,insect,hasharot,,,A bee is an insect.,Animals,A bee is an ___.,monkey|animal|rabbit
+68,fly (insect),pashsha,,,There is a fly in my soup!,Animals,There is a ___ in my soup!,wing|pig|lion
+68,bee,asalari,,,A bee makes honey.,Animals,A ___ makes honey.,duck|elephant|goat
+69,butterfly,kapalak,,,The butterfly is beautiful.,Animals,The ___ is beautiful.,tiger|pig|bear
+69,pet,uy hayvoni,,,Do you have a pet?,Animals,Do you have a ___?,cat|elephant|fly
+69,tail,dum,,,The dog has a long tail.,Animals,The dog has a long ___.,snake|donkey|wolf
+69,wing,qanot,,,The bird has a broken wing.,Animals,The bird has a broken ___.,goat|fly|wolf
+69,hobby,"qiziqish, hobbi",,,My hobby is reading.,Hobbies & sport,My ___ is reading.,match|song|draw
+69,game,o‘yin,,,Let's play a game.,Hobbies & sport,Let's play a ___.,hobby|volleyball|paint
+69,football,futbol,,,I play football with my friends.,Hobbies & sport,I play ___ with my friends.,swimming|ball|dance
+69,basketball,basketbol,,,He plays basketball at school.,Hobbies & sport,He plays ___ at school.,team|guitar|draw
+69,volleyball,voleybol,,,We play volleyball on the beach.,Hobbies & sport,We play ___ on the beach.,chess|match|photo
+69,tennis,tennis,,,Can you play tennis?,Hobbies & sport,Can you play ___?,sing|game|guitar
+70,chess,shaxmat,,,My grandfather plays chess.,Hobbies & sport,My grandfather plays ___.,football|picnic|volleyball
+70,swimming,suzish,,,Swimming is my favourite sport.,Hobbies & sport,___ is my favourite sport.,match|toy|basketball
+70,running,yugurish,,,I go running every morning.,Hobbies & sport,I go ___ every morning.,camera|volleyball|movie
+70,team,jamoa,,,Our team won the match.,Hobbies & sport,Our ___ won the match.,song|guitar|picnic
+70,player,o‘yinchi,,,He is a good player.,Hobbies & sport,He is a good ___.,chess|picnic|fun
+70,ball,to‘p,,,Throw me the ball.,Hobbies & sport,Throw me the ___.,piano|camera|paint
+70,match,"o‘yin, uchrashuv",,,Did you watch the match?,Hobbies & sport,Did you watch the ___?,basketball|volleyball|running
+70,film,film,,,Let's watch a film.,Hobbies & sport,Let's watch a ___.,hobby|match|photo
+70,movie,kino,,,This movie is very funny.,Hobbies & sport,This ___ is very funny.,film|draw|camera
+70,song,qo‘shiq,,,This is my favourite song.,Hobbies & sport,This is my favourite ___.,paint|dance|swimming
+71,dance,raqs tushmoq,,,Can you dance?,Hobbies & sport,Can you ___?,player|photo|ball
+71,sing,qo‘shiq aytmoq,,,She can sing very well.,Hobbies & sport,She can ___ very well.,draw|game|match
+71,draw,rasm chizmoq,,,My son likes to draw.,Hobbies & sport,My son likes to ___.,match|camera|running
+71,paint,bo‘yamoq,,,We paint the walls white.,Hobbies & sport,We ___ the walls white.,toy|film|volleyball
+71,photo,surat,,,Can I take a photo?,Hobbies & sport,Can I take a ___?,swimming|running|paint
+71,camera,kamera,,,I have a new camera.,Hobbies & sport,I have a new ___.,photo|song|chess
+71,guitar,gitara,,,I play the guitar.,Hobbies & sport,I play the ___.,sing|fun|ball
+71,piano,pianino,,,She plays the piano.,Hobbies & sport,She plays the ___.,chess|party|draw
+71,party,bazm,,,Come to my birthday party!,Hobbies & sport,Come to my birthday ___!,camera|basketball|song
+71,picnic,piknik,,,Let's have a picnic in the park.,Hobbies & sport,Let's have a ___ in the park.,sing|ball|toy
+72,fun,"qiziqarli, ko‘ngilochar",,,The party was fun!,Hobbies & sport,The party was ___!,party|toy|hobby
+72,toy,o‘yinchoq,,,This is my son's favourite toy.,Hobbies & sport,This is my son's favourite ___.,sing|picnic|basketball
+72,money,pul,,,I don't have much money.,Shopping & money,I don't have much ___.,customer|sell|sale
+72,price,narx,,,What's the price of this bag?,Shopping & money,What's the ___ of this bag?,buy|sale|kilo
+72,cost,turmoq (narx),,,How much does it cost?,Shopping & money,How much does it ___?,change|sell|price
+72,pay,to‘lamoq,,,Can I pay by card?,Shopping & money,Can I ___ by card?,cash|gift|shopping
+72,buy,sotib olmoq,,,I want to buy a new phone.,Shopping & money,I want to ___ a new phone.,change|card|cost
+72,sell,sotmoq,,,They sell fruit at the market.,Shopping & money,They ___ fruit at the market.,spend|present|piece
+72,spend,sarflamoq,,,I spend a lot of money on clothes.,Shopping & money,I ___ a lot of money on clothes.,card|price|sell
+72,shopping,xarid qilish,,,I go shopping on Saturday.,Shopping & money,I go ___ on Saturday.,sale|gift|card
+73,customer,xaridor,,,The customer is always right.,Shopping & money,The ___ is always right.,price|piece|pay
+73,cash,naqd pul,,,Do you have cash?,Shopping & money,Do you have ___?,card|pay|cost
+73,card,karta,,,Can I pay by card?,Shopping & money,Can I pay by ___?,shopping|piece|present
+73,change (money),qaytim,,,Here is your change.,Shopping & money,Here is your ___.,card|shopping|gift
+73,sale,"chegirma, sotuv",,,These shoes are on sale.,Shopping & money,These shoes are on ___.,customer|gift|present
+73,gift,sovg‘a,,,This is a gift for you.,Shopping & money,This is a ___ for you.,shopping|money|spend
+73,present (gift),sovg‘a,,,Thank you for the present!,Shopping & money,Thank you for the ___!,kilo|gift|spend
+73,kilo,kilogramm,,,"A kilo of apples, please.",Shopping & money,"A ___ of apples, please.",buy|pay|cost
+73,piece,"bo‘lak, dona",,,Can I have a piece of cake?,Shopping & money,Can I have a ___ of cake?,sale|money|cash
+73,phone,telefon,,,Where is my phone?,Technology,Where is my ___?,online|email|internet
+74,mobile phone,mobil telefon,,,Turn off your mobile phone in class.,Technology,Turn off your ___ in class.,radio|email|computer
+74,computer,kompyuter,,,I work on a computer.,Technology,I work on a ___.,password|online|message
+74,laptop,noutbuk,,,My laptop is new.,Technology,My ___ is new.,online|radio|video
+74,internet,internet,,,I use the internet every day.,Technology,I use the ___ every day.,computer|television|website
+74,email,elektron pochta,,,Send me an email.,Technology,Send me an ___.,internet|message|online
+74,message,xabar,,,I sent you a message.,Technology,I sent you a ___.,email|app|password
+74,website,veb-sayt,,,Look at our website.,Technology,Look at our ___.,phone|laptop|mobile phone
+74,app,ilova,,,Download this app.,Technology,Download this ___.,message|video|email
+74,television,televizor,,,Turn off the television.,Technology,Turn off the ___.,online|email|laptop
+74,radio,radio,,,I listen to the radio in the car.,Technology,I listen to the ___ in the car.,mobile phone|screen|email
+75,video,video,,,Watch this video.,Technology,Watch this ___.,mobile phone|website|internet
+75,password,parol,,,Don't tell anyone your password.,Technology,Don't tell anyone your ___.,television|internet|message
+75,screen,ekran,,,My phone screen is broken.,Technology,My phone ___ is broken.,message|mobile phone|password
+75,online,onlayn,,,I study English online.,Technology,I study English ___.,laptop|website|video
+75,be,bo‘lmoq,,,I want to be a teacher.,Verbs,I want to ___ a teacher.,stop|cook|begin
+75,have,ega bo‘lmoq,,,I have two sisters.,Verbs,I ___ two sisters.,teach|cut|dress
+75,do,qilmoq,,,I do my homework every day.,Verbs,I ___ my homework every day.,open|die|pass
+75,make,"yasamoq, tayyorlamoq",,,I make breakfast every morning.,Verbs,I ___ breakfast every morning.,repeat|try|count
+75,go,bormoq,,,I go to school by bus.,Verbs,I ___ to school by bus.,have|need|spell
+75,come,kelmoq,,,"Come here, please.",Verbs,"___ here, please.",walk|read|carry
+76,get,olmoq,,,I get up at seven.,Verbs,I ___ up at seven.,start|have|stop
+76,give,bermoq,,,"Give me the book, please.",Verbs,"___ me the book, please.",close|let|teach
+76,take,olmoq,,,Take your umbrella.,Verbs,___ your umbrella.,enjoy|become|lose
+76,put,qo‘ymoq,,,Put your bag on the chair.,Verbs,___ your bag on the chair.,do|save|hope
+76,see,ko‘rmoq,,,I can see the mountains.,Verbs,I can ___ the mountains.,decide|could|do
+76,look,qaramoq,,,Look at this picture.,Verbs,___ at this picture.,hope|agree|get
+76,hear,eshitmoq,,,Can you hear me?,Verbs,Can you ___ me?,rent|want|feel
+76,listen,tinglamoq,,,Listen to the teacher.,Verbs,___ to the teacher.,feel|lie|look
+76,say,aytmoq,,,What did you say?,Verbs,What did you ___?,explain|understand|ask
+76,tell,aytib bermoq,,,Tell me about your family.,Verbs,___ me about your family.,dress|explain|could
+77,speak,gapirmoq,,,Do you speak English?,Verbs,Do you ___ English?,find|show|try
+77,talk,suhbatlashmoq,,,We talk on the phone every day.,Verbs,We ___ on the phone every day.,remember|like|take
+77,ask,so‘ramoq,,,Can I ask you something?,Verbs,Can I ___ you something?,laugh|grow|smile
+77,answer (verb),javob bermoq,,,Please answer the question.,Verbs,Please ___ the question.,choose|remember|learn
+77,read,o‘qimoq,,,I read a book every week.,Verbs,I ___ a book every week.,happen|book|send
+77,write,yozmoq,,,Write your name here.,Verbs,___ your name here.,send|cost|stand
+77,learn,o‘rganmoq,,,I learn ten new words every day.,Verbs,I ___ ten new words every day.,climb|repeat|get up
+77,study,o‘qimoq (ta‘lim),,,I study English at home.,Verbs,I ___ English at home.,come|check|order
+77,teach,o‘rgatmoq,,,I teach English.,Verbs,I ___ English.,look|send|find
+77,know,bilmoq,,,I know her.,Verbs,I ___ her.,explain|wash|show
+78,think,o‘ylamoq,,,I think it's a good idea.,Verbs,I ___ it's a good idea.,feel|drink|could
+78,understand,tushunmoq,,,I don't understand.,Verbs,I don't ___.,must|learn|bring
+78,remember,eslamoq,,,I remember his name.,Verbs,I ___ his name.,want|learn|must
+78,forget,unutmoq,,,Don't forget your keys.,Verbs,Don't ___ your keys.,hear|fix|lie
+78,want,xohlamoq,,,I want a cup of tea.,Verbs,I ___ a cup of tea.,hold|use|fall
+78,need,kerak bo‘lmoq,,,I need help.,Verbs,I ___ help.,stop|help|make
+78,like,yoqtirmoq,,,I like ice cream.,Verbs,I ___ ice cream.,grow|teach|do
+78,love (verb),sevmoq,,,I love my family.,Verbs,I ___ my family.,let|agree|fall
+78,hate,yomon ko‘rmoq,,,I hate cold weather.,Verbs,I ___ cold weather.,break|book|borrow
+78,prefer,afzal ko‘rmoq,,,I prefer tea to coffee.,Verbs,I ___ tea to coffee.,take|give|show
+79,hope,umid qilmoq,,,I hope you're well.,Verbs,I ___ you're well.,rent|stop|borrow
+79,eat,yemoq,,,We eat dinner at seven.,Verbs,We ___ dinner at seven.,work|believe|catch
+79,drink (verb),ichmoq,,,I drink a lot of water.,Verbs,I ___ a lot of water.,may|practise|tell
+79,cook (verb),pishirmoq,,,My father can cook plov.,Verbs,My father can ___ plov.,repeat|understand|fix
+79,sleep,uxlamoq,,,I sleep eight hours.,Verbs,I ___ eight hours.,throw|must|show
+79,wake up,uyg‘onmoq,,,I wake up at six.,Verbs,I ___ at six.,build|talk|win
+79,get up,o‘rnidan turmoq,,,I get up early.,Verbs,I ___ early.,can|write|talk
+79,wash,yuvmoq,,,Wash your hands before dinner.,Verbs,___ your hands before dinner.,cry|call|live
+79,clean (verb),tozalamoq,,,I clean my room on Saturday.,Verbs,I ___ my room on Saturday.,forget|close|stay
+79,brush,cho‘tkalamoq,,,I brush my teeth twice a day.,Verbs,I ___ my teeth twice a day.,become|send|spell
+80,dress (verb),kiyinmoq,,,I dress quickly in the morning.,Verbs,I ___ quickly in the morning.,study|show|hope
+80,wear,kiymoq,,,I wear a uniform at work.,Verbs,I ___ a uniform at work.,hug|enjoy|prefer
+80,live,yashamoq,,,I live in Tashkent.,Verbs,I ___ in Tashkent.,could|forget|walk
+80,work (verb),ishlamoq,,,I work in a hospital.,Verbs,I ___ in a hospital.,order|check|hold
+80,play,o‘ynamoq,,,Children play in the park.,Verbs,Children ___ in the park.,hug|become|visit
+80,run,yugurmoq,,,I run in the park.,Verbs,I ___ in the park.,book|get up|try
+80,walk,yurmoq,,,I walk to school.,Verbs,I ___ to school.,wash|get up|love
+80,swim,suzmoq,,,Can you swim?,Verbs,Can you ___?,see|hold|run
+80,jump,sakramoq,,,The cat can jump high.,Verbs,The cat can ___ high.,get|keep|dress
+80,climb,tirmashmoq,,,Let's climb the mountain.,Verbs,Let's ___ the mountain.,cry|break|work
+81,sit,o‘tirmoq,,,"Sit down, please.",Verbs,"___ down, please.",open|come|feel
+81,stand,turmoq,,,"Stand up, please.",Verbs,"___ up, please.",should|wake up|happen
+81,lie,yotmoq,,,I lie on the sofa.,Verbs,I ___ on the sofa.,may|drink|kiss
+81,open (verb),ochmoq,,,"Open the window, please.",Verbs,"___ the window, please.",could|visit|have
+81,close,yopmoq,,,Close your books.,Verbs,___ your books.,save|cut|open
+81,start,boshlamoq,,,The lessons start at eight.,Verbs,The lessons ___ at eight.,decide|agree|fix
+81,begin,boshlamoq,,,Let's begin the lesson.,Verbs,Let's ___ the lesson.,tell|pass|grow
+81,finish,tugatmoq,,,I finish work at six.,Verbs,I ___ work at six.,take|prefer|live
+81,stop,to‘xtamoq,,,Stop! The light is red.,Verbs,___! The light is red.,sit|laugh|jump
+81,help,yordam bermoq,,,Can you help me?,Verbs,Can you ___ me?,remember|clean|cook
+82,try,urinmoq,,,Try this cake.,Verbs,___ this cake.,tell|learn|smile
+82,use,ishlatmoq,,,Can I use your phone?,Verbs,Can I ___ your phone?,catch|build|move
+82,find,topmoq,,,I can't find my bag.,Verbs,I can't ___ my bag.,count|think|stand
+82,lose,yo‘qotmoq,,,Don't lose your ticket.,Verbs,Don't ___ your ticket.,see|write|repeat
+82,win,yutmoq,,,I want to win the game.,Verbs,I want to ___ the game.,send|be|prefer
+82,call,qo‘ng‘iroq qilmoq,,,Call me tonight.,Verbs,___ me tonight.,practise|hold|plan
+82,send,yubormoq,,,Send me a photo.,Verbs,___ me a photo.,agree|lie|born
+82,bring,olib kelmoq,,,Bring your book tomorrow.,Verbs,___ your book tomorrow.,marry|study|find
+82,carry,ko‘tarib yurmoq,,,Can you carry this bag?,Verbs,Can you ___ this bag?,think|look|live
+82,wait,kutmoq,,,Wait for me!,Verbs,___ for me!,walk|teach|show
+83,meet,uchrashmoq,,,Let's meet at five.,Verbs,Let's ___ at five.,be|get|lend
+83,stay,qolmoq,,,I stay at home on Sunday.,Verbs,I ___ at home on Sunday.,speak|get up|do
+83,move,"ko‘chmoq, harakatlanmoq",,,We move to a new flat next month.,Verbs,We ___ to a new flat next month.,give|remember|hold
+83,turn,burilmoq,,,Turn right at the bank.,Verbs,___ right at the bank.,say|born|keep
+83,show,ko‘rsatmoq,,,Show me your photos.,Verbs,___ me your photos.,should|borrow|understand
+83,change,o‘zgartirmoq,,,I want to change my phone.,Verbs,I want to ___ my phone.,give|cook|will
+83,choose,tanlamoq,,,Choose one colour.,Verbs,___ one colour.,cost|will|wake up
+83,decide,qaror qilmoq,,,I can't decide.,Verbs,I can't ___.,meet|count|marry
+83,keep,saqlamoq,,,Keep the change.,Verbs,___ the change.,throw|hate|rent
+83,let,ruxsat bermoq,,,Let me help you.,Verbs,___ me help you.,decide|become|lend
+84,build,qurmoq,,,They build new houses here.,Verbs,They ___ new houses here.,keep|take|walk
+84,break,sindirmoq,,,Don't break the glass!,Verbs,Don't ___ the glass!,answer|smile|borrow
+84,fix,tuzatmoq,,,Can you fix my bike?,Verbs,Can you ___ my bike?,look|prefer|lose
+84,cut,kesmoq,,,"Cut the bread, please.",Verbs,"___ the bread, please.",get up|move|meet
+84,grow,o‘smoq,,,Trees grow slowly.,Verbs,Trees ___ slowly.,run|teach|meet
+84,fall,yiqilmoq,,,"Be careful, don't fall!",Verbs,"Be careful, don't ___!",carry|go|take
+84,throw,otmoq,,,Throw the ball to me.,Verbs,___ the ball to me.,run|hug|fall
+84,catch,ushlamoq,,,Catch the ball!,Verbs,___ the ball!,have|do|wait
+84,hold,ushlab turmoq,,,Hold my hand.,Verbs,___ my hand.,sit|keep|cook
+84,push,itarmoq,,,Push the door.,Verbs,___ the door.,take|brush|remember
+85,pull,tortmoq,,,Pull the door to open it.,Verbs,___ the door to open it.,take|keep|enjoy
+85,laugh,kulmoq,,,The children laugh a lot.,Verbs,The children ___ a lot.,send|get|feel
+85,smile,jilmaymoq,,,Smile for the photo!,Verbs,___ for the photo!,wake up|throw|laugh
+85,cry,yig‘lamoq,,,"Don't cry, please.",Verbs,"Don't ___, please.",run|prefer|lie
+85,feel,his qilmoq,,,I feel good today.,Verbs,I ___ good today.,hate|sit|should
+85,believe,ishonmoq,,,I believe you.,Verbs,I ___ you.,smile|cost|call
+85,agree,rozi bo‘lmoq,,,I agree with you.,Verbs,I ___ with you.,cut|bring|happen
+85,explain,tushuntirmoq,,,Can you explain this word?,Verbs,Can you ___ this word?,would|choose|stop
+85,repeat,takrorlamoq,,,Repeat after me.,Verbs,___ after me.,born|dress|finish
+85,spell,harflab aytmoq,,,How do you spell your name?,Verbs,How do you ___ your name?,would|use|borrow
+86,count,sanamoq,,,Count from one to ten.,Verbs,___ from one to ten.,give|visit|will
+86,pass,o‘tmoq,,,I want to pass my exam.,Verbs,I want to ___ my exam.,hear|born|count
+86,fail,yiqilmoq (imtihondan),,,Don't fail the test!,Verbs,Don't ___ the test!,use|believe|cut
+86,borrow,qarzga olmoq,,,Can I borrow your pen?,Verbs,Can I ___ your pen?,start|repeat|drink
+86,lend,qarzga bermoq,,,Can you lend me some money?,Verbs,Can you ___ me some money?,cost|finish|wake up
+86,invite,taklif qilmoq,,,I invite you to my party.,Verbs,I ___ you to my party.,come|let|jump
+86,visit (verb),mehmonga bormoq,,,I visit my grandmother every week.,Verbs,I ___ my grandmother every week.,stop|start|find
+86,enjoy,zavq olmoq,,,Enjoy your meal!,Verbs,___ your meal!,open|work|fail
+86,happen,sodir bo‘lmoq,,,When did it happen?,Verbs,When did it ___?,kiss|plan|stay
+86,become,bo‘lib qolmoq,,,She wants to become a doctor.,Verbs,She wants to ___ a doctor.,lose|wait|do
+87,die,o‘lmoq,,,Plants die without water.,Verbs,Plants ___ without water.,practise|have|could
+87,born,tug‘ilgan,,,I was born in 1995.,Verbs,I was ___ in 1995.,laugh|should|run
+87,marry,turmush qurmoq,,,They will marry in June.,Verbs,They will ___ in June.,borrow|turn|ask
+87,kiss,o‘pmoq,,,Kiss your grandmother goodbye.,Verbs,___ your grandmother goodbye.,try|swim|need
+87,hug,quchoqlamoq,,,Give me a hug!,Verbs,Give me a ___!,plan|hope|help
+87,plan,rejalashtirmoq,,,We plan to go to Samarkand.,Verbs,We ___ to go to Samarkand.,build|decide|forget
+87,practise,mashq qilmoq,,,Practise English every day.,Verbs,___ English every day.,become|change|bring
+87,check,tekshirmoq,,,Check your answers.,Verbs,___ your answers.,need|eat|hug
+87,order,buyurtma qilmoq,,,Can I order now?,Verbs,Can I ___ now?,pass|run|teach
+87,book (verb),band qilmoq,,,I want to book a room.,Verbs,I want to ___ a room.,get up|move|wear
+88,rent,ijaraga olmoq,,,We rent a flat.,Verbs,We ___ a flat.,wait|study|prefer
+88,cost (verb),narxi bo‘lmoq,,,How much do the tickets cost?,Verbs,How much do the tickets ___?,run|die|try
+88,save,"tejamoq, saqlamoq",,,I save money for a new car.,Verbs,I ___ money for a new car.,wait|hug|find
+88,can,qila olmoq,,,I can swim.,Verbs,I ___ swim.,see|know|sleep
+88,must,"shart, kerak",,,You must wear a seatbelt.,Verbs,You ___ wear a seatbelt.,call|jump|laugh
+88,should,kerak (maslahat),,,You should see a doctor.,Verbs,You ___ see a doctor.,kiss|turn|need
+88,will,-adi (kelasi zamon),,,I will call you tomorrow.,Verbs,I ___ call you tomorrow.,born|pull|think
+88,would,bo‘lardi,,,I would like a coffee.,Verbs,I ___ like a coffee.,dress|do|close
+88,could,qila olardi,,,Could you help me?,Verbs,___ you help me?,will|make|count
+88,may (verb),mumkin,,,May I come in?,Verbs,___ I come in?,count|ask|sleep
+89,I,men,,,I am a student.,Pronouns & determiners,___ am a student.,this|you|anything
+89,you,"sen, siz",,,You are my friend.,Pronouns & determiners,___ are my friend.,them|that|all
+89,he,u (erkak),,,He is a doctor.,Pronouns & determiners,___ is a doctor.,that|both|more
+89,she,u (ayol),,,She is my sister.,Pronouns & determiners,___ is my sister.,them|both|some
+89,it,u (narsa),,,It is a cat.,Pronouns & determiners,___ is a cat.,myself|no one|he
+89,we,biz,,,We are from Uzbekistan.,Pronouns & determiners,___ are from Uzbekistan.,some|something|someone
+89,they,ular,,,They are at school.,Pronouns & determiners,___ are at school.,both|myself|its
+89,me,"meni, menga",,,Call me tomorrow.,Pronouns & determiners,Call ___ tomorrow.,his|it|an
+89,him,uni (erkak),,,I know him.,Pronouns & determiners,I know ___.,them|every|her
+89,her,"uni (ayol), uning",,,I like her.,Pronouns & determiners,I like ___.,an|every|somebody
+90,us,bizni,,,Come with us.,Pronouns & determiners,Come with ___.,any|everyone|her
+90,them,ularni,,,I see them every day.,Pronouns & determiners,I see ___ every day.,a|most|this
+90,my,mening,,,This is my bag.,Pronouns & determiners,This is ___ bag.,I|their|her
+90,your,"sening, sizning",,,What's your name?,Pronouns & determiners,What's ___ name?,these|it|me
+90,his,uning (erkak),,,His car is red.,Pronouns & determiners,___ car is red.,everything|your|you
+90,its,uning (narsa),,,The dog is eating its food.,Pronouns & determiners,The dog is eating ___ food.,they|my|most
+90,our,bizning,,,Our house is big.,Pronouns & determiners,___ house is big.,it|its|another
+90,their,ularning,,,Their children are at school.,Pronouns & determiners,___ children are at school.,all|less|she
+90,mine,meniki,,,This book is mine.,Pronouns & determiners,This book is ___.,all|it|he
+90,yours,seniki,,,Is this pen yours?,Pronouns & determiners,Is this pen ___?,an|everything|mine
+91,myself,o‘zim,,,I did it myself.,Pronouns & determiners,I did it ___.,she|this|any
+91,this,bu,,,This is my brother.,Pronouns & determiners,___ is my brother.,they|everyone|we
+91,that,"u, o‘sha",,,Who is that man?,Pronouns & determiners,Who is ___ man?,anything|each|myself
+91,these,bular,,,These shoes are new.,Pronouns & determiners,___ shoes are new.,somebody|any|each
+91,those,"ular, o‘shalar",,,Those apples are green.,Pronouns & determiners,___ apples are green.,each|your|it
+91,a,bir (artikl),,,I have a dog.,Pronouns & determiners,I have ___ dog.,all|it|your
+91,an,bir (artikl),,,I eat an apple every day.,Pronouns & determiners,I eat ___ apple every day.,your|this|other
+91,the,aniq artikl,,,The sun is hot.,Pronouns & determiners,___ sun is hot.,them|his|a
+91,some,"biroz, ba‘zi",,,I want some water.,Pronouns & determiners,I want ___ water.,my|everyone|an
+91,any,"biror, hech qanday",,,Do you have any brothers?,Pronouns & determiners,Do you have ___ brothers?,less|your|everything
+92,all,hamma,,,All the students are here.,Pronouns & determiners,___ the students are here.,that|every|other
+92,every,har bir,,,I study every day.,Pronouns & determiners,I study ___ day.,he|yours|that
+92,each,har biri,,,Each student has a book.,Pronouns & determiners,___ student has a book.,your|something|mine
+92,many,ko‘p (sanaladigan),,,I have many friends.,Pronouns & determiners,I have ___ friends.,some|everything|she
+92,much,ko‘p (sanalmaydigan),,,I don't have much time.,Pronouns & determiners,I don't have ___ time.,these|every|anything
+92,a lot of,ko‘p,,,There are a lot of people here.,Pronouns & determiners,There are ___ people here.,its|we|any
+92,few,oz (sanaladigan),,,I have a few friends in London.,Pronouns & determiners,I have a ___ friends in London.,much|me|the
+92,less,kamroq,,,Eat less sugar.,Pronouns & determiners,Eat ___ sugar.,each|another|her
+92,more,ko‘proq,,,Can I have more tea?,Pronouns & determiners,Can I have ___ tea?,a|that|many
+92,most,eng ko‘p,,,Most people like music.,Pronouns & determiners,___ people like music.,he|this|every
+93,other,boshqa,,,Where is the other shoe?,Pronouns & determiners,Where is the ___ shoe?,both|no one|yours
+93,another,yana bir,,,Can I have another cup?,Pronouns & determiners,Can I have ___ cup?,their|her|less
+93,both,ikkalasi,,,Both my sisters are teachers.,Pronouns & determiners,___ my sisters are teachers.,me|him|the
+93,no one,hech kim,,,No one is at home.,Pronouns & determiners,___ is at home.,another|everyone|I
+93,nobody,hech kim,,,Nobody knows the answer.,Pronouns & determiners,___ knows the answer.,those|all|everyone
+93,nothing,hech narsa,,,There is nothing in the box.,Pronouns & determiners,There is ___ in the box.,his|an|less
+93,something,nimadir,,,I want to eat something.,Pronouns & determiners,I want to eat ___.,he|somebody|nothing
+93,someone,kimdir,,,Someone is at the door.,Pronouns & determiners,___ is at the door.,somebody|you|thing
+93,somebody,kimdir,,,Somebody called you.,Pronouns & determiners,___ called you.,both|my|we
+93,anything,biror narsa,,,Do you need anything?,Pronouns & determiners,Do you need ___?,less|many|we
+94,everything,hamma narsa,,,Everything is fine.,Pronouns & determiners,___ is fine.,a lot of|their|my
+94,everyone,hamma,,,"Hello, everyone!",Pronouns & determiners,"Hello, ___!",he|those|both
+94,everybody,hamma,,,Everybody likes him.,Pronouns & determiners,___ likes him.,nobody|much|both
+94,thing,narsa,,,What's that thing?,Pronouns & determiners,What's that ___?,any|anything|they
+94,what,nima,,,What is this?,Question words & conjunctions,___ is this?,even|who|too
+94,who,kim,,,Who is she?,Question words & conjunctions,___ is she?,than|what|how
+94,where,qayerda,,,Where do you live?,Question words & conjunctions,___ do you live?,so|whose|who
+94,when,qachon,,,When is your birthday?,Question words & conjunctions,___ is your birthday?,only|how old|whose
+94,why,nega,,,Why are you late?,Question words & conjunctions,___ are you late?,even|whose|who
+94,how,qanday,,,How are you?,Question words & conjunctions,___ are you?,who|than|but
+95,which,qaysi,,,Which colour do you like?,Question words & conjunctions,___ colour do you like?,how old|what|how much
+95,whose,kimning,,,Whose bag is this?,Question words & conjunctions,___ bag is this?,even|also|when
+95,how much,qancha (narx),,,How much is this?,Question words & conjunctions,___ is this?,how many|and|when
+95,how many,nechta,,,How many brothers do you have?,Question words & conjunctions,___ brothers do you have?,only|where|but
+95,how old,necha yosh,,,How old are you?,Question words & conjunctions,___ are you?,but|too|even
+95,and,va,,,I like tea and coffee.,Question words & conjunctions,I like tea ___ coffee.,where|who|but
+95,but,lekin,,,"I like tea, but I don't like coffee.",Question words & conjunctions,"I like tea, ___ I don't like coffee.",and|why|how
+95,or,yoki,,,Tea or coffee?,Question words & conjunctions,Tea ___ coffee?,whose|where|how many
+95,so,shuning uchun,,,"It's cold, so I'm wearing a coat.",Question words & conjunctions,"It's cold, ___ I'm wearing a coat.",who|where|or
+95,because,chunki,,,I'm tired because I worked a lot.,Question words & conjunctions,I'm tired ___ I worked a lot.,if|how|even
+96,if,agar,,,"If it rains, I stay at home.",Question words & conjunctions,"___ it rains, I stay at home.",who|too|because
+96,than,...dan (qiyoslash),,,My brother is taller than me.,Question words & conjunctions,My brother is taller ___ me.,only|too|if
+96,also,ham,,,I also speak Russian.,Question words & conjunctions,I ___ speak Russian.,whose|if|than
+96,too,"ham, juda",,,I like it too.,Question words & conjunctions,I like it ___.,so|or|what
+96,only,faqat,,,I have only one brother.,Question words & conjunctions,I have ___ one brother.,who|how old|when
+96,even,hatto,,,He works even on Sunday.,Question words & conjunctions,He works ___ on Sunday.,how many|because|where
+96,in,ichida,,,The cat is in the box.,Prepositions & adverbs,The cat is ___ the box.,above|together|with
+96,on,ustida,,,The book is on the table.,Prepositions & adverbs,The book is ___ the table.,with|in front of|under
+96,under,tagida,,,The dog is under the table.,Prepositions & adverbs,The dog is ___ the table.,between|in|about
+96,at,...da,,,I'm at home.,Prepositions & adverbs,I'm ___ home.,in front of|still|next to
+97,behind,orqasida,,,The garden is behind the house.,Prepositions & adverbs,The garden is ___ the house.,always|into|just
+97,in front of,oldida,,,The car is in front of the house.,Prepositions & adverbs,The car is ___ the house.,outside|before|already
+97,next to,yonida,,,The bank is next to the school.,Prepositions & adverbs,The bank is ___ the school.,with|very|in
+97,between,orasida,,,The shop is between the bank and the café.,Prepositions & adverbs,The shop is ___ the bank and the café.,with|already|at
+97,near (prep),yaqinida,,,I live near the park.,Prepositions & adverbs,I live ___ the park.,above|before|for
+97,above,yuqorisida,,,The picture is above the sofa.,Prepositions & adverbs,The picture is ___ the sofa.,about|inside|behind
+97,into,ichiga,,,Come into the room.,Prepositions & adverbs,Come ___ the room.,just|for|between
+97,out of,ichidan tashqariga,,,Get out of the car.,Prepositions & adverbs,Get ___ the car.,often|in|slowly
+97,from,...dan,,,I'm from Uzbekistan.,Prepositions & adverbs,I'm ___ Uzbekistan.,down|really|just
+97,to,...ga,,,I go to school every day.,Prepositions & adverbs,I go ___ school every day.,in|here|behind
+98,with,bilan,,,I live with my parents.,Prepositions & adverbs,I live ___ my parents.,well|after|between
+98,without,...siz,,,I drink tea without sugar.,Prepositions & adverbs,I drink tea ___ sugar.,there|into|about
+98,for,uchun,,,This gift is for you.,Prepositions & adverbs,This gift is ___ you.,always|between|next to
+98,about,haqida,,,This book is about animals.,Prepositions & adverbs,This book is ___ animals.,under|slowly|really
+98,before,oldin,,,Wash your hands before dinner.,Prepositions & adverbs,Wash your hands ___ dinner.,again|to|with
+98,after,keyin,,,I go home after work.,Prepositions & adverbs,I go home ___ work.,with|behind|always
+98,during,davomida,,,Don't talk during the lesson.,Prepositions & adverbs,Don't talk ___ the lesson.,with|for|between
+98,until,...gacha,,,I work until six.,Prepositions & adverbs,I work ___ six.,about|quickly|here
+98,up,yuqoriga,,,Go up the stairs.,Prepositions & adverbs,Go ___ the stairs.,above|again|out of
+98,down,pastga,,,"Sit down, please.",Prepositions & adverbs,"Sit ___, please.",quickly|into|between
+99,inside,ichkarida,,,Let's go inside. It's cold.,Prepositions & adverbs,Let's go ___. It's cold.,from|for|until
+99,outside,tashqarida,,,The children are playing outside.,Prepositions & adverbs,The children are playing ___.,sometimes|between|again
+99,here,bu yerda,,,Come here!,Prepositions & adverbs,Come ___!,together|quickly|slowly
+99,there,u yerda,,,My school is over there.,Prepositions & adverbs,My school is over ___.,slowly|already|just
+99,very,juda,,,It's very hot today.,Prepositions & adverbs,It's ___ hot today.,with|above|next to
+99,really,haqiqatan,,,I really like this song.,Prepositions & adverbs,I ___ like this song.,to|between|very
+99,always,doim,,,I always drink tea in the morning.,Prepositions & adverbs,I ___ drink tea in the morning.,in front of|usually|at
+99,usually,odatda,,,I usually walk to work.,Prepositions & adverbs,I ___ walk to work.,sometimes|about|in front of
+99,often,tez-tez,,,I often go to the cinema.,Prepositions & adverbs,I ___ go to the cinema.,next to|up|usually
+99,sometimes,ba‘zan,,,I sometimes eat fast food.,Prepositions & adverbs,I ___ eat fast food.,already|for|very
+100,never,hech qachon,,,I never smoke.,Prepositions & adverbs,I ___ smoke.,just|up|usually
+100,again,yana,,,"Say it again, please.",Prepositions & adverbs,"Say it ___, please.",up|on|under
+100,already,allaqachon,,,I have already eaten.,Prepositions & adverbs,I have ___ eaten.,on|here|very
+100,still,hali ham,,,He is still at work.,Prepositions & adverbs,He is ___ at work.,well|for|really
+100,yet,hali,,,I haven't finished yet.,Prepositions & adverbs,I haven't finished ___.,on|down|here
+100,just,hozirgina,,,I've just arrived.,Prepositions & adverbs,I've ___ arrived.,often|slowly|behind
+100,together,birga,,,We study together.,Prepositions & adverbs,We study ___.,in|inside|again
+100,well,yaxshi (ravish),,,She speaks English well.,Prepositions & adverbs,She speaks English ___.,there|always|on
+100,quickly,tezda,,,Come here quickly!,Prepositions & adverbs,Come here ___!,outside|after|into
+100,slowly,sekin,,,Please speak slowly.,Prepositions & adverbs,Please speak ___.,down|here|inside

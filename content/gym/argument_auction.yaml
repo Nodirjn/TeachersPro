@@ -1,0 +1,84 @@
+# Critical Thinking Gym — 8. Argument Auction
+# Students get 100 virtual coins (reset every auction, no real money) and bid on the
+# arguments they think are strongest. quality: strong | medium | weak; weakness names
+# what is wrong (relevance, logic, evidence, generalisation, importance).
+
+activity: argument_auction
+sets:
+  - id: aa-school-start
+    title: Later school start
+    topic: School life
+    grades: [10, 11]
+    level: beginner
+    statement: School should start at 9:00 instead of 8:00.
+    cards:
+      - text: Teenagers' body clocks make them sleepy early in the morning, so a later start helps them concentrate.
+        quality: strong
+        why: It explains a real biological cause and its effect on learning.
+      - text: With a later start, students could have breakfast at home instead of skipping it.
+        quality: medium
+        why: Practical and relevant, but not everyone skips breakfast.
+      - text: All my friends want to sleep longer.
+        quality: weak
+        weakness: generalisation
+        why: What friends want isn't evidence, and "all" is a generalisation.
+      - text: 9:00 is a nicer number than 8:00.
+        quality: weak
+        weakness: relevance
+        why: Not a real reason at all.
+      - text: Parents who start work at 8:00 might find it harder to bring children to school.
+        quality: medium
+        why: A sensible counter-point that must be considered.
+
+  - id: aa-ban-cars-schools
+    title: Car-free school streets
+    topic: City life
+    grades: [10, 11]
+    level: intermediate
+    statement: Cars should be banned from streets around schools at the start and end of the day.
+    cards:
+      - text: Fewer cars near schools means fewer accidents involving children.
+        quality: strong
+        why: Child safety is a serious, directly related benefit.
+      - text: Children would breathe cleaner air while waiting outside school.
+        quality: strong
+        why: Relevant health benefit with a clear cause and effect.
+      - text: Cars are bad and should be banned everywhere.
+        quality: weak
+        weakness: generalisation
+        why: Too extreme and doesn't focus on schools.
+      - text: Some disabled students rely on being driven to the school gate.
+        quality: medium
+        why: An important practical problem that a good rule must solve.
+      - text: If we allow cars, soon there will be no children walking anywhere in the country.
+        quality: weak
+        weakness: logic
+        why: A slippery-slope exaggeration.
+
+  - id: aa-exams
+    title: Final exams
+    topic: Education
+    grades: [11]
+    level: advanced
+    statement: Final exams should be replaced by continuous assessment during the year.
+    cards:
+      - text: One exam day can be affected by illness or stress, while continuous assessment shows performance over many months.
+        quality: strong
+        why: Identifies a real weakness of exams and how the alternative fixes it.
+      - text: Continuous assessment encourages students to work regularly instead of cramming at the end.
+        quality: strong
+        why: Logical and connected to learning quality.
+      - text: Teachers might be biased when they give marks throughout the year.
+        quality: medium
+        why: A serious counter-argument about fairness.
+      - text: Exams are old-fashioned because they have existed for centuries.
+        quality: weak
+        weakness: logic
+        why: Age alone doesn't make something bad.
+      - text: A famous singer said she hated exams.
+        quality: weak
+        weakness: evidence
+        why: A celebrity's feeling is not evidence.
+      - text: Universities in many countries already use a mix of coursework and exams successfully.
+        quality: medium
+        why: Relevant evidence, but it supports mixing, not fully replacing exams.

@@ -1,0 +1,457 @@
+# Debate Club — critical thinking game 2 (grades 10–11).
+# Each debate has a motion and three stages:
+#   1. sort: 6 statements → for / against / irrelevant (1 point each)
+#   2. evidence: the strongest, evidence-based argument out of 3 (2 points)
+#   3. conclusion: the balanced conclusion out of 3 (2 points)
+# `answer` is 1-based. All texts are original; `units` only names the matching Prepare units.
+
+debates:
+  - id: 1
+    title: Uniform Day
+    emoji: "👔"
+    units: "G10: U2 In fashion · G11: U1 Going shopping"
+    motion: School uniforms should be compulsory.
+    statements:
+      - text: Uniforms stop students from comparing expensive clothes.
+        side: for
+        why: Less pressure to wear brands supports the motion.
+      - text: Families don't have to buy many different outfits for school.
+        side: for
+        why: Saving money for parents is a reason to have uniforms.
+      - text: Students can't show their personal style with a uniform.
+        side: against
+        why: Losing self-expression is an argument against uniforms.
+      - text: A uniform can be uncomfortable in very hot weather.
+        side: against
+        why: Comfort and health are reasons against a fixed uniform.
+      - text: The school canteen sells sandwiches and juice.
+        side: irrelevant
+        why: The canteen menu says nothing about uniforms.
+      - text: Many students walk to school in the morning.
+        side: irrelevant
+        why: How students travel doesn't help either side.
+    evidence:
+      question: Which argument FOR uniforms is the strongest?
+      options:
+        - text: Uniforms look nice, everyone knows that.
+          why: This is only an opinion ("everyone knows") with no evidence.
+        - text: In a survey at our school, 64% of students said they worry less about clothes since uniforms started.
+          why: It gives real data from a survey, so it is the strongest.
+        - text: All the best schools in the world have uniforms.
+          why: This is a sweeping claim that is not true and not checked.
+      answer: 2
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Uniforms are terrible and should be banned everywhere.
+          why: Too extreme — it ignores the money and pressure arguments.
+        - text: Uniforms can reduce pressure and cost, but schools should let students choose comfortable versions, for example for hot weather.
+          why: It accepts the benefits and answers the problems on the other side.
+        - text: Students should wear exactly what the head teacher wears.
+          why: This is not supported by any argument in the debate.
+      answer: 2
+
+  - id: 2
+    title: Sport Every Day
+    emoji: "⚽"
+    units: "G10: U4 Champions, U11 A healthy future · G11: U6 Take care of yourself"
+    motion: Students should do sport at school every day.
+    statements:
+      - text: Daily exercise helps teenagers sleep better and feel less stressed.
+        side: for
+        why: Health benefits support daily sport.
+      - text: Children who move more often concentrate better in lessons.
+        side: for
+        why: Better concentration is a reason for the motion.
+      - text: Less time would be left for exam subjects like maths.
+        side: against
+        why: Losing lesson time is an argument against daily sport.
+      - text: Some students with health problems can't do hard exercise every day.
+        side: against
+        why: Not every student can safely do it daily.
+      - text: Football is popular in many countries.
+        side: irrelevant
+        why: The popularity of football doesn't prove daily sport is good or bad.
+      - text: The sports teacher has a blue car.
+        side: irrelevant
+        why: The teacher's car has nothing to do with the motion.
+    evidence:
+      question: Which argument FOR daily sport is the strongest?
+      options:
+        - text: My cousin plays sport every day and he is a genius.
+          why: One person's example can't prove a rule for everyone.
+        - text: Sport is fun, so it must be good for learning.
+          why: '"Fun" doesn''t automatically mean it helps learning — this is a weak jump.'
+        - text: The WHO recommends 60 minutes of activity a day for teenagers, and most teenagers do much less.
+          why: It uses a trusted source and a clear fact.
+      answer: 3
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Schools should replace maths with sport.
+          why: Too extreme — it ignores the time-for-learning argument.
+        - text: Short daily activity, like 20 minutes of movement, can bring health benefits without taking much time from lessons, and it should be adapted for students with health problems.
+          why: It keeps the benefits and solves both problems on the other side.
+        - text: Sport is a waste of time for good students.
+          why: This ignores the strong health evidence.
+      answer: 2
+
+  - id: 3
+    title: City or Village?
+    emoji: "🏙️"
+    units: "G10: U6 City life · G11: U15 City or country?"
+    motion: Teenagers have a better life in the city than in the countryside.
+    statements:
+      - text: Cities have more schools, clubs and libraries for young people.
+        side: for
+        why: More opportunities support the city side.
+      - text: It is easier to find a part-time job in a city.
+        side: for
+        why: Job chances are a reason for the city.
+      - text: The air in villages is cleaner and healthier.
+        side: against
+        why: A healthier environment supports the countryside.
+      - text: Life in the countryside is quieter and safer for walking alone.
+        side: against
+        why: Safety and calm are arguments against the motion.
+      - text: Tashkent was founded more than 2,000 years ago.
+        side: irrelevant
+        why: A historical fact doesn't tell us where teenagers live better today.
+      - text: Some people prefer tea to coffee.
+        side: irrelevant
+        why: Drink preferences are not connected to the motion.
+    evidence:
+      question: Which argument FOR the city is the strongest?
+      options:
+        - text: Everybody wants to live in a big city these days.
+          why: '"Everybody" is an exaggeration with no evidence.'
+        - text: In our region, the city has 12 free sports and art clubs for teenagers, but the nearest village has only 1.
+          why: It compares real numbers, so it is the strongest.
+        - text: Cities are better because they are cities.
+          why: This repeats the claim without any reason (circular argument).
+      answer: 2
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Cities give more opportunities, while villages give a healthier, calmer life; the better place depends on what a teenager needs.
+          why: It accepts strong points from both sides.
+        - text: Nobody should live in villages any more.
+          why: Too extreme — it ignores health and safety arguments.
+        - text: Cities are dangerous, so all teenagers should move to villages.
+          why: Too extreme and not supported by the debate.
+      answer: 1
+
+  - id: 4
+    title: Go Abroad
+    emoji: "✈️"
+    units: "G10: U8 Going away · G11: U12 Getting around"
+    motion: Every teenager should travel abroad before finishing school.
+    statements:
+      - text: Travelling abroad helps you practise a foreign language in real life.
+        side: for
+        why: Language practice is a strong reason for the motion.
+      - text: Meeting people from other cultures makes you more open-minded.
+        side: for
+        why: Cultural understanding supports travelling.
+      - text: Many families cannot pay for flights and hotels.
+        side: against
+        why: Cost means "every teenager" is not realistic.
+      - text: You can learn about other cultures online or in your own country too.
+        side: against
+        why: It shows travel is not the only way to get the benefit.
+      - text: Planes are faster than trains.
+        side: irrelevant
+        why: The speed of transport doesn't help either side.
+      - text: Summer holidays start in June.
+        side: irrelevant
+        why: The date of the holidays isn't an argument.
+    evidence:
+      question: Which argument FOR travelling is the strongest?
+      options:
+        - text: A study of exchange students found that 80% spoke the language more confidently after a month abroad.
+          why: It is based on research with a clear result.
+        - text: Travelling is cool and all my friends want to go.
+          why: '"All my friends" is peer pressure, not evidence.'
+        - text: If you don't travel, you will never be successful.
+          why: An extreme claim with no proof.
+      answer: 1
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Travel is useless; students should stay at home.
+          why: Too extreme — it ignores the language and culture benefits.
+        - text: Travelling abroad is very useful, but because it costs a lot, schools could also offer cheaper options like exchanges, online partners or trips inside the country.
+          why: It keeps the benefits and answers the cost problem.
+        - text: The government should pay for every teenager to travel every year.
+          why: Not realistic and not discussed in the debate.
+      answer: 2
+
+  - id: 5
+    title: Fast Food Zone
+    emoji: "🍔"
+    units: "G10: U10 Taste this!, U11 A healthy future · G11: U14 Let's cook!"
+    motion: Fast-food shops near schools should be closed.
+    statements:
+      - text: Students eat less junk food when it is not next to the school.
+        side: for
+        why: Less unhealthy food supports the motion.
+      - text: Too much sugar and fat can make it hard to concentrate in the afternoon.
+        side: for
+        why: Health and learning effects support closing them.
+      - text: The shops give jobs to local people.
+        side: against
+        why: Losing jobs is an argument against closing them.
+      - text: Students can still buy fast food in other places, so closing them may not change much.
+        side: against
+        why: It questions whether the plan would really work.
+      - text: Pizza was first made in Italy.
+        side: irrelevant
+        why: Where pizza comes from doesn't help the debate.
+      - text: Many students like listening to music.
+        side: irrelevant
+        why: Music has no link to the motion.
+    evidence:
+      question: Which argument FOR the motion is the strongest?
+      options:
+        - text: Fast food is disgusting, I never eat it.
+          why: A personal feeling, not evidence.
+        - text: Fast food shops are owned by bad people.
+          why: An attack on people, not on the issue.
+        - text: In one city, after fast-food shops were moved 400 m away from schools, students bought 25% fewer sugary snacks.
+          why: It gives a real example with a measured result.
+      answer: 3
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: All fast food should be banned in the whole country.
+          why: Too extreme — the debate was about shops near schools.
+        - text: Fast food is fine, schools shouldn't care what students eat.
+          why: It ignores the health and learning evidence.
+        - text: Limiting fast food near schools could help students' health, but it works best together with healthy, tasty school meals, and shop owners need time to change.
+          why: It accepts the evidence and answers the jobs problem.
+      answer: 3
+
+  - id: 6
+    title: Zoo Talk
+    emoji: "🦁"
+    units: "G10: U12 Incredible wildlife · G11: U10 Animals in danger"
+    motion: Zoos should be closed.
+    statements:
+      - text: Wild animals have much less space in a zoo than in nature.
+        side: for
+        why: Poor living space supports closing zoos.
+      - text: Some animals in zoos show signs of stress, like walking in circles.
+        side: for
+        why: Animal welfare is a reason for the motion.
+      - text: Good zoos help to breed animals that are in danger of extinction.
+        side: against
+        why: Protecting endangered species is an argument for keeping zoos.
+      - text: Zoos teach children about animals and nature.
+        side: against
+        why: Education is a reason to keep zoos.
+      - text: Elephants are grey.
+        side: irrelevant
+        why: The colour of elephants doesn't help either side.
+      - text: The zoo café sells ice cream.
+        side: irrelevant
+        why: The café has nothing to do with the motion.
+    evidence:
+      question: Which argument AGAINST closing zoos is the strongest?
+      options:
+        - text: I went to a zoo once and had a great day.
+          why: One nice day doesn't prove zoos are good for animals.
+        - text: Some species, like the Przewalski's horse, survived only because zoos bred them and returned them to the wild.
+          why: A real example of zoos saving a species.
+        - text: Zoos have existed for a long time, so they must be right.
+          why: '"It has always been like this" is not a reason.'
+      answer: 2
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Zoos should keep only animals they can care for properly and focus on protecting endangered species, while bad zoos should be closed.
+          why: It accepts animal welfare concerns and the conservation benefits.
+        - text: All animals should live in zoos to be safe.
+          why: Too extreme — it ignores the space and stress problems.
+        - text: Every zoo in the world must close tomorrow.
+          why: Too extreme — it ignores the conservation evidence.
+      answer: 1
+
+  - id: 7
+    title: Under 16 Online
+    emoji: "📱"
+    units: "G10: U15 Digital life · G11: U13 #no filter"
+    motion: Social media should be banned for children under 16.
+    statements:
+      - text: Spending hours on social media can make teenagers feel worse about their bodies.
+        side: for
+        why: Mental-health risks support the ban.
+      - text: Young users are more likely to meet strangers or cyberbullying online.
+        side: for
+        why: Safety risks are an argument for the motion.
+      - text: Social media helps students stay in touch with friends and family.
+        side: against
+        why: Communication is a benefit that a ban would remove.
+      - text: Many teenagers learn useful skills from educational videos and groups.
+        side: against
+        why: Learning online is an argument against a full ban.
+      - text: Smartphones were invented after computers.
+        side: irrelevant
+        why: The history of phones doesn't help either side.
+      - text: My phone case is purple.
+        side: irrelevant
+        why: A personal detail, not an argument.
+    evidence:
+      question: Which argument FOR the ban is the strongest?
+      options:
+        - text: Social media is evil and destroys everything.
+          why: Emotional and extreme words, no evidence.
+        - text: My mum says phones are bad.
+          why: One person's opinion is not proof.
+        - text: A large study found that teenagers who used social media more than 3 hours a day had twice the risk of anxiety.
+          why: It uses research with a clear number.
+      answer: 3
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Teenagers should use social media as much as they want.
+          why: It ignores the health and safety evidence.
+        - text: A full ban may be hard to control, but limits on time, safer settings and lessons about online safety can reduce the risks while keeping the benefits.
+          why: It accepts the risks and the benefits from both sides.
+        - text: The internet should be switched off for everyone.
+          why: Too extreme and not realistic.
+      answer: 2
+
+  - id: 8
+    title: Star Power
+    emoji: "🌟"
+    units: "G10: U14 On screen, U17 Talented · G11: U16 Lights, camera, action!, U18 We love celebs!"
+    motion: Celebrities are good role models for teenagers.
+    statements:
+      - text: Some celebrities show that hard work and practice lead to success.
+        side: for
+        why: Positive examples support the motion.
+      - text: Famous people often use their fame to raise money for charity.
+        side: for
+        why: Helping others is a reason they can be role models.
+      - text: Many celebrities advertise expensive or unhealthy products.
+        side: against
+        why: Bad influence is an argument against the motion.
+      - text: Social media shows only the perfect side of famous people's lives.
+        side: against
+        why: Unrealistic images can be a bad example.
+      - text: The cinema near my house has six screens.
+        side: irrelevant
+        why: The cinema has nothing to do with role models.
+      - text: Some films are longer than two hours.
+        side: irrelevant
+        why: Film length doesn't help either side.
+    evidence:
+      question: Which argument is based on evidence?
+      options:
+        - text: She has 20 million followers, so she must be a good person.
+          why: Being popular doesn't prove someone is good (logical fallacy).
+        - text: After a famous footballer talked about his reading habits, library visits by boys in his city rose by 15%.
+          why: It shows a measured effect of a celebrity's example.
+        - text: Celebrities are rich, so they know everything.
+          why: Money doesn't make someone an expert.
+      answer: 2
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: All celebrities are bad and teenagers shouldn't follow anyone.
+          why: Too extreme — some stars are positive examples.
+        - text: Teenagers should copy everything famous people do.
+          why: It ignores the bad-influence arguments.
+        - text: Some celebrities can be good role models, but teenagers should judge them by their actions, not by fame or followers.
+          why: It accepts both sides and gives a fair test.
+      answer: 3
+
+  - id: 9
+    title: Work and Study
+    emoji: "💼"
+    units: "G10: U18 The world of work · G11: U19 The world of work, U20 Making plans"
+    motion: Teenagers should have a part-time job while at school.
+    statements:
+      - text: A part-time job teaches responsibility and how to manage money.
+        side: for
+        why: Life skills support the motion.
+      - text: Work experience can help when applying for jobs later.
+        side: for
+        why: Future career benefits are a reason for the motion.
+      - text: Working many hours can leave less time for homework and sleep.
+        side: against
+        why: Effects on study and health are arguments against.
+      - text: Students might feel too tired to do well in exams.
+        side: against
+        why: Lower exam results are a risk of working.
+      - text: My uncle drives a taxi.
+        side: irrelevant
+        why: One relative's job isn't an argument for or against.
+      - text: Banks open at nine o'clock.
+        side: irrelevant
+        why: Bank hours have nothing to do with the motion.
+    evidence:
+      question: Which argument is the strongest?
+      options:
+        - text: Research shows students who work up to 10 hours a week get similar grades, but those who work more than 20 hours often get lower grades.
+          why: It is based on research and shows where the limit is.
+        - text: Everybody I know has a job, so I should have one too.
+          why: '"Everybody" is peer pressure, not evidence.'
+        - text: Jobs are boring, so they are bad for teenagers.
+          why: A personal opinion, not a reason.
+      answer: 1
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Teenagers should leave school and work full-time.
+          why: Too extreme and against all the study arguments.
+        - text: A part-time job of a few hours a week can teach useful skills, as long as it doesn't hurt sleep and study.
+          why: It keeps the benefits and limits the risks.
+        - text: Teenagers should never work until they are 25.
+          why: Too extreme — it ignores the skills and money benefits.
+      answer: 2
+
+  - id: 10
+    title: Shared = True?
+    emoji: "📰"
+    units: "G10: U16 Amazing science, U20 Seeing is believing · G11: U13 #no filter"
+    motion: If a news story is shared by many people, it is probably true.
+    statements:
+      - text: Newspapers used to be printed only on paper.
+        side: irrelevant
+        why: The history of newspapers doesn't say whether shared stories are true.
+      - text: Many people sharing a story can mean it is important to them.
+        side: for
+        why: It is a (weak) reason to think the story matters.
+      - text: Fake stories often spread faster than true ones because they are shocking.
+        side: against
+        why: It shows that many shares don't prove truth.
+      - text: People often share a story after reading only the headline.
+        side: against
+        why: Sharing without reading means shares are not a check.
+      - text: If a story is true, people will usually share it.
+        side: for
+        why: Supporters say true stories naturally get shared.
+      - text: Some people use phones with big screens.
+        side: irrelevant
+        why: Screen size has nothing to do with the motion.
+    evidence:
+      question: Which argument AGAINST the motion is the strongest?
+      options:
+        - text: The internet is full of lies, everyone knows that.
+          why: An exaggeration with no evidence.
+        - text: My friend shared a fake story once.
+          why: One example can't prove a general rule.
+        - text: A study of millions of posts found that false news reached people about six times faster than true news.
+          why: Large research with a clear result — the strongest.
+      answer: 3
+    conclusion:
+      question: Which conclusion is the most balanced?
+      options:
+        - text: Never believe anything you read online.
+          why: Too extreme — reliable sources exist online too.
+        - text: The number of shares doesn't show if a story is true; we should check the source, the date and other reliable websites.
+          why: It gives a fair rule based on the evidence.
+        - text: If more than 1,000 people share it, it is true.
+          why: This repeats the mistake of the motion.
+      answer: 2

@@ -1,0 +1,1027 @@
+{
+ "_comment": "Grammar questions for Battle. q = sentence with ___, a = right answer, w = three wrong answers. Words come from the vocab decks (beginner1000 and enterprise3).",
+ "a1": [
+  {
+   "q": "She ___ a student.",
+   "a": "is",
+   "w": [
+    "am",
+    "are",
+    "be"
+   ],
+   "topic": "to be"
+  },
+  {
+   "q": "They ___ from Uzbekistan.",
+   "a": "are",
+   "w": [
+    "is",
+    "am",
+    "be"
+   ],
+   "topic": "to be"
+  },
+  {
+   "q": "I ___ hungry now.",
+   "a": "am",
+   "w": [
+    "is",
+    "are",
+    "be"
+   ],
+   "topic": "to be"
+  },
+  {
+   "q": "___ you tired?",
+   "a": "Are",
+   "w": [
+    "Is",
+    "Am",
+    "Do"
+   ],
+   "topic": "to be"
+  },
+  {
+   "q": "My name ___ Ali.",
+   "a": "is",
+   "w": [
+    "are",
+    "am",
+    "be"
+   ],
+   "topic": "to be"
+  },
+  {
+   "q": "My brother ___ like coffee.",
+   "a": "doesn't",
+   "w": [
+    "don't",
+    "isn't",
+    "not"
+   ],
+   "topic": "present simple"
+  },
+  {
+   "q": "He ___ football every Sunday.",
+   "a": "plays",
+   "w": [
+    "play",
+    "playing",
+    "is play"
+   ],
+   "topic": "present simple"
+  },
+  {
+   "q": "___ she live in Tashkent?",
+   "a": "Does",
+   "w": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "topic": "present simple"
+  },
+  {
+   "q": "We usually ___ dinner at seven.",
+   "a": "have",
+   "w": [
+    "has",
+    "having",
+    "are have"
+   ],
+   "topic": "present simple"
+  },
+  {
+   "q": "I ___ like fish.",
+   "a": "don't",
+   "w": [
+    "doesn't",
+    "not",
+    "am not"
+   ],
+   "topic": "present simple"
+  },
+  {
+   "q": "Look! It ___.",
+   "a": "is raining",
+   "w": [
+    "rains",
+    "rain",
+    "raining"
+   ],
+   "topic": "present continuous"
+  },
+  {
+   "q": "What ___ you doing now?",
+   "a": "are",
+   "w": [
+    "do",
+    "is",
+    "does"
+   ],
+   "topic": "present continuous"
+  },
+  {
+   "q": "I ___ TV at the moment.",
+   "a": "am watching",
+   "w": [
+    "watch",
+    "watching",
+    "watches"
+   ],
+   "topic": "present continuous"
+  },
+  {
+   "q": "Yesterday I ___ to the cinema.",
+   "a": "went",
+   "w": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "She ___ her homework last night.",
+   "a": "did",
+   "w": [
+    "does",
+    "do",
+    "doing"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "___ you see the match yesterday?",
+   "a": "Did",
+   "w": [
+    "Do",
+    "Were",
+    "Was"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "They ___ at home last weekend.",
+   "a": "were",
+   "w": [
+    "was",
+    "are",
+    "been"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "We ___ a great film last Friday.",
+   "a": "watched",
+   "w": [
+    "watch",
+    "watching",
+    "watches"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "He ___ like the food at the party.",
+   "a": "didn't",
+   "w": [
+    "don't",
+    "wasn't",
+    "doesn't"
+   ],
+   "topic": "past simple"
+  },
+  {
+   "q": "Tashkent is ___ than Samarkand.",
+   "a": "bigger",
+   "w": [
+    "big",
+    "biggest",
+    "more big"
+   ],
+   "topic": "comparatives"
+  },
+  {
+   "q": "This is the ___ day of my life!",
+   "a": "best",
+   "w": [
+    "good",
+    "better",
+    "most good"
+   ],
+   "topic": "superlatives"
+  },
+  {
+   "q": "English is ___ than maths for me.",
+   "a": "easier",
+   "w": [
+    "easy",
+    "easiest",
+    "more easy"
+   ],
+   "topic": "comparatives"
+  },
+  {
+   "q": "There ___ a bank near my house.",
+   "a": "is",
+   "w": [
+    "are",
+    "am",
+    "be"
+   ],
+   "topic": "there is/are"
+  },
+  {
+   "q": "There ___ many students in the class.",
+   "a": "are",
+   "w": [
+    "is",
+    "be",
+    "has"
+   ],
+   "topic": "there is/are"
+  },
+  {
+   "q": "Is there ___ milk in the fridge?",
+   "a": "any",
+   "w": [
+    "a",
+    "many",
+    "an"
+   ],
+   "topic": "some/any"
+  },
+  {
+   "q": "How ___ money do you have?",
+   "a": "much",
+   "w": [
+    "many",
+    "lot",
+    "few"
+   ],
+   "topic": "much/many"
+  },
+  {
+   "q": "How ___ brothers do you have?",
+   "a": "many",
+   "w": [
+    "much",
+    "lot",
+    "any"
+   ],
+   "topic": "much/many"
+  },
+  {
+   "q": "She ___ swim very well.",
+   "a": "can",
+   "w": [
+    "cans",
+    "can to",
+    "is can"
+   ],
+   "topic": "can"
+  },
+  {
+   "q": "___ you speak English?",
+   "a": "Can",
+   "w": [
+    "Do can",
+    "Are",
+    "Does"
+   ],
+   "topic": "can"
+  },
+  {
+   "q": "I'm good ___ maths.",
+   "a": "at",
+   "w": [
+    "in",
+    "on",
+    "for"
+   ],
+   "topic": "prepositions"
+  },
+  {
+   "q": "My birthday is ___ May.",
+   "a": "in",
+   "w": [
+    "on",
+    "at",
+    "to"
+   ],
+   "topic": "prepositions"
+  },
+  {
+   "q": "The lesson starts ___ 9 o'clock.",
+   "a": "at",
+   "w": [
+    "in",
+    "on",
+    "by"
+   ],
+   "topic": "prepositions"
+  },
+  {
+   "q": "I'll see you ___ Monday.",
+   "a": "on",
+   "w": [
+    "in",
+    "at",
+    "to"
+   ],
+   "topic": "prepositions"
+  },
+  {
+   "q": "The cat is ___ the table.",
+   "a": "under",
+   "w": [
+    "at",
+    "to",
+    "from"
+   ],
+   "topic": "prepositions"
+  },
+  {
+   "q": "I have ___ apple and a banana.",
+   "a": "an",
+   "w": [
+    "a",
+    "the",
+    "some"
+   ],
+   "topic": "articles"
+  },
+  {
+   "q": "___ sun is very hot today.",
+   "a": "The",
+   "w": [
+    "A",
+    "An",
+    "—"
+   ],
+   "topic": "articles"
+  },
+  {
+   "q": "He is ___ engineer.",
+   "a": "an",
+   "w": [
+    "a",
+    "the",
+    "—"
+   ],
+   "topic": "articles"
+  },
+  {
+   "q": "This bag is ___. That one is yours.",
+   "a": "mine",
+   "w": [
+    "my",
+    "me",
+    "I"
+   ],
+   "topic": "pronouns"
+  },
+  {
+   "q": "___ car is that? – It's Ali's.",
+   "a": "Whose",
+   "w": [
+    "Who",
+    "Who's",
+    "Which"
+   ],
+   "topic": "question words"
+  },
+  {
+   "q": "___ do you live? – In Bukhara.",
+   "a": "Where",
+   "w": [
+    "When",
+    "What",
+    "Who"
+   ],
+   "topic": "question words"
+  },
+  {
+   "q": "These ___ my books.",
+   "a": "are",
+   "w": [
+    "is",
+    "am",
+    "be"
+   ],
+   "topic": "this/these"
+  },
+  {
+   "q": "I ___ two sisters.",
+   "a": "have",
+   "w": [
+    "has",
+    "am",
+    "having"
+   ],
+   "topic": "have/has"
+  },
+  {
+   "q": "She ___ a big house.",
+   "a": "has",
+   "w": [
+    "have",
+    "is",
+    "having"
+   ],
+   "topic": "have/has"
+  },
+  {
+   "q": "Please ___ the door.",
+   "a": "open",
+   "w": [
+    "opens",
+    "opening",
+    "to open"
+   ],
+   "topic": "imperatives"
+  }
+ ],
+ "enterprise": [
+  {
+   "q": "I ___ reading when the phone rang.",
+   "a": "was",
+   "w": [
+    "were",
+    "am",
+    "did"
+   ],
+   "topic": "past continuous"
+  },
+  {
+   "q": "They were playing football when it ___ to rain.",
+   "a": "started",
+   "w": [
+    "was starting",
+    "starts",
+    "start"
+   ],
+   "topic": "past simple vs continuous"
+  },
+  {
+   "q": "While I ___ dinner, I burnt my hand.",
+   "a": "was cooking",
+   "w": [
+    "cooked",
+    "am cooking",
+    "cook"
+   ],
+   "topic": "past continuous"
+  },
+  {
+   "q": "You ___ wear a seatbelt in the car.",
+   "a": "must",
+   "w": [
+    "can",
+    "may",
+    "would"
+   ],
+   "topic": "modals"
+  },
+  {
+   "q": "You look ill. You ___ see a doctor.",
+   "a": "should",
+   "w": [
+    "shouldn't",
+    "can't",
+    "mustn't"
+   ],
+   "topic": "modals"
+  },
+  {
+   "q": "Students ___ use phones during the exam.",
+   "a": "mustn't",
+   "w": [
+    "must",
+    "should",
+    "can"
+   ],
+   "topic": "modals"
+  },
+  {
+   "q": "You ___ to wear a uniform at our school.",
+   "a": "have",
+   "w": [
+    "has",
+    "must",
+    "should"
+   ],
+   "topic": "have to"
+  },
+  {
+   "q": "You ___ bring food. There's plenty here.",
+   "a": "don't have to",
+   "w": [
+    "mustn't",
+    "haven't to",
+    "not must"
+   ],
+   "topic": "have to"
+  },
+  {
+   "q": "That ___ be Sara. She's in London today.",
+   "a": "can't",
+   "w": [
+    "mustn't",
+    "shouldn't",
+    "needn't"
+   ],
+   "topic": "modals of deduction"
+  },
+  {
+   "q": "I ___ visit my grandma tomorrow. I've already planned it.",
+   "a": "am going to",
+   "w": [
+    "going to",
+    "will to",
+    "go to"
+   ],
+   "topic": "future forms"
+  },
+  {
+   "q": "I think it ___ rain tomorrow.",
+   "a": "will",
+   "w": [
+    "is",
+    "going",
+    "does"
+   ],
+   "topic": "future forms"
+  },
+  {
+   "q": "Look at those clouds! It's ___ rain.",
+   "a": "going to",
+   "w": [
+    "will",
+    "goes to",
+    "go"
+   ],
+   "topic": "future forms"
+  },
+  {
+   "q": "The train ___ at 6:15 tomorrow morning.",
+   "a": "leaves",
+   "w": [
+    "is leave",
+    "will leaving",
+    "leaving"
+   ],
+   "topic": "future forms"
+  },
+  {
+   "q": "This time next week I ___ on the beach.",
+   "a": "will be lying",
+   "w": [
+    "will lie",
+    "am lying",
+    "lie"
+   ],
+   "topic": "future continuous"
+  },
+  {
+   "q": "I ___ never been to London.",
+   "a": "have",
+   "w": [
+    "has",
+    "am",
+    "did"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "She has ___ finished her homework.",
+   "a": "already",
+   "w": [
+    "yet",
+    "ever",
+    "since"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "Have you ___ eaten sushi?",
+   "a": "ever",
+   "w": [
+    "never",
+    "already",
+    "yet"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "We have lived here ___ 2015.",
+   "a": "since",
+   "w": [
+    "for",
+    "from",
+    "ago"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "He has worked here ___ five years.",
+   "a": "for",
+   "w": [
+    "since",
+    "from",
+    "during"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "I ___ my keys. I can't find them!",
+   "a": "have lost",
+   "w": [
+    "lost",
+    "lose",
+    "am losing"
+   ],
+   "topic": "present perfect"
+  },
+  {
+   "q": "I ___ for two hours and I'm tired.",
+   "a": "have been studying",
+   "w": [
+    "have studied",
+    "am studying",
+    "studied"
+   ],
+   "topic": "present perfect continuous"
+  },
+  {
+   "q": "When I arrived, the film ___ already started.",
+   "a": "had",
+   "w": [
+    "has",
+    "was",
+    "have"
+   ],
+   "topic": "past perfect"
+  },
+  {
+   "q": "She was happy because she ___ the exam.",
+   "a": "had passed",
+   "w": [
+    "has passed",
+    "passes",
+    "was passing"
+   ],
+   "topic": "past perfect"
+  },
+  {
+   "q": "I ___ play football every day when I was a child.",
+   "a": "used to",
+   "w": [
+    "use to",
+    "was used",
+    "am used to"
+   ],
+   "topic": "used to"
+  },
+  {
+   "q": "If it rains, we ___ at home.",
+   "a": "will stay",
+   "w": [
+    "stay",
+    "stayed",
+    "would stay"
+   ],
+   "topic": "first conditional"
+  },
+  {
+   "q": "If I ___ rich, I would travel the world.",
+   "a": "were",
+   "w": [
+    "am",
+    "will be",
+    "be"
+   ],
+   "topic": "second conditional"
+  },
+  {
+   "q": "If you heat ice, it ___.",
+   "a": "melts",
+   "w": [
+    "melt",
+    "will melted",
+    "melting"
+   ],
+   "topic": "zero conditional"
+  },
+  {
+   "q": "If she had studied, she ___ the test.",
+   "a": "would have passed",
+   "w": [
+    "would pass",
+    "passed",
+    "will pass"
+   ],
+   "topic": "third conditional"
+  },
+  {
+   "q": "I'll call you ___ I get home.",
+   "a": "as soon as",
+   "w": [
+    "until",
+    "unless",
+    "since"
+   ],
+   "topic": "time clauses"
+  },
+  {
+   "q": "You won't pass ___ you study harder.",
+   "a": "unless",
+   "w": [
+    "if",
+    "when",
+    "because"
+   ],
+   "topic": "unless"
+  },
+  {
+   "q": "The man ___ lives next door is a doctor.",
+   "a": "who",
+   "w": [
+    "which",
+    "where",
+    "what"
+   ],
+   "topic": "relative clauses"
+  },
+  {
+   "q": "This is the phone ___ I bought yesterday.",
+   "a": "which",
+   "w": [
+    "who",
+    "where",
+    "whose"
+   ],
+   "topic": "relative clauses"
+  },
+  {
+   "q": "That's the school ___ I studied.",
+   "a": "where",
+   "w": [
+    "which",
+    "who",
+    "when"
+   ],
+   "topic": "relative clauses"
+  },
+  {
+   "q": "She's the girl ___ brother is a famous singer.",
+   "a": "whose",
+   "w": [
+    "who",
+    "who's",
+    "which"
+   ],
+   "topic": "relative clauses"
+  },
+  {
+   "q": "English ___ in many countries.",
+   "a": "is spoken",
+   "w": [
+    "speaks",
+    "is speaking",
+    "spoke"
+   ],
+   "topic": "passive"
+  },
+  {
+   "q": "The museum ___ in 1990.",
+   "a": "was built",
+   "w": [
+    "built",
+    "is building",
+    "has build"
+   ],
+   "topic": "passive"
+  },
+  {
+   "q": "The winners ___ tomorrow.",
+   "a": "will be announced",
+   "w": [
+    "will announce",
+    "are announce",
+    "announced"
+   ],
+   "topic": "passive"
+  },
+  {
+   "q": "My car ___ at the moment.",
+   "a": "is being repaired",
+   "w": [
+    "is repairing",
+    "repairs",
+    "is repaired being"
+   ],
+   "topic": "passive"
+  },
+  {
+   "q": "She said that she ___ tired.",
+   "a": "was",
+   "w": [
+    "is",
+    "be",
+    "were been"
+   ],
+   "topic": "reported speech"
+  },
+  {
+   "q": "He told me that he ___ the film before.",
+   "a": "had seen",
+   "w": [
+    "has seen",
+    "sees",
+    "was see"
+   ],
+   "topic": "reported speech"
+  },
+  {
+   "q": "He asked me where I ___.",
+   "a": "lived",
+   "w": [
+    "do live",
+    "live",
+    "did live"
+   ],
+   "topic": "reported questions"
+  },
+  {
+   "q": "The teacher told us ___ quiet.",
+   "a": "to be",
+   "w": [
+    "be",
+    "being",
+    "that be"
+   ],
+   "topic": "reported commands"
+  },
+  {
+   "q": "She enjoys ___ books.",
+   "a": "reading",
+   "w": [
+    "to read",
+    "read",
+    "reads"
+   ],
+   "topic": "-ing / to-infinitive"
+  },
+  {
+   "q": "I want ___ a doctor.",
+   "a": "to become",
+   "w": [
+    "becoming",
+    "become",
+    "became"
+   ],
+   "topic": "-ing / to-infinitive"
+  },
+  {
+   "q": "I'm looking forward to ___ you.",
+   "a": "seeing",
+   "w": [
+    "see",
+    "to see",
+    "saw"
+   ],
+   "topic": "-ing / to-infinitive"
+  },
+  {
+   "q": "He stopped ___ because it was bad for his health.",
+   "a": "smoking",
+   "w": [
+    "to smoke",
+    "smoke",
+    "smoked"
+   ],
+   "topic": "-ing / to-infinitive"
+  },
+  {
+   "q": "I had my hair ___ yesterday.",
+   "a": "cut",
+   "w": [
+    "cutting",
+    "to cut",
+    "cuts"
+   ],
+   "topic": "causative"
+  },
+  {
+   "q": "We were ___ tired to walk.",
+   "a": "too",
+   "w": [
+    "enough",
+    "very much",
+    "so much"
+   ],
+   "topic": "too / enough"
+  },
+  {
+   "q": "She isn't old ___ to drive.",
+   "a": "enough",
+   "w": [
+    "too",
+    "very",
+    "so"
+   ],
+   "topic": "too / enough"
+  },
+  {
+   "q": "It was ___ a good film that I watched it twice.",
+   "a": "such",
+   "w": [
+    "so",
+    "too",
+    "very"
+   ],
+   "topic": "so / such"
+  },
+  {
+   "q": "The more you practise, the ___ you get.",
+   "a": "better",
+   "w": [
+    "good",
+    "best",
+    "more good"
+   ],
+   "topic": "comparisons"
+  },
+  {
+   "q": "This test is ___ difficult as the last one.",
+   "a": "as",
+   "w": [
+    "so",
+    "than",
+    "more"
+   ],
+   "topic": "comparisons"
+  },
+  {
+   "q": "You've finished, ___ you?",
+   "a": "haven't",
+   "w": [
+    "have",
+    "didn't",
+    "don't"
+   ],
+   "topic": "question tags"
+  },
+  {
+   "q": "She can't swim, ___ she?",
+   "a": "can",
+   "w": [
+    "can't",
+    "does",
+    "doesn't"
+   ],
+   "topic": "question tags"
+  },
+  {
+   "q": "I wish I ___ more free time.",
+   "a": "had",
+   "w": [
+    "have",
+    "will have",
+    "having"
+   ],
+   "topic": "wishes"
+  },
+  {
+   "q": "Neither Ali ___ Aziz came to the party.",
+   "a": "nor",
+   "w": [
+    "or",
+    "and",
+    "but"
+   ],
+   "topic": "neither … nor"
+  },
+  {
+   "q": "He gave ___ a present.",
+   "a": "me",
+   "w": [
+    "I",
+    "my",
+    "mine"
+   ],
+   "topic": "verbs with two objects"
+  },
+  {
+   "q": "I'm not used to ___ up so early.",
+   "a": "getting",
+   "w": [
+    "get",
+    "got",
+    "to get"
+   ],
+   "topic": "be used to"
+  }
+ ]
+}

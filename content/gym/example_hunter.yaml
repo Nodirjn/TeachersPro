@@ -1,0 +1,74 @@
+# Critical Thinking Gym — 3. Example Hunter
+# options: possible examples; verdict is best | weak | unrelated; why explains it.
+# own: the student writes their own example in a chosen category.
+
+activity: example_hunter
+sets:
+  - id: eh-reading
+    title: Reading for pleasure
+    topic: Education
+    grades: [10, 11]
+    level: beginner
+    statement: Reading books for pleasure improves teenagers' English.
+    options:
+      - text: My sister read ten easy English novels last summer, and her vocabulary score in the September test went up from 60% to 82%.
+        verdict: best
+        why: It is specific (who, what, when) and shows a clear result connected to English.
+      - text: Books are good.
+        verdict: weak
+        why: It is too general — it doesn't show how or whose English improved.
+      - text: My friend likes playing football after school.
+        verdict: unrelated
+        why: Football has nothing to do with reading or English.
+      - text: Some people read books.
+        verdict: weak
+        why: It is true, but it says nothing about improving English.
+    keywords: [book, read, reading, novel, story, english, vocabulary, word, grammar, language]
+    categories: [personal, education, society, technology, work]
+    model_example: When I read short English stories for 15 minutes every night, I started to recognise past tense verbs much faster in reading tests.
+
+  - id: eh-volunteering
+    title: Volunteering
+    topic: Society
+    grades: [10, 11]
+    level: intermediate
+    statement: Volunteering helps young people develop useful skills for work.
+    options:
+      - text: Some teenagers volunteer.
+        verdict: weak
+        why: It doesn't show any skill or link to work.
+      - text: After organising a charity bazaar at school, Dilshod learned to manage money and lead a team, and he mentioned this in his first job interview.
+        verdict: best
+        why: It names the skills, the situation and the connection to a job.
+      - text: Volunteering is popular in many countries.
+        verdict: weak
+        why: Popularity doesn't prove that it develops skills.
+      - text: My uncle bought a new car last year.
+        verdict: unrelated
+        why: It has no connection with volunteering or skills.
+    keywords: [volunteer, volunteering, charity, help, skill, team, lead, organise, communication, job, work, interview, responsibility]
+    categories: [personal, education, society, technology, work]
+    model_example: When I helped at a children's summer camp, I learned to explain rules clearly and stay calm with a group of 15 children, which are skills every teacher or manager needs.
+
+  - id: eh-remote-work
+    title: Working from home
+    topic: Work
+    grades: [11]
+    level: advanced
+    statement: Working from home makes employees more productive.
+    options:
+      - text: Everybody prefers working from home.
+        verdict: weak
+        why: It is a generalisation, and preferring something doesn't prove productivity.
+      - text: A two-year study of a Chinese travel company found that staff working from home completed about 13% more calls than office staff.
+        verdict: best
+        why: It gives a measured result directly connected to productivity.
+      - text: Home offices can be decorated with plants.
+        verdict: unrelated
+        why: Decoration doesn't show whether people work more or less.
+      - text: My father sometimes answers emails at home.
+        verdict: weak
+        why: It is real but too small and doesn't compare productivity.
+    keywords: [home, remote, office, work, employee, productive, productivity, time, commute, focus, task, company, distraction]
+    categories: [personal, education, society, technology, work]
+    model_example: My aunt, an accountant, saves two hours of travel a day by working from home, and she uses that time to finish reports before the deadline.

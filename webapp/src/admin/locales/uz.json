@@ -1,0 +1,521 @@
+{
+  "nav": {
+    "overview": "Umumiy",
+    "inbox": "Tekshirish",
+    "students": "O‘quvchilar",
+    "classes": "Sinflar",
+    "gradebook": "Jurnal",
+    "requests": "So‘rovlar",
+    "announcements": "E’lonlar",
+    "reading": "Reading",
+    "content": "Kurslar va so‘zlar",
+    "settings": "Sozlamalar",
+    "history": "Tarix",
+    "teachers": "Ustozlar",
+    "platform": "Platforma",
+    "profile": "Til va bo‘limlar",
+    "practice": "Extra Practice",
+    "marathons": "Marafonlar",
+    "resources": "Resurslar",
+    "leaderboard": "Reyting",
+    "billing": "To‘lovlar",
+    "console": "To‘lovlar konsoli",
+    "signOut": "Chiqish",
+    "language": "Panel tili",
+    "groupSchool": "Maktab",
+    "groupContent": "Kontent",
+    "groupBusiness": "Biznes",
+    "sections": "Bo‘lim quruvchi",
+    "leads": "Ro‘yxatdan o‘tganlar",
+    "apps": "Bo‘limlar",
+    "groupOwner": "Platforma"
+  },
+  "common": {
+    "save": "Saqlash",
+    "saved": "Saqlandi ✓",
+    "cancel": "Bekor qilish",
+    "delete": "O‘chirish",
+    "edit": "Tahrirlash",
+    "add": "Qo‘shish",
+    "create": "Yaratish",
+    "published": "E’lon qilingan",
+    "draft": "Qoralama",
+    "error": "Xatolik yuz berdi",
+    "confirmDelete": "O‘chirilsinmi? Qaytarib bo‘lmaydi.",
+    "back": "Orqaga",
+    "days": "kun",
+    "none": "Hali hech narsa yo‘q.",
+    "tips": "Maslahatlar",
+    "students": "o‘quvchi",
+    "open": "Ochish"
+  },
+  "profile": {
+    "title": "Til va bo‘limlar",
+    "sub": "Maktabingiz qaysi tilni o‘rgatadi, ilova qaysi tillarda gapiradi va o‘quvchilar qaysi bo‘limlarni ko‘radi.",
+    "target": "O‘rgatadigan tilingiz",
+    "targetHint": "Talaffuz ovozi va kontent yozuvini belgilaydi.",
+    "ui": "O‘quvchilar uchun ilova tillari",
+    "uiHint": "O‘quvchi ilovada shu tillar orasida almashtira oladi.",
+    "default": "Asosiy til",
+    "sections": "Bosh sahifa bo‘limlari",
+    "sectionsHint": "O‘chirilgan bo‘lim ilovadan yo‘qoladi.",
+    "alwaysOn": "doim yoqiq",
+    "leaderboard": "Reyting davri",
+    "week": "Hafta",
+    "month": "Oy",
+    "all": "Barcha vaqt"
+  },
+  "setup": {
+    "title": "Xush kelibsiz! Maktabingizni sozlaymiz",
+    "sub": "4 ta qisqa qadam. Hammasini keyin ham o‘zgartirish mumkin.",
+    "step1": "Nom va ko‘rinish",
+    "step2": "Tillar",
+    "step3": "Bo‘limlar",
+    "step4": "Birinchi kontent",
+    "next": "Keyingi",
+    "back": "Orqaga",
+    "finish": "Yakunlash",
+    "skip": "Keyinroq",
+    "appTitle": "Ilova nomi",
+    "tagline": "Shior",
+    "color": "Rang",
+    "firstContent": "Tayyor shablondan boshlang — keyin o‘zingiz to‘ldirasiz:",
+    "courseTpl": "Kurs tuzilmasi",
+    "marathonTpl": "Marafon",
+    "importTpl": "Grammar kitobini (JSON) mashq to‘plamlari sifatida yuklash",
+    "created": "Yaratildi ✓",
+    "doneTitle": "Maktabingiz tayyor 🎉",
+    "doneText": "O‘quvchilarni bot havolasi orqali qo‘shing, keyin kontentni to‘ldiring.",
+    "step5": "Telegram bot",
+    "botIntro": "O‘quvchilar ilovani sizning botingiz orqali ochadi. Bot 1 daqiqada yaratiladi:",
+    "bot1": "Telegram’da @BotFather’ni oching va /newbot yozing.",
+    "bot2": "Botga nom va username bering (oxiri “bot” bilan tugasin).",
+    "bot3": "BotFather bergan tokenni shu yerga qo‘ying.",
+    "botConnect": "Botni ulash",
+    "botOk": "Bot ulandi: @{{name}}",
+    "botLater": "Buni keyinroq “Til va bo‘limlar” sahifasida ham qilishingiz mumkin."
+  },
+  "billing": {
+    "title": "To‘lovlar",
+    "sub": "Tarifingiz, to‘lovlar va hisob-fakturalar.",
+    "platform": "Platforma",
+    "platformHint": "O‘quvchilaringiz uchun ilova va admin panel.",
+    "ai": "AI qo‘shimchasi",
+    "aiHint": "Gapirishga AI baho beradi. U o‘chiq bo‘lsa, javoblar sizga tekshirish uchun keladi.",
+    "setup": "Ulanish to‘lovi (bir martalik)",
+    "setupText": "Maktab, admin panel, o‘rgatish va birinchi oy kiradi.",
+    "payNow": "To‘lash",
+    "state": {
+      "active": "Faol",
+      "grace": "To‘lov kechikdi",
+      "suspended": "To‘xtatilgan",
+      "unpaid": "To‘lanmagan",
+      "off": "O‘chiq",
+      "exempt": "Bepul (platforma maktabi)"
+    },
+    "paidUntil": "{{date}} gacha to‘langan",
+    "daysLeft": "{{days}} kun qoldi",
+    "overdue": "{{days}} kun kechikdi — {{date}} da to‘xtatiladi",
+    "trial": "Bepul sinov",
+    "buy": "Uzaytirish",
+    "months": "{{count}} oy",
+    "perMonth": "/ oy",
+    "off10": "−10%",
+    "off20": "−20%",
+    "payCard": "Karta orqali to‘lash",
+    "cardNumber": "Karta raqami",
+    "testCards": "Test kartalar: {{ok}} — muvaffaqiyatli, {{bad}} — rad etiladi.",
+    "pay": "${{amount}} to‘lash",
+    "transfer": "Kartadan kartaga / bank orqali to‘ladim",
+    "transferNote": "O‘tkazma ma’lumotlari",
+    "transferHint": "Sana, summa, kartaning oxirgi 4 raqami — egasi tekshirib tasdiqlaydi.",
+    "send": "Tasdiqlashga yuborish",
+    "invoices": "Hisob-fakturalar",
+    "number": "№",
+    "product": "Xizmat",
+    "amount": "Summa",
+    "status": "Holat",
+    "method": "Usul",
+    "inv": {
+      "open": "To‘lov kutilmoqda",
+      "pending_review": "Tasdiq kutilmoqda",
+      "paid": "To‘langan",
+      "rejected": "Rad etilgan",
+      "void": "Bekor qilingan"
+    },
+    "prod": {
+      "setup": "Ulanish",
+      "platform": "Platforma",
+      "ai": "AI"
+    },
+    "aiOn": "AI ni yoqish",
+    "aiOff": "AI ni o‘chirish",
+    "exempt": "Bu maktabdan to‘lov olinmaydi.",
+    "fail": {
+      "insufficient_funds": "Rad etildi: mablag‘ yetarli emas",
+      "card_expired": "Rad etildi: karta muddati o‘tgan",
+      "invalid_card": "Karta raqami 16 ta raqamdan iborat bo‘lishi kerak",
+      "unknown_test_card": "Test kartalardan birini kiriting"
+    },
+    "paid": "To‘lov qabul qilindi ✓",
+    "sent": "Yuborildi. Egasi tasdiqlaydi."
+  },
+  "console": {
+    "title": "To‘lovlar konsoli",
+    "sub": "Har bir maktab tarifi, tasdiqlanadigan o‘tkazmalar va test soati.",
+    "schools": "Maktablar",
+    "pending": "Tasdiqlanadigan o‘tkazmalar",
+    "noPending": "Tasdiqlanadigan narsa yo‘q.",
+    "confirm": "Tasdiqlash",
+    "reject": "Rad etish",
+    "reason": "Sabab (ixtiyoriy)",
+    "revenue": "Tushum (to‘langan)",
+    "extend": "Kunlarni o‘zgartirish",
+    "exempt": "Bepul",
+    "clock": "Test soati",
+    "clockHint": "Eslatmalar, imtiyozli kunlar va to‘xtatishni ko‘rish uchun vaqtni oldinga suring. Faqat test uchun — productionda yo‘q.",
+    "clockNow": "Platforma vaqti: {{date}} (siljish {{days}} kun)",
+    "reset": "Bugunga qaytarish",
+    "newSchool": "Yangi maktab (botsiz, test uchun)",
+    "slug": "Qisqa id (masalan, hangeul)",
+    "name": "Maktab nomi",
+    "adminId": "Ustozning Telegram ID si",
+    "target": "O‘rgatadi",
+    "recent": "Oxirgi to‘lovlar",
+    "setupPaid": "ulanish to‘langan",
+    "setupUnpaid": "ulanish to‘lanmagan"
+  },
+  "practice": {
+    "title": "Extra Practice",
+    "sub": "O‘quvchilar “Extra Practice” bo‘limida bajaradigan savol to‘plamlari. Javoblar serverda tekshiriladi.",
+    "new": "Yangi to‘plam",
+    "titleField": "Nomi",
+    "description": "Qoida yoki ko‘rsatma",
+    "skill": "Ko‘nikma",
+    "level": "Daraja",
+    "group": "Guruh (masalan, Unit 1)",
+    "questions": "Savollar",
+    "addQuestion": "Savol qo‘shish",
+    "type": "Turi",
+    "question": "Savol",
+    "options": "Variantlar (har biri yangi qatorda)",
+    "answer": "To‘g‘ri javob",
+    "answers": "Qabul qilinadigan javoblar (har biri yangi qatorda)",
+    "sentence": "Gap — bo‘sh joyni ___ bilan belgilang",
+    "errorWord": "Xato so‘z(lar), gapdagidek aynan",
+    "fixes": "Tuzatish variantlari (har biri yangi qatorda, to‘g‘risi birinchi)",
+    "instruction": "Ko‘rsatma",
+    "source": "Qayta yoziladigan gap",
+    "words": "So‘zlar to‘g‘ri tartibda (har biri yangi qatorda)",
+    "explanation": "Noto‘g‘ri javobdan keyin chiqadigan izoh",
+    "import": "JSON yuklash",
+    "importHint": "Grammar kitobi fayli (unit → topic → mashqlar): har bir mavzu alohida to‘plam bo‘ladi.",
+    "imported": "{{count}} ta to‘plam yuklandi ✓",
+    "count": "{{count}} ta savol",
+    "average": "o‘rtacha {{score}}%",
+    "types": {
+      "mcq": "Test (bitta javob)",
+      "gap_fill": "Bo‘sh joyni to‘ldirish",
+      "error_correction": "Xatoni topib tuzatish",
+      "transformation": "Qayta yozish",
+      "word_order": "Gap tuzish"
+    },
+    "sheetTitle": "Faylni tashlang — qolganini tizim qiladi",
+    "sheetText": "Excel yoki CSV: har bir qator bitta savol. Ustunlar: unit, topic (mavzu), question (savol), options yoki A/B/C/D, answer (javob), explanation (izoh). Ustun nomlari o‘zbek, ingliz, rus, koreys, turk tillarida tanib olinadi. Tizim savollarni Unit → mavzu bo‘yicha to‘plamlarga ajratadi va har bir unitga aralash test qo‘shadi.",
+    "sheetTemplate": "Namuna fayl",
+    "sheetDrop": "Faylni shu yerga tashlang yoki bosing",
+    "sheetFound": "{{groups}} ta unit · {{sets}} ta to‘plam · {{questions}} ta savol",
+    "sheetAi": "ustunlarni AI aniqladi",
+    "sheetSkipped_one": "{{count}} ta qator o‘tkazib yuborildi:",
+    "sheetSkipped_other": "{{count}} ta qator o‘tkazib yuborildi:",
+    "sheetSave": "{{count}} ta to‘plamni saqlash"
+  },
+  "marathons": {
+    "title": "Marafonlar",
+    "sub": "N kunlik musobaqa: o‘quvchi qo‘shilgach, har kuni bitta kun ochiladi.",
+    "new": "Bo‘sh marafon",
+    "fromTemplate": "Shablondan",
+    "dayPoints": "Kunlik ball",
+    "prize": "Sovrin",
+    "days": "Kunlar",
+    "addDay": "Kun qo‘shish",
+    "dayTitle": "Kun nomi",
+    "addTask": "Vazifa qo‘shish",
+    "taskText": "Vazifa",
+    "taskLink": "Havola",
+    "taskPractice": "Mashq to‘plami",
+    "url": "https://…",
+    "chooseSet": "To‘plamni tanlang",
+    "participants": "{{count}} ishtirokchi",
+    "dayN": "{{day}}-kun",
+    "kind": "Marafon turi",
+    "kinds": {
+      "tasks": "Kunlik vazifalar",
+      "streak": "Ketma-ket kunlar",
+      "points": "Ball poygasi",
+      "collection": "Bo‘limni tugatish"
+    },
+    "kindText": {
+      "tasks": "Har kuni o‘zingiz yozgan vazifalar ochiladi.",
+      "streak": "N kun ketma-ket istalgan mashq — ilova o‘zi sanaydi.",
+      "points": "Belgilangan muddatda eng ko‘p ball to‘plagan g‘olib.",
+      "collection": "Bo‘limingizdagi so‘zlarni muddatgacha o‘rganish poygasi."
+    },
+    "streakDays": "Necha kun ketma-ket",
+    "length": "Davomiyligi (kun)",
+    "start": "Boshlanish sanasi",
+    "collection": "Qaysi bo‘lim"
+  },
+  "resources": {
+    "title": "Resurslar",
+    "sub": "O‘quvchilar uchun havolalar, videolar, fayllar va eslatmalar.",
+    "new": "Resurs qo‘shish",
+    "kind": "Turi",
+    "url": "Havola (https://…)",
+    "body": "Matn",
+    "tag": "Teg (masalan, Grammar)",
+    "kinds": {
+      "link": "Havola",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF",
+      "note": "Eslatma"
+    }
+  },
+  "leaderboard": {
+    "title": "Reyting",
+    "sub": "Ballar: dars 10, mashq 2, to‘plam 20 gacha, marafon kuni 10.",
+    "empty": "Hali ball yo‘q."
+  },
+  "builder": {
+    "title": "Bo‘lim quruvchi",
+    "sub": "Istalgan tilda o‘z bo‘limlaringizni yarating: so‘z yo‘li, unit o‘yinlari, shakllar jadvali yoki tashqi mashq. O‘quvchi ilovasi Laylo’dagi kabi ko‘rinadi.",
+    "pickEngine": "1. Bo‘lim turini tanlang",
+    "yours": "Sizning bo‘limlaringiz",
+    "none": "Hali bo‘lim yo‘q — yuqoridan turini tanlang.",
+    "example": "Misol",
+    "kinds": {
+      "word_path": {
+        "title": "So‘z yo‘li (kunlar)",
+        "text": "Har kuni yangi so‘zlar; kun tugasa keyingisi ochiladi."
+      },
+      "word_units": {
+        "title": "So‘z o‘yinlari (unitlar)",
+        "text": "Darslik unitlari bo‘yicha so‘zlar va 5 xil o‘yin."
+      },
+      "forms": {
+        "title": "Shakllar jadvali",
+        "text": "Irregular verbs kabi: ustunlar nomini o‘zingiz berasiz."
+      },
+      "embed": {
+        "title": "Tashqi faoliyat",
+        "text": "H5P, Wordwall, Quizlet, YouTube — havola orqali ilova ichida."
+      }
+    },
+    "placements": {
+      "practice": "Extra Practice",
+      "games": "O‘yinlar",
+      "both": "Extra Practice va O‘yinlar",
+      "course": "Faqat kurs ichida"
+    },
+    "rows_one": "{{count}} qator",
+    "rows_other": "{{count}} qator",
+    "learners_one": "{{count}} o‘quvchi",
+    "learners_other": "{{count}} o‘quvchi",
+    "confirmDelete": "“{{title}}” va o‘quvchilarning shu bo‘limdagi natijalari o‘chirilsinmi?",
+    "titleField": "Nomi (masalan: Koreys 1000)",
+    "subtitleField": "Qisqa izoh (kartada ko‘rinadi)",
+    "descriptionField": "Tavsif (bo‘lim sahifasida)",
+    "icon": "Ikonka",
+    "color": "Rang",
+    "where": "Qayerda chiqadi",
+    "placement": "Joylashuv",
+    "course": "Kursga biriktirish",
+    "noCourse": "Kursga biriktirilmagan",
+    "courseHint": "Kursga biriktirilsa, kurs sahifasida “Kurs materiallari”da ham chiqadi; “Faqat kurs ichida” bo‘lsa faqat kursga kirgan o‘quvchilar ko‘radi.",
+    "url": "Mashq havolasi",
+    "urlHint": "Embed (iframe) havolasini qo‘ying; ochilmasa o‘quvchi uni brauzerda ochadi.",
+    "games": "O‘yinlar",
+    "gameNames": {
+      "flashcards": "Flashcards",
+      "quiz": "Test",
+      "reverse": "Teskari test",
+      "match": "Juftlash",
+      "typing": "Yozish"
+    },
+    "formNames": "Ustunlar (shakllar) nomlari",
+    "formNamesHint": "Masalan: V1 · V2 · V3, yoki Mastar · Geçmiş · Gelecek, yoki 가다 · 가요 · 갔어요.",
+    "addColumn": "ustun",
+    "perDay": "Kuniga so‘z",
+    "battle": "Battle’da shu so‘zlar bilan bellashish mumkin",
+    "saveAndAdd": "Saqlash va so‘z qo‘shish",
+    "back": "Ro‘yxatga qaytish",
+    "preview": "O‘quvchida shunday ko‘rinadi",
+    "content": "2. Mazmun",
+    "contentHint": "Ustunlar: {{columns}}. Majburiy: {{required}}. Excel/CSV yuklang, Excel’dan nusxa olib qo‘ying yoki shu yerda yozing.",
+    "upload": "Excel / CSV yuklash",
+    "template": "Namuna fayl",
+    "pasteHint": "Excel yoki Google Sheets’dan qatorlarni nusxa olib shu yerga qo‘ying (Ctrl+V)",
+    "uploaded": "Saqlandi: {{count}} qator",
+    "addRow": "Qator qo‘shish",
+    "saveRows": "{{count}} qatorni saqlash",
+    "columns": {
+      "day": "Kun",
+      "unit": "Unit",
+      "group": "Guruh",
+      "term": "So‘z",
+      "translation": "Tarjima",
+      "transcription": "O‘qilishi",
+      "example": "Misol",
+      "example_translation": "Misol tarjimasi"
+    },
+    "fromVocab": {
+      "title": "So‘zlar endi “Bo‘lim quruvchi”da",
+      "text": "Istalgan tilda: kunlar bo‘yicha so‘zlar, unit o‘yinlari yoki shakllar jadvali — va kursga biriktirish."
+    }
+  },
+  "leads": {
+    "title": "Ro‘yxatdan o‘tganlar",
+    "sub": "/start sahifasidan o‘zi ro‘yxatdan o‘tganlar va ular uchun avtomatik ochilgan maktablar.",
+    "none": "Hali hech kim yo‘q.",
+    "who": "Kim",
+    "organisation": "Tashkilot",
+    "students": "O‘quvchilar",
+    "contact": "Aloqa",
+    "result": "Natija",
+    "when": "Qachon",
+    "created": "Maktab #{{id}} ochildi",
+    "audience": {
+      "tutor": "Xususiy ustoz",
+      "center": "O‘quv markaz",
+      "university": "Universitet"
+    }
+  },
+  "apps": {
+    "title": "Bo‘limlar",
+    "sub": "O‘quvchi ilovasida qanday ko‘rinsa, shunday. Bo‘limni bosing va to‘ldiring.",
+    "off": "O‘chirilgan",
+    "toggle": "Bo‘limlarni yoqish / o‘chirish",
+    "soon": "Tez orada",
+    "extraSub": "O‘quvchi Extra Practice’ni ochganda shu 6 ta ko‘nikmani ko‘radi. Ko‘nikmani bosing va kontent qo‘shing.",
+    "tiles": {
+      "courses": {
+        "title": "Kurslarim",
+        "text": "Kurs, unit, dars va videolar"
+      },
+      "extra_practice": {
+        "title": "Extra Practice",
+        "text": "Lug‘at, grammatika, reading…"
+      },
+      "daily_task": {
+        "title": "Daily Task",
+        "text": "Kunlik speaking mavzulari"
+      },
+      "marathons": {
+        "title": "Marafonlar",
+        "text": "Kunlik vazifa, ketma-ketlik, poyga"
+      },
+      "games": {
+        "title": "O‘yinlar",
+        "text": "Unit o‘yinlari va Battle"
+      },
+      "progress": {
+        "title": "Natijalar",
+        "text": "Jurnal: har bir o‘quvchi"
+      },
+      "leaderboard": {
+        "title": "Reyting",
+        "text": "Ball va g‘oliblar"
+      },
+      "resources": {
+        "title": "Resurslar",
+        "text": "Havola, video, PDF, audio"
+      }
+    },
+    "skills": {
+      "vocabulary": {
+        "title": "Vocabulary",
+        "text": "So‘z bo‘limlari (Excel)"
+      },
+      "grammar": {
+        "title": "Grammar",
+        "text": "Savol to‘plamlari (Excel)"
+      },
+      "reading": {
+        "title": "Reading",
+        "text": "Kitoblar (PDF) va topshiriqlar"
+      },
+      "listening": {
+        "title": "Listening",
+        "text": "Audio mashqlar"
+      },
+      "speaking": {
+        "title": "Speaking",
+        "text": "Daily Task mavzulari"
+      },
+      "writing": {
+        "title": "Writing",
+        "text": "Yozma topshiriqlar"
+      }
+    },
+    "count": {
+      "sections_one": "{{count}} ta bo‘lim",
+      "sections_other": "{{count}} ta bo‘lim",
+      "sets_one": "{{count}} ta to‘plam",
+      "sets_other": "{{count}} ta to‘plam",
+      "books_one": "{{count}} ta kitob",
+      "books_other": "{{count}} ta kitob",
+      "daily": "Daily Task"
+    },
+    "pageSub": {
+      "courses": "Kurslar, unitlar, darslar va videolar.",
+      "topics": "Har kun va har daraja (A2–C1) uchun mavzu. Bo‘sh qolgan kunga AI o‘zi mavzu yozadi."
+    }
+  },
+  "vocab": {
+    "title": "Vocabulary",
+    "sub": "Lug‘at turlarini yarating (masalan, Beginner 1000 yoki Enterprise 3). Har biriga bitta CSV yuklaysiz — unitlar va o‘yinlar avtomatik tayyor bo‘ladi.",
+    "new": "Yangi lug‘at turi",
+    "name": "Nomi (masalan: Enterprise 3)",
+    "line": "Qisqa izoh (ixtiyoriy)",
+    "create": "Yaratish va CSV yuklash",
+    "empty": "Hali CSV yuklanmagan",
+    "perDay": "Kuniga so‘z",
+    "unitsLine": "{{words}} ta so‘z · {{units}} ta unit",
+    "pathLine": "{{words}} ta so‘z · {{days}} kun",
+    "kinds": {
+      "word_units": {
+        "title": "Unitlar bo‘yicha o‘yinlar",
+        "text": "Enterprise 3 kabi: barcha unitlar ochiq, har birida 4 ta o‘yin"
+      },
+      "word_path": {
+        "title": "Kunlik so‘z yo‘li",
+        "text": "Beginner 1000 kabi: har kuni yangi so‘zlar, kun tugasa keyingisi ochiladi"
+      }
+    },
+    "uploadTitle": "CSV faylni yuklang",
+    "drop": "CSV faylni shu yerga tashlang yoki bosing",
+    "replace": "Yangi CSV yuklash (eskisi almashtiriladi, o‘quvchilar natijasi saqlanadi)",
+    "reading": "O‘qilmoqda…",
+    "uploaded": "Tayyor: {{words}} ta so‘z, {{units}} ta unit. O‘quvchilar darhol ko‘radi.",
+    "formatTitle": "CSV faylda nima bo‘lishi kerak",
+    "cols": {
+      "unit": "unit raqami (1, 2, 3…). Bo‘sh katak yuqoridagi unitni davom ettiradi; ustun umuman bo‘lmasa, 20 tadan avtomatik bo‘linadi",
+      "day": "kun raqami (1, 2, 3…). Ustun bo‘lmasa, “Kuniga so‘z” bo‘yicha avtomatik bo‘linadi",
+      "word": "o‘rganiladigan so‘z ({{lang}}) — majburiy",
+      "translation": "tarjimasi (o‘quvchilar tilida)",
+      "definition": "ta’rifi — tarjima yo‘q bo‘lsa, shu ishlatiladi (kamida bittasi bo‘lsin)",
+      "example": "bitta misol gap; so‘zning o‘zi gapda bo‘lsa, “Fill the Gap” o‘yini avtomatik tuziladi"
+    },
+    "formatNote": "Birinchi qator — ustun nomlari. Nomlar ingliz, o‘zbek, rus, koreys yoki turk tilida bo‘lishi mumkin (masalan: so‘z, tarjima, misol). Excel (.xlsx) ham bo‘ladi.",
+    "template": "Namuna faylni yuklab olish",
+    "result": "{{units}} ta unit · {{words}} ta so‘z",
+    "unit": "Unit {{n}}",
+    "day": "{{n}}-kun",
+    "words_one": "{{count}} ta so‘z",
+    "words_other": "{{count}} ta so‘z",
+    "gamesNote": "Har bir unitda o‘quvchi ko‘radi: Flashcards + Test, Fill the Gap, Juftlash, Spelling Sprint va ikki yo‘nalish.",
+    "hide": "Yashirish",
+    "show": "O‘quvchilarga ko‘rsatish"
+  }
+}

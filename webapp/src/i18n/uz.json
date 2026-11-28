@@ -1,0 +1,968 @@
+{
+  "brand": {
+    "name": "Laylo Ustozpro",
+    "tagline": "Ingliz tilini o'rganish platformasi"
+  },
+  "nav": {
+    "home": "Asosiy",
+    "course": "Kurs",
+    "practice": "Mashq",
+    "progress": "Natija",
+    "more": "Yana"
+  },
+  "home": {
+    "hello": "Salom, {{name}}!",
+    "subtitle": "Har kuni ozgina — davom etamiz!",
+    "continue": "Davom ettirish",
+    "startLearning": "O'rganishni boshlash",
+    "noCourseTitle": "Birinchi kursingizni tanlang",
+    "noCourseText": "Bepul kurslarni ko'ring yoki yopiq kursga so'rov yuboring.",
+    "explore": "Kurslarni ko'rish",
+    "tiles": {
+      "myCourse": "Kursim",
+      "extraPractice": "Qo'shimcha mashqlar",
+      "dailyTask": "Kunlik vazifa",
+      "marathons": "Marafonlar",
+      "games": "O'yinlar",
+      "myProgress": "Natijalarim",
+      "leaderboard": "Reyting",
+      "resources": "Materiallar"
+    }
+  },
+  "course": {
+    "myCourses": "Kurslarim",
+    "explore": "Barcha kurslar",
+    "units": "Bo'limlar",
+    "overview": "Umumiy",
+    "unit": "{{number}}-bo'lim",
+    "lesson": "{{number}}-dars",
+    "lessons": "Darslar",
+    "materials": "Materiallar",
+    "lessonsCount": "{{count}} ta dars",
+    "monthOf": "{{total}} oydan {{current}}-oy",
+    "free": "Bepul",
+    "private": "Yopiq",
+    "accessUntil": "{{date}} gacha ochiq",
+    "unlimited": "Muddatsiz kirish",
+    "join": "So'rov yuborish",
+    "requestSent": "So'rov yuborildi",
+    "pendingText": "So'rovingiz ustoz tasdig'ini kutmoqda. Javob Telegram'da keladi.",
+    "expiredText": "Kirish muddati tugagan. Davom etish uchun qayta so'rov yuboring.",
+    "lockedText": "Bu kurs tasdiqlangan o'quvchilar uchun. So'rov yuboring, ustoz ko'rib chiqadi.",
+    "joinCourse": "Kursga qo'shilish",
+    "noMaterials": "Darslarni ochganingiz sari materiallar shu yerda paydo bo'ladi.",
+    "progressLabel": "{{total}} ta darsdan {{completed}} tasi"
+  },
+  "lesson": {
+    "activities": "Dars mashqlari",
+    "noVideo": "Bu dars videosi tez orada qo'shiladi.",
+    "markComplete": "Darsni tugatdim",
+    "completed": "Tugatilgan",
+    "next": "Keyingi dars",
+    "locked": "Bu darsni ochish uchun oldingi darsni tugating.",
+    "noActivities": "Bu dars uchun hozircha mashqlar yo'q.",
+    "watchVideo": "Videoni ko'rish",
+    "videoInChat": "Video bot chatida ochiladi. Uni forward qilish va saqlash yopiq.",
+    "videoSent": "Video bot chatiga yuborildi.",
+    "goToChat": "Chatga o'tish",
+    "watchedIt": "Videoni ko'rdim",
+    "sendFailed": "Videoni yuborib bo'lmadi. Qayta urinib ko'ring.",
+    "botNotStarted": "Avval botni ochib, Start tugmasini bosing, keyin qayta urinib ko'ring."
+  },
+  "activity": {
+    "check": "Tekshirish",
+    "tryAgain": "Qayta urinish",
+    "result": "{{total}} tadan {{correct}} tasi to'g'ri",
+    "backToLesson": "Darsga qaytish",
+    "download": "Worksheet'ni yuklab olish",
+    "markDone": "Bajardim",
+    "done": "Bajarildi",
+    "speakingHint": "Javobingizni ovozli xabar qilib yozing ({{minutes}} daqiqagacha) va Telegram'da ustozga yuboring.",
+    "best": "Eng yaxshi natija: {{score}}%",
+    "fileUnavailable": "Fayl hozircha mavjud emas."
+  },
+  "progress": {
+    "title": "Natijalarim",
+    "overview": "Umumiy",
+    "skills": "Ko'nikmalar",
+    "lessonsDone": "Tugatilgan darslar",
+    "activitiesDone": "Bajarilgan mashqlar",
+    "noData": "Hali ma'lumot yo'q",
+    "empty": "Natijalaringizni ko'rish uchun kursni boshlang."
+  },
+  "more": {
+    "title": "Yana",
+    "language": "Interfeys tili",
+    "role": {
+      "admin": "Ustoz (admin)",
+      "student": "O'quvchi"
+    },
+    "about": "{{school}} qisqa darslar va kundalik mashqlar bilan o‘rganishga yordam beradi.",
+    "version": "Versiya {{version}}",
+    "languageHint": "Bu tillarni ustozingiz tanlagan."
+  },
+  "soon": {
+    "title": "Tez orada",
+    "text": "Bu bo'limni tayyorlayapmiz. U keyingi yangilanishlardan birida paydo bo'ladi."
+  },
+  "skills": {
+    "vocabulary": "Lug'at",
+    "grammar": "Grammatika",
+    "listening": "Tinglash",
+    "reading": "O'qish",
+    "speaking": "Gapirish",
+    "writing": "Yozish"
+  },
+  "kinds": {
+    "vocabulary": "Lug'at",
+    "grammar": "Grammatika",
+    "reading": "O'qish",
+    "listening": "Tinglash",
+    "speaking": "Gapirish",
+    "writing": "Yozish",
+    "quiz": "Test",
+    "worksheet": "Worksheet"
+  },
+  "errors": {
+    "generic": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+    "retry": "Qayta urinish",
+    "notFound": "Topilmadi",
+    "auth": "Iltimos, ilovani maktabingizning Telegram botidan oching.",
+    "course_access_required": "Bu darsni ochish uchun kursga kirish kerak.",
+    "lesson_locked": "Bu darsni ochish uchun oldingi darsni tugating.",
+    "timeout": "Server javob bermadi. Internetni tekshirib, qayta urinib ko'ring.",
+    "otherTeacher": "Siz boshqa ustozning o'quvchisisiz. Ilovani o'z ustozingiz botidan oching.",
+    "emptySection": "Hozircha bu bo'limda mashg'ulotlar yo'q. Ustozingiz tez orada qo'shadi 🙂",
+    "sectionOff": "Bu bo‘lim maktabingizda o‘chirilgan."
+  },
+  "daily": {
+    "title": "Kunlik gapirish vazifasi",
+    "today": "Bugungi vazifa",
+    "answer": "Ovozli xabar bilan javob berish",
+    "answerHint": "Mavzu bot chatiga yuboriladi. U yerda ovozli xabar bilan javob bering ({{minutes}} daqiqagacha), AI bir necha soniyada tekshiradi.",
+    "sent": "Mavzu bot chatiga yuborildi. U yerda ovozli xabar bilan javob bering.",
+    "goToChat": "Chatga o'tish",
+    "attempts": "Bugungi urinishlar: {{used}} / {{max}}",
+    "limit": "Bugungi urinishlar tugadi. Ertaga yangi mavzu bo'ladi!",
+    "streak": "{{count}} kunlik seriya",
+    "noStreak": "Seriyani bugun boshlang",
+    "best": "Bugungi eng yaxshi",
+    "lastResult": "Oxirgi baho",
+    "aiOff": "AI tekshiruvi hali sozlanmagan.",
+    "failed": "Mavzuni yuborib bo'lmadi. Qayta urinib ko'ring.",
+    "botNotStarted": "Avval botni ochib, Start tugmasini bosing, keyin qayta urinib ko'ring.",
+    "week": ["Du", "Se", "Ch", "Pa", "Ju", "Sh", "Ya"],
+    "level": "Darajangiz",
+    "levelNames": {
+      "A2": "Boshlang'ich",
+      "B1": "O'rta",
+      "B2": "O'rtadan yuqori",
+      "C1": "Yuqori"
+    },
+    "questions": "Javobda shularga to'xtaling",
+    "newTopic": "Darajangizga mos mavzu tayyorlanmoqda…"
+  },
+  "vocab": {
+    "title": "Enterprise 3",
+    "subtitle": "So'z o'yinlari · {{count}} ta so'z",
+    "continue": "Davom ettirish",
+    "unit": "Unit {{n}}",
+    "words": "{{count}} ta so'z",
+    "mixed": "Mixed",
+    "mixedText": "Bir nechta unitni aralash takrorlash",
+    "mistakes": "Xatolar ustida ishlash",
+    "mistakesText": "{{count}} ta so'z",
+    "mistakesNone": "Hozircha xato yo'q",
+    "units": "Unitlar",
+    "from": "dan",
+    "to": "gacha",
+    "length": "Savollar soni",
+    "start": "Davom etish",
+    "rangeError": "\"gacha\" \"dan\"dan kichik bo'lmasin",
+    "chooseGame": "O'yinni tanlang",
+    "direction": "Yo'nalish",
+    "enUz": "EN → UZ",
+    "uzEn": "UZ → EN",
+    "games": {
+      "flashcards": {
+        "name": "Flashcards + Quiz",
+        "text": "Kartani aylantirib o'rganing, keyin test"
+      },
+      "gap": {
+        "name": "Fill the Gap",
+        "text": "Gapdagi bo'sh joyga to'g'ri so'zni tanlang"
+      },
+      "match": {
+        "name": "Match Pairs",
+        "text": "6 juft so'z va tarjimani tez bog'lang"
+      },
+      "spelling": {
+        "name": "Spelling Sprint",
+        "text": "Tarjimaga qarab so'zni yozing · 60 soniya"
+      }
+    },
+    "know": "Bilaman",
+    "dontKnow": "Bilmayman",
+    "tapToFlip": "Aylantirish uchun bosing",
+    "toQuiz": "Testga o'tish",
+    "learn": "O'rganish",
+    "quiz": "Test",
+    "question": "Savol {{n}} / {{total}}",
+    "card": "Karta {{n}} / {{total}}",
+    "hint": "Tarjima (yarim ball)",
+    "next": "Keyingi",
+    "correct": "To'g'ri!",
+    "wrong": "Noto'g'ri",
+    "board": "Taxta {{n}} / {{total}}",
+    "penalty": "+3 soniya",
+    "time": "Vaqt",
+    "spellStart": "Boshlash",
+    "spellRules": "60 soniyada iloji boricha ko'p so'zni inglizcha yozing. Bo'sh joy va katta-kichik harf muhim emas.",
+    "typeHere": "Inglizcha so'zni yozing",
+    "check": "Tekshirish",
+    "skip": "O'tkazish",
+    "letters": "{{count}} ta harf",
+    "result": "Natija",
+    "score": "Ball",
+    "accuracy": "Aniqlik",
+    "bestTime": "Eng yaxshi vaqt",
+    "bestScore": "Eng yaxshi natija",
+    "newBest": "Yangi rekord! 🎉",
+    "byUnit": "Unitlar bo'yicha",
+    "yourMistakes": "Xatolar",
+    "noMistakes": "Xato yo'q, ajoyib! 🎉",
+    "playAgain": "Yana o'ynash",
+    "practiseMistakes": "Faqat xatolarni mashq qilish",
+    "menu": "Menyu",
+    "notEnough": "Bu o'yin uchun so'zlar yetarli emas.",
+    "loading": "Yuklanmoqda…",
+    "notLoaded": "Lug'at hali yuklanmagan. Birozdan keyin qayta urinib ko'ring."
+  },
+  "hub": {
+    "beginner": {
+      "title": "Beginner 1000",
+      "text": "Kuniga 10 ta so'z · 100 kunlik yo'l · talaffuz bilan"
+    },
+    "enterprise": {
+      "title": "Enterprise 3",
+      "text": "22 unit so'z o'yinlari"
+    }
+  },
+  "path": {
+    "subtitle": "Kuniga 10 ta yangi so'z · 1, 3, 7 kunlik takrorlash",
+    "learned": "O'rganilgan so'zlar",
+    "streak_one": "{{count}} kun",
+    "streak_other": "{{count}} kun",
+    "topicsDone": "Tugatilgan mavzular: {{done}} / {{total}}",
+    "today": "Bugungi dars",
+    "day": "{{n}}-kun",
+    "comeBack": "Ertaga davom etamiz",
+    "comeBackText": "{{n}}-kun ertaga ochiladi. Bugungi so'zlarni takrorlab turing!",
+    "allDone": "Tabriklaymiz! 1000 ta so'zning hammasini o'rgandingiz.",
+    "days": "Kunlar",
+    "topics": "Mavzular",
+    "steps": {
+      "flashcards": "Tanishish",
+      "listening": "Eshitib tanlash",
+      "quizEnUz": "Tarjima EN → UZ",
+      "quizUzEn": "Tarjima UZ → EN",
+      "gap": "Gapni to'ldiring",
+      "dictation": "Eshitib yozish",
+      "review": "Takrorlash"
+    },
+    "hint": "Tarjima",
+    "typeWord": "So'zni yozing",
+    "rightAnswer": "To'g'ri javob",
+    "check": "Tekshirish",
+    "listenAgain": "Sekinroq eshitish",
+    "dayDone": "Kun tugadi!",
+    "newWords": "yangi so'z",
+    "mistakesComeBack": "Bu so'zlar keyingi kunlarda takrorlashda yana chiqadi.",
+    "premiumNote": "Yana {{count}} ta mashq (UZ → EN, gapni to'ldirish, diktant) kursga yozilgan o'quvchilar uchun ochiq.",
+    "backToMap": "Kunlar ro'yxatiga qaytish",
+    "again": "Qaytadan o'tish"
+  },
+  "critical": {
+    "title": "Critical Thinking",
+    "subtitle": "Detektiv o'yini",
+    "stars": "yulduz",
+    "points": "ball",
+    "solved": "yechilgan",
+    "leaderboard": "Reyting",
+    "howTo": "Har bir case: qisqa matn va 8 ta savol — tahlil, solishtirish, sabab va xulosa. Keyingi case kamida ⭐ olsangiz ochiladi.",
+    "case": "Case {{n}}",
+    "notPlayed": "Hali o'ynalmagan",
+    "locked": "Oldingi case'dan ⭐ oling",
+    "components": {
+      "analyzing": "Analyzing",
+      "comparing": "Comparing",
+      "reasoning": "Reasoning",
+      "conclusion": "Conclusion"
+    },
+    "rules": "{{count}} ta savol, har biriga {{seconds}} soniya. To'g'ri javob 10 ball, tez javob uchun +5 gacha bonus.",
+    "start": "Boshlash",
+    "text": "Matn",
+    "timeUp": "Vaqt tugadi",
+    "seeResult": "Natijani ko'rish",
+    "needStar": "Keyingi case'ni ochish uchun kamida 4 ta to'g'ri javob kerak.",
+    "badgeText": "9 ta case'ning hammasini yechdingiz!",
+    "byComponent": "Bosqichlar bo'yicha",
+    "nextCase": "Keyingi case",
+    "tryAgain": "Qaytadan o'ynash",
+    "allCases": "Barcha case'lar",
+    "you": "siz",
+    "noLeaders": "Hali hech kim o'ynamagan. Birinchi bo'ling!",
+    "leaderNote": "Reyting har bir case'dagi eng yaxshi natijalar yig'indisi bo'yicha."
+  },
+  "practice": {
+    "vocabReady": "Beginner 1000 · Enterprise 3",
+    "readingReady": "Kitoblar",
+    "sections_one": "{{count}} ta bo‘lim",
+    "sections_other": "{{count}} ta bo‘lim",
+    "sets_one": "{{count}} ta to‘plam",
+    "sets_other": "{{count}} ta to‘plam",
+    "books_one": "{{count}} ta kitob",
+    "books_other": "{{count}} ta kitob"
+  },
+  "games": {
+    "detective": "Matnni tahlil qil, solishtir, sababini top va xulosa chiqar · 9 case",
+    "debate": "Argumentlarni sarala, eng kuchli dalilni top, xolis xulosa chiqar · 10 munozara",
+    "gym": "9 ta mashq: fikr, sabab, misol va dalillarni baholash · IELTS Speaking/Writing uchun"
+  },
+  "debate": {
+    "subtitle": "Munozara klubi · argument va dalil",
+    "howTo": "Har bir munozara bahsli fikr (motion) bilan boshlanadi: 1) 6 ta gapni saralang, 2) eng kuchli dalilni tanlang, 3) xolis xulosani toping. Keyingi munozara kamida ⭐ olsangiz ochiladi.",
+    "number": "Munozara {{n}}",
+    "motion": "Motion",
+    "stages": {
+      "sort": "Saralash",
+      "evidence": "Eng kuchli dalil",
+      "conclusion": "Xolis xulosa"
+    },
+    "stageText": {
+      "sort": "6 ta gapni 👍 For, 👎 Against yoki 🚫 Not relevant deb belgilang (6 ball).",
+      "evidence": "3 ta argumentdan dalilga asoslanganini tanlang (2 ball).",
+      "conclusion": "Ikki tomonni ham hisobga olgan muvozanatli xulosani tanlang (2 ball)."
+    },
+    "sides": {
+      "for": "For",
+      "against": "Against",
+      "irrelevant": "Not relevant"
+    },
+    "statement": "Gap {{n}} / {{total}}",
+    "why": "Nega:",
+    "board": "Doska",
+    "toEvidence": "Eng kuchli dalilga o'tish",
+    "toConclusion": "Xulosaga o'tish",
+    "hint": {
+      "evidence": "Fikr yoki mantiqiy xato emas, fakt va dalilga asoslanganini toping.",
+      "conclusion": "Keskin javoblardan qoching: ikki tomonni ham hisobga oling."
+    },
+    "needStar": "Keyingi munozarani ochish uchun kamida 5 ball kerak.",
+    "badgeText": "10 ta munozaraning hammasini yakunladingiz!",
+    "next": "Keyingi munozara",
+    "all": "Barcha munozaralar"
+  },
+  "battle": {
+    "title": "Jonli bellashuv 1 vs 1",
+    "subtitle": "{{questions}} ta savol, har biriga {{time}} soniya. Ikkalangizga bir xil savollar.",
+    "card": "Sinfdoshing bilan jonli 1 vs 1 bellashuv: so'zlar va grammatika. Hech kim bo'lmasa, 🤖 Robot o'ynaydi.",
+    "online_one": "{{count}} kishi onlayn",
+    "online_other": "{{count}} kishi onlayn",
+    "play": "O'ynash",
+    "from": "Savollar qayerdan",
+    "type": "Bellashuv turi",
+    "sources": {
+      "a1": "A1 Words",
+      "enterprise": "Enterprise",
+      "custom": "Ustoz so‘zlari"
+    },
+    "sourceText": {
+      "a1": "1000 ta so'z + A1 grammatika",
+      "enterprise": "Enterprise 3 so'zlari + B1 grammatika"
+    },
+    "modes": {
+      "mixed": "Mixed",
+      "vocab": "Vocab",
+      "grammar": "Grammar"
+    },
+    "find": "Raqib topish",
+    "waiting": "Bellashuvga kutayotganlar",
+    "join": "Qo'shilish",
+    "invite": "{{name}} bellashuvga chaqiryapti!",
+    "rules": "To'g'ri javob 100 ball + tezlik uchun 50 gacha. Ketib qolsangiz yoki ketma-ket 2 ta savolga javob bermasangiz, yutqazasiz.",
+    "nobody": "Hozir hech kim onlayn emas — kimdir app'ni ochsa, xabar oladi",
+    "searching": "Raqib qidirilmoqda…",
+    "cancel": "Bekor qilish",
+    "robot": "Robot",
+    "vs": "{{name}} bilan bellashuv",
+    "you": "Siz",
+    "question": "Savol {{n}} / {{total}}",
+    "prompts": {
+      "meaning": "Ma'nosi nima?",
+      "english": "Inglizchasini tanlang",
+      "grammar": "To'g'ri javobni tanlang"
+    },
+    "timeUp": "⏰ Vaqt tugadi!",
+    "both": "Ikkalangiz javob berdingiz…",
+    "waitingOpp": "Raqib javobini kutyapmiz…",
+    "hurry": "⚡ Raqib javob berdi! Shoshiling!",
+    "leave": "Bellashuvdan chiqish",
+    "leaveConfirm": "Chiqib ketsangiz, raqib g'olib bo'ladi. Chiqasizmi?",
+    "win": "Siz yutdingiz!",
+    "lose": "Siz yutqazdingiz",
+    "draw": "Durang",
+    "reasons": {
+      "completed": {
+        "win": "Siz ko'proq ball to'pladingiz.",
+        "lose": "Raqib ko'proq ball to'pladi.",
+        "draw": "Ball ham, vaqt ham bir xil!"
+      },
+      "faster": {
+        "win": "Ball teng, lekin siz tezroq edingiz!",
+        "lose": "Ball teng, lekin raqib tezroq edi."
+      },
+      "afk": {
+        "win": "Raqib javob berishni to'xtatdi.",
+        "lose": "Siz ketma-ket {{afk}} ta savolga javob bermadingiz."
+      },
+      "both_afk": {
+        "draw": "Hech kim javob bermadi. Bellashuv tugadi."
+      },
+      "left": {
+        "win": "Raqib bellashuvdan chiqib ketdi.",
+        "lose": "Siz bellashuvdan chiqdingiz."
+      },
+      "disconnected": {
+        "win": "Raqibning interneti uzildi.",
+        "lose": "Internet aloqasi uzildi."
+      }
+    },
+    "correctTime": "{{correct}} to'g'ri · {{time}} s",
+    "again": "Yana bellashish",
+    "lobby": "Lobbiga qaytish",
+    "review": "Xatolarni ko'rib chiqing",
+    "yours": "sizniki",
+    "noAnswer": "javob yo'q",
+    "offline": "Bellashuv serveriga ulanib bo'lmadi.",
+    "leaderboard": "Battle reytingi",
+    "noLeaders": "Hali hech kim bellashmagan. Birinchi bo'ling!",
+    "rowText": "{{wins}} g'alaba · 🤖 {{robot}} · {{battles}} bellashuv",
+    "leaderNote": "Reyting sinfdoshlarga qarshi g'alabalar, keyin umumiy ball bo'yicha.",
+    "tapToOpen": "ochish uchun bosing",
+    "noOpponent": "Raqib topilmadi",
+    "robotQuestion": "1 daqiqa ichida hech kim qo'shilmadi. 🤖 Robot bilan o'ynaysizmi?",
+    "playRobot": "Ha, Robot bilan o'ynayman",
+    "keepWaiting": "Yana 1 daqiqa kutish",
+    "notified_one": "{{count}} ta onlayn o'quvchiga xabar yuborildi",
+    "notified_other": "{{count}} ta onlayn o'quvchiga xabar yuborildi",
+    "wordsCount_one": "{{count}} ta so‘z",
+    "wordsCount_other": "{{count}} ta so‘z"
+  },
+  "gym": {
+    "completed": "tugatilgan",
+    "attempts": "urinish",
+    "average": "o'rtacha",
+    "myProgress": "Mening progressim",
+    "teacher": "O'qituvchi",
+    "chooseLevel": "Qiyinlik darajasi",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "levelText": {
+      "beginner": "yordam bilan",
+      "intermediate": "mustaqil",
+      "advanced": "challenge + vaqt"
+    },
+    "assigned": "O'qituvchi tayinlagan",
+    "due": "Muddat: {{date}}",
+    "bestScore": "Eng yaxshi natija: {{score}}%",
+    "objective": "Maqsad",
+    "instructions": "Qanday ishlaydi",
+    "sets": "To'plamlar",
+    "grades": "{{grades}}-sinf",
+    "statement": "Fikr (statement)",
+    "notesOk": "Qisqa qaydlar ham bo'ladi — keyin gapga aylantirasiz.",
+    "submit": "Tekshirish",
+    "checking": "Tekshirilmoqda…",
+    "next": "Keyingi",
+    "back": "Orqaga",
+    "timeUp": "Vaqt tugadi — javoblaringiz saqlangan, tekshirishga yuborishingiz mumkin.",
+    "improving": "Oldingi javobingiz ochildi — uni yaxshilab qayta yuboring.",
+    "complete": "Mashq tugadi!",
+    "sentToTeacher": "Ba'zi original fikrlaringizni o'qituvchi ham ko'rib chiqadi.",
+    "bySkill": "Ko'nikmalar bo'yicha",
+    "languageNote": "Til (grammatika) alohida baholanadi va fikrlash baliga ta'sir qilmaydi.",
+    "feedback": "Izohlar",
+    "improve": "Javobni yaxshilash",
+    "otherSets": "Boshqa to'plamlar",
+    "backToGym": "Gym'ga qaytish",
+    "teacherComment": "O'qituvchi izohi",
+    "yourAnswers": "Sizning javoblaringiz",
+    "currentLevel": "Hozirgi daraja",
+    "strongest": "Kuchli tomonlar",
+    "toImprove": "Yaxshilash kerak",
+    "badges": "Nishonlar",
+    "activities": "Mashqlar",
+    "history": "Tarix",
+    "noHistory": "Hali mashq bajarilmagan.",
+    "teacherWillReview": "Original fikr — o'qituvchi ko'rib chiqadi",
+    "teacherChanged": "O'qituvchi bahoni o'zgartirdi",
+    "model": "Namuna javob",
+    "learnFromIt": "Namuna va izohlar",
+    "otherIdeas": "Boshqa mumkin bo'lgan fikrlar",
+    "status": {
+      "relevant": "Relevant",
+      "needs_development": "Needs development",
+      "reconsider": "Reconsider"
+    },
+    "dims": {
+      "relevance": "Mos fikr",
+      "reasoning": "Mantiq",
+      "explanation": "Tushuntirish",
+      "example": "Misol",
+      "coherence": "Izchillik",
+      "evaluation": "Baholash",
+      "language": "Til"
+    },
+    "categories": {
+      "personal": "Shaxsiy",
+      "education": "Ta'lim",
+      "society": "Jamiyat",
+      "technology": "Texnologiya",
+      "work": "Ish",
+      "family": "Oila"
+    },
+    "angles": {
+      "individual": "shaxsiy",
+      "economic": "iqtisodiy",
+      "social": "ijtimoiy",
+      "educational": "ta'lim",
+      "cultural": "madaniy"
+    },
+    "opinions": {
+      "strongly_agree": "Strongly agree",
+      "agree": "Agree",
+      "disagree": "Disagree",
+      "strongly_disagree": "Strongly disagree"
+    },
+    "titles": {
+      "why_ladder": "The Why Ladder",
+      "argument_builder": "Argument Builder",
+      "example_hunter": "Example Hunter",
+      "three_reasons": "Think of Three Reasons",
+      "reason_ranking": "Reason Ranking Game",
+      "missing_link": "Find the Missing Link",
+      "five_perspectives": "One Topic, Five Perspectives",
+      "argument_auction": "Argument Auction",
+      "weak_argument": "Spot the Weak Argument"
+    },
+    "objectives": {
+      "why_ladder": "Fikrni sabab, tushuntirish va misol bilan to'liq argumentga aylantirish.",
+      "argument_builder": "Argumentni PEEL tartibida qurish: Point, Explanation, Example, Link.",
+      "example_hunter": "Fikrni qo'llab-quvvatlaydigan mos misolni topish va o'zingiz yozish.",
+      "three_reasons": "Bitta mavzuga uch xil yo'nalishdan sabab topish.",
+      "reason_ranking": "Sabablarni kuchlidan kuchsizga saralash va tanlovni asoslash.",
+      "missing_link": "Sabab va xulosa orasidagi yetishmayotgan mantiqiy bog'lanishni topish.",
+      "five_perspectives": "Mavzuga besh nuqtai nazardan qarash.",
+      "argument_auction": "Kuchli argumentlarga 100 virtual tanga bilan 'sarmoya' kiritish.",
+      "weak_argument": "Kuchsiz argument va mantiqiy xatolarni topish, ularni kuchliroq qilish."
+    },
+    "instructionText": {
+      "why_ladder": "1. Fikringizni tanlang.\n2. Nega? — sababini yozing (qisqa qayd ham bo'ladi).\n3. Sabab fikringizni qanday qo'llashini tushuntiring.\n4. Hayotiy misol keltiring.\n5. App hammasini bitta argumentga yig'adi — tahrirlang.\n6. O'zingizni tekshiring.",
+      "argument_builder": "Har bir to'plamda 4 ta gapni to'g'ri tartibga qo'ying (gapga bosing). Keyin o'zingiz PEEL argument yozing.",
+      "example_hunter": "Eng yaxshi misolni tanlang, nega mosligini yozing, qolganlarini 'zaif' yoki 'aloqasiz' deb belgilang va o'z misolingizni yozing.",
+      "three_reasons": "Uchta TURLI sabab yozing (qaydlar ham bo'ladi). Advanced darajada vaqt cheklangan. Keyin eng kuchlisini tanlab, to'liq argumentga aylantiring.",
+      "reason_ranking": "Beshta sababni ▲▼ tugmalari bilan kuchlidan kuchsizga tartiblang va eng kuchlisini nega tanlaganingizni yozing.",
+      "missing_link": "Har bir da'vo va sabab orasidagi 'ko'prik'ni toping: Beginner — tanlash, Intermediate — tanlash + o'z so'zlaringiz, Advanced — o'zingiz yozasiz.",
+      "five_perspectives": "Har bir nuqtai nazar uchun kamida bitta afzallik va bitta kamchilik yozing. Oxirida eng muhimini tanlab asoslang.",
+      "argument_auction": "Sizda 100 virtual tanga bor (haqiqiy pul emas). Eng kuchli deb hisoblagan argumentlarga tikib, nega shunday qilganingizni yozing.",
+      "weak_argument": "Har bir juftlikda kuchliroq argumentni va kuchsizining xatosini toping. Oxirida kuchsiz argumentni qayta yozib kuchliroq qiling."
+    },
+    "why": {
+      "opinion": "Fikr",
+      "reason": "Sabab",
+      "explanation": "Tushuntirish",
+      "example": "Misol",
+      "final": "Argument",
+      "reflection": "Tekshiruv",
+      "opinionQ": "Siz bu fikrga qo'shilasizmi?",
+      "opinionHint": "To'g'ri yoki noto'g'ri javob yo'q.",
+      "reasonQ": "Why do you think so? (Nega shunday deb o'ylaysiz?)",
+      "reasonPh": "masalan: practise new words",
+      "explanationQ": "How does this reason support your opinion?",
+      "explanationHint": "To'liq gap bilan yozishga harakat qiling.",
+      "yourReason": "Sababingiz",
+      "exampleQ": "Give a real-life example",
+      "exampleHint": "Avval turini tanlang, keyin aniq misol yozing: kim, qayerda, qachon.",
+      "finalQ": "Your complete argument",
+      "finalHint": "Javoblaringiz bitta paragrafga yig'ildi — o'qing va yaxshilang.",
+      "rebuild": "Javoblarimdan qaytadan yig'ish",
+      "reflectionQ": "Check yourself",
+      "reflectionHint": "Javoblaringizni o'zingiz baholang.",
+      "reflect": {
+        "relevant": "Sababim mavzuga mosmi?",
+        "develops": "Tushuntirishim sababni rivojlantiradimi?",
+        "supports": "Misolim argumentni qo'llaydimi?"
+      },
+      "yes": "Ha",
+      "not_sure": "Ishonchim komil emas",
+      "goBack": "Ishonchingiz komil bo'lmasa, 'Orqaga' bosib o'sha qismni yaxshilang."
+    },
+    "peel": {
+      "point": "Point",
+      "explanation": "Explanation",
+      "example": "Example",
+      "link": "Link",
+      "tapBelow": "pastdagi gapga bosing",
+      "orderHint": "Gaplarni to'g'ri tartibda bosing. Xato bo'lsa, joylashtirilgan gapga bosib olib tashlang.",
+      "own": "O'zingizning PEEL argumentingiz",
+      "intro": "PEEL: avval asosiy fikr (Point), keyin nega (Explanation), hayotiy misol (Example) va mavzuga qaytish (Link)."
+    },
+    "hunter": {
+      "best": "Qaysi misol fikrni eng yaxshi qo'llab-quvvatlaydi?",
+      "why": "Nega bu misol mos?",
+      "whyHint": "Masalan: u aniq (kim, qachon) va natijani ko'rsatadi.",
+      "others": "Qolgan misollar qanday?",
+      "othersHint": "Zaif — mavzuga yaqin, lekin juda umumiy. Aloqasiz — mavzuga umuman bog'liq emas.",
+      "weak": "Zaif",
+      "unrelated": "Aloqasiz",
+      "best_": "Eng yaxshi",
+      "own": "O'z misolingiz",
+      "ownHint": "Turini tanlang va aniq misol yozing."
+    },
+    "three": {
+      "title": "Uchta turli sabab",
+      "timed": "{{min}} daqiqa vaqtingiz bor.",
+      "angles": "Turli tomondan o'ylang",
+      "reason": "Sabab",
+      "timeUp": "Vaqt tugadi! Endi eng kuchli sababni tanlang.",
+      "strongest": "Qaysi sabab eng kuchli?",
+      "develop": "Uni to'liq argumentga aylantiring",
+      "developHint": "Sabab → tushuntirish → misol."
+    },
+    "rank": {
+      "title": "Sabablarni tartiblang",
+      "hint": "▲▼ tugmalari bilan eng kuchlisini tepaga chiqaring.",
+      "strongest": "Eng kuchli",
+      "weakest": "Eng kuchsiz",
+      "criteria": "Kuchli sabab: mavzuga mos, mantiqan to'g'ri, ko'pchilikka taalluqli va dalil bilan.",
+      "why": "Why did you choose this as your strongest argument?"
+    },
+    "link": {
+      "claim": "Da'vo",
+      "reason": "Sabab",
+      "ownWords": "O'z so'zlaringiz bilan tushuntiring"
+    },
+    "five": {
+      "individual": "Shaxs (Individual)",
+      "family": "Oila (Family)",
+      "education": "Ta'lim (Education)",
+      "society": "Jamiyat (Society)",
+      "government": "Davlat (Government)",
+      "advantage": "Afzallik",
+      "disadvantage": "Kamchilik",
+      "explain": "Tushuntirish yoki misol (ixtiyoriy)",
+      "important": "Qaysi nuqtai nazar eng muhim va nega?",
+      "done": "{{done}} / {{total}} nuqtai nazar to'ldirildi"
+    },
+    "auction": {
+      "hint": "Har bosishda 10 tanga. Tangalar faqat shu kim oshdi savdosi uchun va har safar 100 ga qaytadi.",
+      "hintBeginner": "Kuchli argument: mavzuga mos, sabab va dalil bilan. 'Hamma', 'doim' kabi umumlashtirishlardan ehtiyot bo'ling. Har bosishda 10 tanga.",
+      "portfolio": "Portfelingiz: {{count}} ta argument",
+      "empty": "Hali hech narsa sotib olmadingiz.",
+      "why": "Nega shu argumentlarga tikdingiz?",
+      "strong": "Kuchli",
+      "medium": "O'rtacha",
+      "weak": "Kuchsiz"
+    },
+    "weak": {
+      "which": "Qaysi argument kuchliroq?",
+      "whatsWrong": "Kuchsiz argumentning xatosi nima?",
+      "explain": "Nega? (o'z so'zlaringiz bilan)",
+      "rewrite": "Kuchsiz argumentni kuchliroq qilib qayta yozing",
+      "rewriteHint": "Sabab qo'shing va 'hamma', 'hech qachon' kabi so'zlardan qoching.",
+      "pair": "Juftlik {{n}}",
+      "stronger": "kuchliroq:"
+    }
+  },
+  "teacher": {
+    "students": "O'quvchilar",
+    "toReview": "ko'rib chiqish",
+    "class": "Sinf",
+    "assign": "Tayinlash",
+    "noStudents": "Hali hech kim mashq bajarmagan.",
+    "studentLine": "{{attempts}} urinish · {{activities}} mashq · o'rtacha {{average}}%",
+    "flags": {
+      "justification": "Asoslashda qiynalyapti",
+      "examples": "Misol topishda qiynalyapti",
+      "evaluation": "Baholashda qiynalyapti"
+    },
+    "classSkills": "Sinf ko'nikmalari",
+    "struggling": "Qiynalayotganlar",
+    "activityLine": "{{students}} o'quvchi · {{attempts}} urinish",
+    "newAssignment": "Yangi topshiriq",
+    "anySet": "Istalgan to'plam",
+    "notePh": "Izoh (masalan: Juma kunigacha)",
+    "due": "Muddat",
+    "assignBtn": "Hammaga tayinlash",
+    "current": "Faol topshiriqlar",
+    "noAssignments": "Hozircha topshiriq yo'q.",
+    "overTime": "Vaqt davomida natijalar",
+    "responses": "Javoblar",
+    "reviewed": "ko'rildi",
+    "needsReview": "ko'rib chiqish kerak",
+    "changeStatus": "Baholarni ko'rib chiqing",
+    "comment": "Izoh",
+    "commentPh": "O'quvchiga izoh yozing…",
+    "saveReview": "Saqlash",
+    "saved": "Saqlandi",
+    "openFull": "To'liq ko'rish",
+    "requests": "So'rovlar",
+    "waiting": "Kutilayotgan so'rovlar",
+    "noRequests": "Yangi so'rov yo'q ✅",
+    "approve": "Qabul qilish",
+    "reject": "Rad etish",
+    "approvedList": "Qabul qilingan o'quvchilar",
+    "search": "Ism yoki sinf bo'yicha qidirish",
+    "revoke": "Kirishni yopish",
+    "revokeConfirm": "Bu o'quvchi uchun ilovani yopasizmi?"
+  },
+  "access": {
+    "formTitle": "Ustoz tasdiqlashi kerak",
+    "formText": "{{school}}dan faqat ustoz tasdiqlagan o‘quvchilar foydalana oladi. Ism-familiyangiz va sinfingizni yuboring.",
+    "again": "Oldingi so'rovingiz qabul qilinmagan. Ma'lumotlarni tekshirib, qaytadan yuborishingiz mumkin.",
+    "name": "Ism va familiya",
+    "group": "Sinf (masalan: 10-A)",
+    "send": "So'rov yuborish",
+    "badInput": "Ism-familiyani to'liq (kamida 3 harf) va sinfni yozing.",
+    "pendingTitle": "So'rovingiz yuborildi ⏳",
+    "pendingText": "Ustoz tasdiqlashi bilan ilova o‘zi ochiladi va bot sizga xabar yuboradi.",
+    "check": "Tekshirish",
+    "toChat": "Botga qaytish",
+    "rejectedTitle": "So'rov qabul qilinmadi",
+    "rejectedText": "Agar bu xato bo'lsa, quyidagi vaqt tugagach qaytadan so'rov yuborishingiz mumkin."
+  },
+  "certificate": {
+    "title": "Tabriklaymiz, kurs tugadi!",
+    "text": "Sertifikatingiz PDF fayl bo'lib bot chatiga keladi.",
+    "get": "Sertifikatni olish",
+    "sent": "Bot chatiga yuborildi ✓"
+  },
+  "grammar": {
+    "passedTopics": "O'tilgan mavzular (mini test ≥ 80%)",
+    "topicsPassed": "{{done}}/{{total}} mavzu o'tildi",
+    "mixed": "Aralash mashq",
+    "mixedText": "Tanlangan unitlardagi barcha mavzulardan {{count}} ta aralash savol.",
+    "start": "Boshlash",
+    "unitPage": "Unit mashqi va testi",
+    "practise": "Mashq qilish · {{count}} ta savol",
+    "miniTest": "Mini test · {{count}} savol (o'tish {{pass}}%)",
+    "best": "eng yaxshi {{best}}%",
+    "prev": "Oldingi",
+    "nextTopic": "Keyingi mavzu",
+    "unitPractice": "Matn bilan mashq · {{count}} ta",
+    "unitTest": "Unit testi · {{count}} savol (o'tish {{pass}}%)",
+    "check": "Tekshirish",
+    "next": "Keyingisi",
+    "finish": "Yakunlash",
+    "skip": "O'tkazib yuborish",
+    "submit": "Testni topshirish",
+    "practiceDone": "{{total}} tadan {{right}} tasi to'g'ri!",
+    "takeTest": "Mini testni topshirish",
+    "again": "Qaytadan",
+    "right": "To'g'ri!",
+    "wrong": "Noto'g'ri",
+    "partly": "Qisman to'g'ri · {{percent}}%",
+    "answer": "To'g'ri javob",
+    "findError": "1. Xato so'zni bosing",
+    "fixWith": "2. Nima bilan almashtiriladi?",
+    "delete": "olib tashlash",
+    "writeHere": "Javobni shu yerga yozing",
+    "order": "So'zlarni to'g'ri tartibda bosing",
+    "test": "Mini test",
+    "result": "{{total}} tadan {{correct}} ta to'g'ri",
+    "passed": "Mavzu o'tildi",
+    "notPassed": "O'tish uchun {{pass}}% kerak — yana urinib ko'ring",
+    "back": "Orqaga",
+    "review": "Javoblar tahlili",
+    "ready": "Enterprise 3 · 25 unit"
+  },
+  "sections": {
+    "resources": {
+      "title": "Resurslar",
+      "empty": "Ustoz hali resurs qo‘shmagan.",
+      "open": "Ochish",
+      "kinds": {
+        "link": "Havola",
+        "video": "Video",
+        "audio": "Audio",
+        "pdf": "PDF",
+        "note": "Eslatma"
+      }
+    },
+    "practice": {
+      "title": "Mashq to‘plamlari",
+      "fromTeacher": "Ustozingizdan",
+      "questions": "{{count}} ta savol",
+      "best": "Eng yaxshi: {{score}}%",
+      "start": "Boshlash",
+      "submit": "Tekshirish",
+      "score": "Natijangiz: {{score}}%",
+      "again": "Qayta urinish",
+      "back": "To‘plamlarga qaytish",
+      "answered": "{{total}} tadan {{done}} tasi javoblandi",
+      "empty": "Hali mashq to‘plamlari yo‘q.",
+      "correct": "To‘g‘ri",
+      "wrong": "Noto‘g‘ri",
+      "answer": "Javob: {{answer}}",
+      "continue": "Davom etish",
+      "topics_one": "{{count}} ta mavzu",
+      "topics_other": "{{count}} ta mavzu"
+    },
+    "marathons": {
+      "title": "Marafonlar",
+      "empty": "Hali marafon yo‘q. Ustozingiz tez orada boshlaydi.",
+      "days": "{{count}} kun",
+      "participants": "{{count}} ishtirokchi",
+      "join": "Marafonga qo‘shilish",
+      "day": "{{day}}-kun",
+      "locked": "{{day}}-kuni ochiladi",
+      "done": "Bajarildi",
+      "markDone": "Bugungi vazifalarni bajardim",
+      "progress": "{{total}} kundan {{done}} tasi",
+      "prize": "Sovrin",
+      "points": "Har kuni +{{points}} ball",
+      "openSet": "Mashqni ochish",
+      "openLink": "Havolani ochish",
+      "battle": "Battle — jonli bellashuv",
+      "battleText": "Sinfdoshlar bilan 1 ga 1 so‘z bellashuvi",
+      "kinds": {
+        "tasks": "Kunlik vazifalar",
+        "streak": "Ketma-ket kunlar",
+        "points": "Ball poygasi",
+        "collection": "Bo‘limni tugatish"
+      },
+      "rules": {
+        "streak": "{{days}} kun ketma-ket istalgan mashqni bajaring.",
+        "points": "{{ends}} gacha eng ko‘p ball to‘plagan g‘olib.",
+        "collection": "{{ends}} gacha {{goal}} ta so‘zning hammasini o‘rganing."
+      },
+      "mine": {
+        "tasks": "{{goal}} kundan {{value}} tasi bajarildi",
+        "streak": "{{goal}} kundan {{value}} tasi ketma-ket",
+        "points": "Ballaringiz: {{value}}",
+        "collection": "{{goal}} ta so‘zdan {{value}} tasi o‘rganildi"
+      },
+      "go": "Mashqqa o‘tish",
+      "standings": "Natijalar jadvali"
+    },
+    "leaderboard": {
+      "title": "Reyting",
+      "week": "Shu hafta",
+      "month": "Shu oy",
+      "all": "Barcha vaqt",
+      "points": "{{points}} ball",
+      "you": "Siz",
+      "empty": "Hali ball yo‘q. Darslar, mashqlar va marafon kunlarini bajarib reytingga chiqing!",
+      "how": "Ballar: dars 10 · mashq 2 · to‘plam 20 gacha · marafon kuni 10"
+    },
+    "closed": {
+      "title": "Ilova vaqtincha to‘xtatilgan",
+      "text": "{{school}} obunasi tugagan. Natijalaringiz saqlanadi — ustoz to‘lovni yangilashi bilan hammasi qayta ochiladi.",
+      "toChat": "Botga qaytish"
+    },
+    "learning": "O‘rganayotgan tilingiz: {{language}}"
+  },
+  "collections": {
+    "kinds": {
+      "word_path": "Kunma-kun so‘zlar",
+      "word_units": "Unitlar bo‘yicha o‘yinlar",
+      "forms": "Shakllar jadvali",
+      "embed": "Interaktiv mashq"
+    },
+    "question": "{{total}} tadan {{n}}-savol",
+    "card": "{{total}} tadan {{n}}-karta",
+    "whichWord": "Bu qaysi so‘z?",
+    "meaning": "Ma’nosi nima?",
+    "writeForm": "Shaklini yozing",
+    "writeWord": "So‘zni yozing",
+    "letters": "{{count}} ta harf",
+    "rightAnswer": "To‘g‘ri javob",
+    "next": "Keyingisi",
+    "check": "Tekshirish",
+    "tapToFlip": "Javobni ko‘rish uchun kartani bosing",
+    "dontKnow": "Bilmadim",
+    "know": "Bildim",
+    "matchPairs": "Juftlarini toping",
+    "games": {
+      "flashcards": {
+        "name": "Flashcards",
+        "text": "Kartani aylantiring, bildingizmi ayting"
+      },
+      "quiz": {
+        "name": "Test",
+        "text": "To‘g‘ri ma’noni tanlang"
+      },
+      "reverse": {
+        "name": "Teskari",
+        "text": "Ma’no → so‘z"
+      },
+      "match": {
+        "name": "Juftlash",
+        "text": "So‘zlarni ma’nosi bilan ulang"
+      },
+      "typing": {
+        "name": "Yozish",
+        "text": "So‘zni o‘zingiz yozing"
+      }
+    },
+    "learnedHint": "To‘g‘ri javobdan keyin so‘z o‘rganilgan hisoblanadi; xato qilsangiz qaytib keladi.",
+    "battleText": "Shu so‘zlar bilan sinfdoshingiz bilan bellashing",
+    "openOutside": "Brauzerda ochish",
+    "empty": "Ustoz bu yerga hali hech narsa qo‘shmagan.",
+    "learn": "O‘rganish",
+    "units": "Unitlar",
+    "mixed": "Barcha unitlar aralash",
+    "revision": "Takrorlash",
+    "mistakesCount_one": "{{count}} ta so‘zni takrorlash kerak",
+    "mistakesCount_other": "{{count}} ta so‘zni takrorlash kerak",
+    "practise": "Mashq qilish",
+    "search": "Qidirish…",
+    "translation": "Tarjima",
+    "nothingHere": "Bu yerda hozircha mashq yo‘q.",
+    "materials": "Kurs materiallari",
+    "continue": "Davom etish",
+    "mixedTitle": "Aralash",
+    "direction": "Yo‘nalish",
+    "chooseGame": "O‘yinni tanlang",
+    "showWords": "So‘zlar ro‘yxatini ko‘rish",
+    "hideWords": "Ro‘yxatni yopish",
+    "fillGap": "Bo‘sh joyni to‘ldiring",
+    "step1": "1/2 qadam · Flashcards",
+    "step2": "2/2 qadam · Test",
+    "pathLine": "Kuniga {{per}} ta so‘z · {{days}} kunlik yo‘l",
+    "unitsLine_one": "{{count}} ta unit uchun so‘z o‘yinlari",
+    "unitsLine_other": "{{count}} ta unit uchun so‘z o‘yinlari",
+    "vocab": {
+      "learn": {
+        "name": "Flashcards + Test",
+        "text": "Kartalar bilan o‘rganing, keyin test"
+      },
+      "gap": {
+        "name": "Fill the Gap",
+        "text": "Gapni to‘ldiradigan so‘zni tanlang"
+      },
+      "match": {
+        "name": "Juftlash",
+        "text": "6 ta so‘zni tarjimasi bilan tez juftlang"
+      },
+      "spelling": {
+        "name": "Spelling Sprint",
+        "text": "Tarjimasidan so‘zni yozing · 60 soniya"
+      }
+    }
+  }
+}

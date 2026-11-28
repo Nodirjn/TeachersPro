@@ -1,0 +1,5775 @@
+{
+  "book": "Enterprise 2 Grammar (unit/topic structure)",
+  "note": "All exercises are original content written to match the book's unit and topic order.",
+  "schema_version": 2,
+  "level": "A2 (Elementary)",
+  "exercise_types": {
+    "mcq": "question, options[], answer",
+    "gap_fill": "sentence with ___, answers[] (any accepted)",
+    "error_correction": "sentence, error_word (tap target), options[], answer; '(delete)' = remove the word",
+    "transformation": "instruction, source, answers[] (compare case-insensitive, trim spaces/final punctuation)",
+    "word_order": "words[] (shuffle on display), answers[]",
+    "text_gap": "text with {n} gaps, gaps[{n, hint, answers[]}]; answer '—' = no article",
+    "dialogue_gap": "lines[{speaker, text with {n}}], gaps[{n, hint, answers[]}]"
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Subject/Object Personal Pronouns - The verb 'to be' - Have got - Can - Present Simple - Present Continuous",
+      "topics": [
+        {
+          "id": "u1_t1",
+          "title": "Subject/Object Personal Pronouns",
+          "lesson": {
+            "formula": "Ega: I, you, he, she, it, we, they  |  To'ldiruvchi: me, you, him, her, it, us, them",
+            "explanation_uz": "Ega olmoshlari fe'ldan OLDIN keladi. To'ldiruvchi olmoshlari fe'ldan yoki ko'makchidan KEYIN keladi.",
+            "examples": [
+              "She is my sister.",
+              "I love him.",
+              "Can you help us?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "___ is my best friend. His name is Sardor.",
+              "options": [
+                "He",
+                "Him",
+                "His",
+                "She"
+              ],
+              "answer": "He",
+              "explanation_uz": "Ega, erkak kishi → He.",
+              "id": "u1_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I like Lola. I often call ___.",
+              "options": [
+                "her",
+                "she",
+                "him",
+                "they"
+              ],
+              "answer": "her",
+              "explanation_uz": "Fe'ldan keyin, ayol kishi → her.",
+              "id": "u1_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "Where are the keys? I can't find ___.",
+              "options": [
+                "them",
+                "they",
+                "it",
+                "us"
+              ],
+              "answer": "them",
+              "explanation_uz": "Ko'plik, fe'ldan keyin → them.",
+              "id": "u1_t1_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "My brother and I are students. ___ study at school 25.",
+              "options": [
+                "We",
+                "Us",
+                "They",
+                "Our"
+              ],
+              "answer": "We",
+              "explanation_uz": "My brother and I = we.",
+              "id": "u1_t1_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "This is Mr Karimov. Do you know ___?",
+              "answers": [
+                "him"
+              ],
+              "explanation_uz": "Fe'ldan keyin, erkak kishi → him.",
+              "id": "u1_t1_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Please come with ___. We're going to the park.",
+              "answers": [
+                "us"
+              ],
+              "explanation_uz": "Ko'makchidan keyin → us.",
+              "id": "u1_t1_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Me am a teacher.",
+              "error_word": "Me",
+              "options": [
+                "I",
+                "My",
+                "Mine"
+              ],
+              "answer": "I",
+              "explanation_uz": "Ega → I.",
+              "id": "u1_t1_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u1_t2",
+          "title": "The verb 'to be'",
+          "lesson": {
+            "formula": "I am | he/she/it is | we/you/they are  |  inkor: am not, isn't, aren't  |  so'roq: Am I? Is he? Are they?",
+            "explanation_uz": "'to be' fe'li kim, nima, qanday, qayerda ekanini aytadi. Qisqa shakllar: I'm, he's, they're.",
+            "examples": [
+              "I'm from Uzbekistan.",
+              "She isn't at home.",
+              "Are you hungry? — Yes, I am."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "My parents ___ teachers.",
+              "options": [
+                "are",
+                "is",
+                "am",
+                "be"
+              ],
+              "answer": "are",
+              "explanation_uz": "Ko'plik → are.",
+              "id": "u1_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ your sister a doctor?",
+              "options": [
+                "Is",
+                "Are",
+                "Am",
+                "Do"
+              ],
+              "answer": "Is",
+              "explanation_uz": "She → Is.",
+              "id": "u1_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "I ___ not tired.",
+              "options": [
+                "am",
+                "is",
+                "are",
+                "do"
+              ],
+              "answer": "am",
+              "explanation_uz": "I → am.",
+              "id": "u1_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "'Are you from Bukhara?' 'No, I ___.'",
+              "options": [
+                "'m not",
+                "am",
+                "isn't",
+                "aren't"
+              ],
+              "answer": "'m not",
+              "explanation_uz": "Qisqa javob: No, I'm not.",
+              "id": "u1_t2_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "The weather ___ (not) cold today.",
+              "answers": [
+                "isn't",
+                "is not"
+              ],
+              "explanation_uz": "it → isn't.",
+              "id": "u1_t2_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "We ___ in the same class.",
+              "answers": [
+                "are",
+                "'re"
+              ],
+              "explanation_uz": "We → are.",
+              "id": "u1_t2_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "They is my friends.",
+              "error_word": "is",
+              "options": [
+                "are",
+                "am",
+                "be"
+              ],
+              "answer": "are",
+              "explanation_uz": "They → are.",
+              "id": "u1_t2_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u1_t3",
+          "title": "Have got",
+          "lesson": {
+            "formula": "I/you/we/they have got | he/she/it has got | inkor: haven't/hasn't got | so'roq: Have you got? Has she got?",
+            "explanation_uz": "Egalik (nima bor) va tashqi ko'rinishni tasvirlash uchun ishlatiladi.",
+            "examples": [
+              "I've got a new phone.",
+              "She's got long black hair.",
+              "Have you got a pet? — Yes, I have."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "My sister ___ blue eyes.",
+              "options": [
+                "has got",
+                "have got",
+                "is got",
+                "got has"
+              ],
+              "answer": "has got",
+              "explanation_uz": "She → has got.",
+              "id": "u1_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ you got any brothers?",
+              "options": [
+                "Have",
+                "Has",
+                "Are",
+                "Do"
+              ],
+              "answer": "Have",
+              "explanation_uz": "you → Have.",
+              "id": "u1_t3_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "We ___ a car. We walk everywhere.",
+              "options": [
+                "haven't got",
+                "hasn't got",
+                "aren't got",
+                "don't got"
+              ],
+              "answer": "haven't got",
+              "explanation_uz": "We → haven't got.",
+              "id": "u1_t3_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "'Has he got a bike?' 'Yes, he ___.'",
+              "options": [
+                "has",
+                "have",
+                "is",
+                "does"
+              ],
+              "answer": "has",
+              "explanation_uz": "Qisqa javob: Yes, he has.",
+              "id": "u1_t3_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I ___ got a big family.",
+              "answers": [
+                "have",
+                "'ve"
+              ],
+              "explanation_uz": "I → have got.",
+              "id": "u1_t3_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Has she got a cat? Yes, she have.",
+              "error_word": "have",
+              "options": [
+                "has",
+                "is",
+                "does"
+              ],
+              "answer": "has",
+              "explanation_uz": "she → has.",
+              "id": "u1_t3_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u1_t4",
+          "title": "Can",
+          "lesson": {
+            "formula": "can + V1 (barcha shaxslarda bir xil) | can't/cannot | Can you...?",
+            "explanation_uz": "Qobiliyat (qila olaman) va muloyim iltimos (mumkinmi?) uchun ishlatiladi. 'can' dan keyin 'to' qo'yilmaydi va fe'lga -s qo'shilmaydi.",
+            "examples": [
+              "I can swim.",
+              "He can't play the piano.",
+              "Can I open the window, please?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "My little brother ___ read. He's only three.",
+              "options": [
+                "can't",
+                "can",
+                "cans",
+                "isn't"
+              ],
+              "answer": "can't",
+              "explanation_uz": "Uch yoshli bola o'qiy olmaydi → can't.",
+              "id": "u1_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ you speak Russian?",
+              "options": [
+                "Can",
+                "Do",
+                "Are",
+                "Have"
+              ],
+              "answer": "Can",
+              "explanation_uz": "Qobiliyat so'rog'i → Can.",
+              "id": "u1_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "She can ___ very well.",
+              "options": [
+                "dance",
+                "dances",
+                "to dance",
+                "dancing"
+              ],
+              "answer": "dance",
+              "explanation_uz": "can + V1.",
+              "id": "u1_t4_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "'Can your dad drive?' 'Yes, he ___.'",
+              "answers": [
+                "can"
+              ],
+              "explanation_uz": "Qisqa javob: Yes, he can.",
+              "id": "u1_t4_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Tom cans play the guitar.",
+              "error_word": "cans",
+              "options": [
+                "can",
+                "can to",
+                "is can"
+              ],
+              "answer": "can",
+              "explanation_uz": "'can' ga -s qo'shilmaydi.",
+              "id": "u1_t4_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I can to cook plov.",
+              "error_word": "can to",
+              "options": [
+                "can",
+                "cans",
+                "can for"
+              ],
+              "answer": "can",
+              "explanation_uz": "'can' dan keyin 'to' yo'q.",
+              "id": "u1_t4_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u1_t5",
+          "title": "Present Simple",
+          "lesson": {
+            "formula": "I/you/we/they + V1 | he/she/it + V-s/es | don't/doesn't + V1 | Do/Does + ega + V1?",
+            "explanation_uz": "Odatlar, har kungi ishlar va doimiy faktlar uchun. Signal so'zlar: every day, always, usually, on Mondays.",
+            "examples": [
+              "I get up at 7 every day.",
+              "She doesn't like milk.",
+              "Does he play football?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "My mum ___ in a hospital.",
+              "options": [
+                "works",
+                "work",
+                "working",
+                "is work"
+              ],
+              "answer": "works",
+              "explanation_uz": "She → -s.",
+              "id": "u1_t5_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "We ___ eat meat on Fridays.",
+              "options": [
+                "don't",
+                "doesn't",
+                "aren't",
+                "isn't"
+              ],
+              "answer": "don't",
+              "explanation_uz": "We → don't.",
+              "id": "u1_t5_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "___ your brother go to school by bus?",
+              "options": [
+                "Does",
+                "Do",
+                "Is",
+                "Has"
+              ],
+              "answer": "Does",
+              "explanation_uz": "He → Does.",
+              "id": "u1_t5_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "Ali ___ TV every evening.",
+              "options": [
+                "watches",
+                "watchs",
+                "watch",
+                "is watch"
+              ],
+              "answer": "watches",
+              "explanation_uz": "-ch → -es.",
+              "id": "u1_t5_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "The shop ___ (close) at 9 p.m.",
+              "answers": [
+                "closes"
+              ],
+              "explanation_uz": "it → closes.",
+              "id": "u1_t5_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I ___ (not / like) cold weather.",
+              "answers": [
+                "don't like",
+                "do not like"
+              ],
+              "explanation_uz": "I → don't + V1.",
+              "id": "u1_t5_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She don't speak English.",
+              "error_word": "don't",
+              "options": [
+                "doesn't",
+                "isn't",
+                "not"
+              ],
+              "answer": "doesn't",
+              "explanation_uz": "She → doesn't.",
+              "id": "u1_t5_e7"
+            },
+            {
+              "type": "transformation",
+              "instruction": "So'roq gapga aylantiring.",
+              "source": "They live in Namangan.",
+              "answers": [
+                "Do they live in Namangan?"
+              ],
+              "explanation_uz": "Do + ega + V1.",
+              "id": "u1_t5_e8"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u1_t6",
+          "title": "Present Continuous",
+          "lesson": {
+            "formula": "am/is/are + V-ing",
+            "explanation_uz": "Hozir, gapirayotgan paytda bo'layotgan ish. Signal so'zlar: now, at the moment, Look!, Listen!",
+            "examples": [
+              "I'm doing my homework now.",
+              "Look! It's raining.",
+              "Are you listening to me?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Be quiet! The baby ___.",
+              "options": [
+                "is sleeping",
+                "sleeps",
+                "sleep",
+                "are sleeping"
+              ],
+              "answer": "is sleeping",
+              "explanation_uz": "Hozir bo'layotgan ish → is + V-ing.",
+              "id": "u1_t6_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "What ___ you doing now?",
+              "options": [
+                "are",
+                "do",
+                "is",
+                "does"
+              ],
+              "answer": "are",
+              "explanation_uz": "you → are.",
+              "id": "u1_t6_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "Look! The boys ___ football in the street.",
+              "options": [
+                "are playing",
+                "play",
+                "is playing",
+                "plays"
+              ],
+              "answer": "are playing",
+              "explanation_uz": "'Look!' + ko'plik → are + V-ing.",
+              "id": "u1_t6_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I ___ (write) a letter at the moment.",
+              "answers": [
+                "am writing",
+                "'m writing"
+              ],
+              "explanation_uz": "write → writing (-e tushadi).",
+              "id": "u1_t6_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "She ___ (not / watch) TV now. She's reading.",
+              "answers": [
+                "isn't watching",
+                "is not watching"
+              ],
+              "explanation_uz": "Inkor: isn't + V-ing.",
+              "id": "u1_t6_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "They are swiming in the river.",
+              "error_word": "swiming",
+              "options": [
+                "swimming",
+                "swim",
+                "swims"
+              ],
+              "answer": "swimming",
+              "explanation_uz": "swim → swimming (m ikkilanadi).",
+              "id": "u1_t6_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Listen! Somebody sings.",
+              "error_word": "sings",
+              "options": [
+                "is singing",
+                "sing",
+                "singing"
+              ],
+              "answer": "is singing",
+              "explanation_uz": "'Listen!' → hozir → is singing.",
+              "id": "u1_t6_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Bo'sh joylarni to'ldiring (to be, have got, can, Present Simple, Present Continuous).",
+          "text": "Hi! My name {1} (be) Nigora. I {2} (have got) two brothers. They {3} (can) swim very well. Every weekend we {4} (go) to the pool. Right now my brothers {5} (play) computer games and I {6} (write) to you.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "be",
+              "answers": [
+                "is",
+                "'s"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "have got",
+              "answers": [
+                "have got",
+                "'ve got"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "can",
+              "answers": [
+                "can"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "go",
+              "answers": [
+                "go"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "play",
+              "answers": [
+                "are playing",
+                "'re playing"
+              ]
+            },
+            {
+              "n": 6,
+              "hint": "write",
+              "answers": [
+                "am writing",
+                "'m writing"
+              ]
+            }
+          ],
+          "explanation_uz": "is; have got; can + V1; odat → Present Simple; 'right now' → Present Continuous.",
+          "id": "u1_p1",
+          "topic_ids": [
+            "u1_t2",
+            "u1_t3",
+            "u1_t4",
+            "u1_t5",
+            "u1_t6"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u1_t1",
+          "u1_t2",
+          "u1_t3",
+          "u1_t4",
+          "u1_t5",
+          "u1_t6"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 2,
+      "title": "Adverbs of Frequency - Past Simple - Used to - So/Neither/Nor",
+      "topics": [
+        {
+          "id": "u2_t1",
+          "title": "Adverbs of Frequency",
+          "lesson": {
+            "formula": "always (100%) > usually > often > sometimes > rarely > never (0%) | asosiy fe'ldan OLDIN, 'be' dan KEYIN",
+            "explanation_uz": "Chastota ravishlari ishni qanchalik tez-tez qilishimizni bildiradi.",
+            "examples": [
+              "I always have breakfast.",
+              "She is never late.",
+              "We sometimes go to the cinema."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Choose the correct sentence.",
+              "options": [
+                "He is always happy.",
+                "He always is happy.",
+                "Always he is happy.",
+                "He is happy always."
+              ],
+              "answer": "He is always happy.",
+              "explanation_uz": "'is' dan keyin always.",
+              "id": "u2_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correct sentence.",
+              "options": [
+                "I usually walk to school.",
+                "I walk usually to school.",
+                "Usually I to school walk.",
+                "I walk to school usually always."
+              ],
+              "answer": "I usually walk to school.",
+              "explanation_uz": "Asosiy fe'ldan oldin: usually walk.",
+              "id": "u2_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "I ___ drink coffee. I don't like it.",
+              "options": [
+                "never",
+                "always",
+                "usually",
+                "often"
+              ],
+              "answer": "never",
+              "explanation_uz": "Yoqtirmaydi → never.",
+              "id": "u2_t1_e3"
+            },
+            {
+              "type": "word_order",
+              "words": [
+                "often",
+                "my dad",
+                "late",
+                "is"
+              ],
+              "answers": [
+                "My dad is often late"
+              ],
+              "explanation_uz": "'is' dan keyin often.",
+              "id": "u2_t1_e4"
+            },
+            {
+              "type": "word_order",
+              "words": [
+                "sometimes",
+                "we",
+                "pizza",
+                "eat"
+              ],
+              "answers": [
+                "We sometimes eat pizza"
+              ],
+              "explanation_uz": "Fe'l 'eat' dan oldin.",
+              "id": "u2_t1_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She goes always to bed at ten.",
+              "error_word": "goes always",
+              "options": [
+                "always goes",
+                "always go",
+                "is always goes"
+              ],
+              "answer": "always goes",
+              "explanation_uz": "Ravish fe'ldan oldin.",
+              "id": "u2_t1_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u2_t2",
+          "title": "Past Simple",
+          "lesson": {
+            "formula": "V-ed / V2 (tartibsiz) | was/were | didn't + V1 | Did + ega + V1?",
+            "explanation_uz": "O'tmishda tugagan ish. Signal so'zlar: yesterday, last week, ago, in 2020.",
+            "examples": [
+              "I visited my grandma yesterday.",
+              "We went to Samarkand last summer.",
+              "Did you see the film? — No, I didn't."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ to the park yesterday.",
+              "options": [
+                "went",
+                "go",
+                "goes",
+                "going"
+              ],
+              "answer": "went",
+              "explanation_uz": "go → went (tartibsiz).",
+              "id": "u2_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "She ___ at home last night.",
+              "options": [
+                "was",
+                "were",
+                "is",
+                "did"
+              ],
+              "answer": "was",
+              "explanation_uz": "She → was.",
+              "id": "u2_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "___ you finish your homework?",
+              "options": [
+                "Did",
+                "Do",
+                "Were",
+                "Was"
+              ],
+              "answer": "Did",
+              "explanation_uz": "O'tmish so'roq → Did.",
+              "id": "u2_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "We ___ watch TV yesterday.",
+              "options": [
+                "didn't",
+                "don't",
+                "weren't",
+                "wasn't"
+              ],
+              "answer": "didn't",
+              "explanation_uz": "O'tmish inkor → didn't + V1.",
+              "id": "u2_t2_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "They ___ (play) tennis two days ago.",
+              "answers": [
+                "played"
+              ],
+              "explanation_uz": "'ago' → Past Simple.",
+              "id": "u2_t2_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "He ___ (buy) a new bike last month.",
+              "answers": [
+                "bought"
+              ],
+              "explanation_uz": "buy → bought.",
+              "id": "u2_t2_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Did you saw my bag?",
+              "error_word": "saw",
+              "options": [
+                "see",
+                "seen",
+                "seeing"
+              ],
+              "answer": "see",
+              "explanation_uz": "Did + V1.",
+              "id": "u2_t2_e7"
+            },
+            {
+              "type": "transformation",
+              "instruction": "Inkor gapga aylantiring.",
+              "source": "She called me yesterday.",
+              "answers": [
+                "She didn't call me yesterday.",
+                "She did not call me yesterday."
+              ],
+              "explanation_uz": "didn't + V1.",
+              "id": "u2_t2_e8"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u2_t3",
+          "title": "Used to",
+          "lesson": {
+            "formula": "used to + V1 | didn't use to + V1 | Did ... use to + V1?",
+            "explanation_uz": "O'tmishda bo'lgan, endi yo'q odatlar va holatlar uchun.",
+            "examples": [
+              "I used to have long hair.",
+              "He didn't use to like fish.",
+              "Did you use to play with toys?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "When I was five, I ___ with dolls.",
+              "options": [
+                "used to play",
+                "use to play",
+                "used to playing",
+                "was used play"
+              ],
+              "answer": "used to play",
+              "explanation_uz": "O'tmish odati → used to + V1.",
+              "id": "u2_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "My grandpa ___ smoke, but he stopped.",
+              "options": [
+                "used to",
+                "uses to",
+                "use to",
+                "is used to"
+              ],
+              "answer": "used to",
+              "explanation_uz": "Endi chekmaydi → used to.",
+              "id": "u2_t3_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "We ___ have a dog, but now we have one.",
+              "options": [
+                "didn't use to",
+                "didn't used to",
+                "don't use to",
+                "weren't use to"
+              ],
+              "answer": "didn't use to",
+              "explanation_uz": "Inkor: didn't use to.",
+              "id": "u2_t3_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "There ___ to be a park here.",
+              "answers": [
+                "used"
+              ],
+              "explanation_uz": "used to be.",
+              "id": "u2_t3_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She use to live in Andijan.",
+              "error_word": "use",
+              "options": [
+                "used",
+                "uses",
+                "using"
+              ],
+              "answer": "used",
+              "explanation_uz": "Darak gapda → used to.",
+              "id": "u2_t3_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u2_t4",
+          "title": "So / Neither / Nor",
+          "lesson": {
+            "formula": "Ijobiy: So + yordamchi fe'l + I | Inkor: Neither/Nor + yordamchi fe'l + I",
+            "explanation_uz": "Boshqa odam bilan bir xil fikrda ekanimizni qisqa aytish uchun. Yordamchi fe'l birinchi gapga mos: am → am, like → do, went → did, can → can.",
+            "examples": [
+              "'I'm hungry.' 'So am I.'",
+              "'I don't like rain.' 'Neither do I.'",
+              "'I can't swim.' 'Nor can I.'"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "'I like pizza.' '___.'",
+              "options": [
+                "So do I",
+                "So am I",
+                "Neither do I",
+                "So I do"
+              ],
+              "answer": "So do I",
+              "explanation_uz": "like (Present Simple) → So do I.",
+              "id": "u2_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "'I'm not tired.' '___.'",
+              "options": [
+                "Neither am I",
+                "So am I",
+                "Neither do I",
+                "Neither I am"
+              ],
+              "answer": "Neither am I",
+              "explanation_uz": "am not → Neither am I.",
+              "id": "u2_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "'I went to the party.' '___.'",
+              "options": [
+                "So did I",
+                "So do I",
+                "So was I",
+                "Neither did I"
+              ],
+              "answer": "So did I",
+              "explanation_uz": "went → So did I.",
+              "id": "u2_t4_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "'I can't drive.' '___.'",
+              "options": [
+                "Neither can I",
+                "So can I",
+                "Neither do I",
+                "Nor I can"
+              ],
+              "answer": "Neither can I",
+              "explanation_uz": "can't → Neither can I.",
+              "id": "u2_t4_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "'I've got a cat.' 'So ___ I.'",
+              "answers": [
+                "have"
+              ],
+              "explanation_uz": "have got → So have I.",
+              "id": "u2_t4_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "'I don't eat meat.' 'Neither don't I.'",
+              "error_word": "don't",
+              "options": [
+                "do",
+                "am",
+                "did"
+              ],
+              "answer": "do",
+              "explanation_uz": "Neither + do (inkorsiz).",
+              "id": "u2_t4_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "dialogue_gap",
+          "instruction": "Dialogni to'ldiring.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "What {1} (you/do) last weekend?"
+            },
+            {
+              "speaker": "B",
+              "text": "I {2} (visit) my grandparents in the village."
+            },
+            {
+              "speaker": "A",
+              "text": "Nice! I {3} (use/live) in a village when I was little."
+            },
+            {
+              "speaker": "B",
+              "text": "Really? So {4} I! We {5} (always/play) outside."
+            },
+            {
+              "speaker": "A",
+              "text": "I {6} (not/like) the city at first."
+            },
+            {
+              "speaker": "B",
+              "text": "Neither {7} I."
+            }
+          ],
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "you/do",
+              "answers": [
+                "did you do"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "visit",
+              "answers": [
+                "visited"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "use/live",
+              "answers": [
+                "used to live"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "",
+              "answers": [
+                "did"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "always/play",
+              "answers": [
+                "always played",
+                "used to always play",
+                "always used to play"
+              ]
+            },
+            {
+              "n": 6,
+              "hint": "not/like",
+              "answers": [
+                "didn't like",
+                "did not like"
+              ]
+            },
+            {
+              "n": 7,
+              "hint": "",
+              "answers": [
+                "did"
+              ]
+            }
+          ],
+          "explanation_uz": "O'tmish → Past Simple; endi yo'q odat → used to; So did I / Neither did I.",
+          "id": "u2_p1",
+          "topic_ids": [
+            "u2_t2",
+            "u2_t3",
+            "u2_t4",
+            "u2_t1"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u2_t1",
+          "u2_t2",
+          "u2_t3",
+          "u2_t4"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 3,
+      "title": "Adjectives/Order of Adjectives/Comparisons - Expressing Certainty - Will",
+      "topics": [
+        {
+          "id": "u3_t1",
+          "title": "Order of Adjectives",
+          "lesson": {
+            "formula": "fikr → o'lcham → yosh → shakl → rang → kelib chiqish → material + OT",
+            "explanation_uz": "Bir nechta sifat ketma-ket kelganda ma'lum tartibda yoziladi: a beautiful small old round red Italian wooden table. Odatda 2–3 tadan ortiq sifat ishlatilmaydi.",
+            "examples": [
+              "a lovely big house",
+              "a small black cat",
+              "an old Turkish carpet"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "She has got ___ hair.",
+              "options": [
+                "long black",
+                "black long",
+                "long and black long",
+                "blacks long"
+              ],
+              "answer": "long black",
+              "explanation_uz": "o'lcham → rang.",
+              "id": "u3_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "He bought ___ car.",
+              "options": [
+                "a nice new red",
+                "a red new nice",
+                "a new red nice",
+                "a nice red new"
+              ],
+              "answer": "a nice new red",
+              "explanation_uz": "fikr → yosh → rang.",
+              "id": "u3_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "It's ___ bag.",
+              "options": [
+                "a small leather",
+                "a leather small",
+                "small a leather",
+                "a leather smalls"
+              ],
+              "answer": "a small leather",
+              "explanation_uz": "o'lcham → material.",
+              "id": "u3_t1_e3"
+            },
+            {
+              "type": "word_order",
+              "words": [
+                "big",
+                "a",
+                "white",
+                "house"
+              ],
+              "answers": [
+                "a big white house"
+              ],
+              "explanation_uz": "o'lcham → rang.",
+              "id": "u3_t1_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I've got a wooden old box.",
+              "error_word": "wooden old",
+              "options": [
+                "old wooden",
+                "old woods",
+                "wood old"
+              ],
+              "answer": "old wooden",
+              "explanation_uz": "yosh → material.",
+              "id": "u3_t1_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u3_t2",
+          "title": "Comparisons (Comparative & Superlative)",
+          "lesson": {
+            "formula": "qisqa: -er / the -est | uzun: more / the most | good-better-the best, bad-worse-the worst | as ... as | not as ... as",
+            "explanation_uz": "Ikki narsani solishtirish → comparative + than. Guruhdagi eng ... → the + superlative.",
+            "examples": [
+              "Ali is taller than Bobur.",
+              "This is the most beautiful city.",
+              "My bag is as heavy as yours."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "A car is ___ than a bike.",
+              "options": [
+                "faster",
+                "fast",
+                "fastest",
+                "more fast"
+              ],
+              "answer": "faster",
+              "explanation_uz": "Qisqa sifat → -er.",
+              "id": "u3_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "This is the ___ dress in the shop.",
+              "options": [
+                "most expensive",
+                "more expensive",
+                "expensivest",
+                "expensive"
+              ],
+              "answer": "most expensive",
+              "explanation_uz": "Uzun sifat → the most.",
+              "id": "u3_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "My English is ___ than my brother's.",
+              "options": [
+                "better",
+                "gooder",
+                "best",
+                "more good"
+              ],
+              "answer": "better",
+              "explanation_uz": "good → better.",
+              "id": "u3_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "Summer is the ___ season of the year.",
+              "options": [
+                "hottest",
+                "hotest",
+                "hotter",
+                "most hot"
+              ],
+              "answer": "hottest",
+              "explanation_uz": "hot → hottest (t ikkilanadi).",
+              "id": "u3_t2_e4"
+            },
+            {
+              "type": "mcq",
+              "question": "Tom is ___ tall as Sam.",
+              "options": [
+                "as",
+                "than",
+                "so",
+                "more"
+              ],
+              "answer": "as",
+              "explanation_uz": "as + sifat + as.",
+              "id": "u3_t2_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "It's the ___ (bad) day of my life!",
+              "answers": [
+                "worst"
+              ],
+              "explanation_uz": "bad → the worst.",
+              "id": "u3_t2_e6"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "A plane is bigger ___ a car.",
+              "answers": [
+                "than"
+              ],
+              "explanation_uz": "comparative + than.",
+              "id": "u3_t2_e7"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She is more taller than me.",
+              "error_word": "more taller",
+              "options": [
+                "taller",
+                "tallest",
+                "most tall"
+              ],
+              "answer": "taller",
+              "explanation_uz": "'more' va '-er' birga emas.",
+              "id": "u3_t2_e8"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u3_t3",
+          "title": "Expressing Certainty: Must / Can't",
+          "lesson": {
+            "formula": "must + V1 = aniq shunday (ishonaman) | can't + V1 = aniq unday emas",
+            "explanation_uz": "Dalillarga qarab ishonch bilan xulosa qilish uchun.",
+            "examples": [
+              "They look the same. They must be twins.",
+              "That can't be Lola. She's in Moscow."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "He's got a big house and three cars. He ___ be rich.",
+              "options": [
+                "must",
+                "can't",
+                "mustn't",
+                "doesn't"
+              ],
+              "answer": "must",
+              "explanation_uz": "Dalil bor → must.",
+              "id": "u3_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "She's only 10. She ___ be a doctor.",
+              "options": [
+                "can't",
+                "must",
+                "can",
+                "mustn't"
+              ],
+              "answer": "can't",
+              "explanation_uz": "Imkonsiz → can't.",
+              "id": "u3_t3_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "You've worked all day. You ___ be tired.",
+              "options": [
+                "must",
+                "can't",
+                "don't",
+                "aren't"
+              ],
+              "answer": "must",
+              "explanation_uz": "Mantiqiy xulosa → must.",
+              "id": "u3_t3_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "That ___ be Ali's bag. He hasn't got a red bag.",
+              "answers": [
+                "can't",
+                "cannot"
+              ],
+              "explanation_uz": "Imkonsiz → can't.",
+              "id": "u3_t3_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "They are wearing coats. It must is cold.",
+              "error_word": "must is",
+              "options": [
+                "must be",
+                "must are",
+                "can't be"
+              ],
+              "answer": "must be",
+              "explanation_uz": "must + V1 (be).",
+              "id": "u3_t3_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u3_t4",
+          "title": "Will (predictions)",
+          "lesson": {
+            "formula": "will + V1 | won't + V1 | I think / I'm sure / probably + will",
+            "explanation_uz": "Kelajak haqida fikr va taxmin bildirish uchun.",
+            "examples": [
+              "I think it will rain tomorrow.",
+              "She'll probably be late.",
+              "I'm sure you won't fail."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I think Uzbekistan ___ win the match.",
+              "options": [
+                "will",
+                "is",
+                "won",
+                "wins"
+              ],
+              "answer": "will",
+              "explanation_uz": "Fikr → will.",
+              "id": "u3_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "Don't worry. You ___ fail the test.",
+              "options": [
+                "won't",
+                "willn't",
+                "don't",
+                "aren't"
+              ],
+              "answer": "won't",
+              "explanation_uz": "Inkor: won't.",
+              "id": "u3_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "She will probably ___ late.",
+              "options": [
+                "be",
+                "is",
+                "being",
+                "to be"
+              ],
+              "answer": "be",
+              "explanation_uz": "will + V1.",
+              "id": "u3_t4_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I'm sure you ___ (like) this film.",
+              "answers": [
+                "will like",
+                "'ll like"
+              ],
+              "explanation_uz": "Ishonch → will.",
+              "id": "u3_t4_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I think it will snows tomorrow.",
+              "error_word": "will snows",
+              "options": [
+                "will snow",
+                "snows will",
+                "will to snow"
+              ],
+              "answer": "will snow",
+              "explanation_uz": "will + V1.",
+              "id": "u3_t4_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "To'g'ri shaklni yozing.",
+          "text": "Bukhara is one of the {1} (old) cities in Uzbekistan. It is {2} (small) than Tashkent, but I think it's {3} (beautiful). Look at all those tourists! They {4} (must/be) from Europe. I think more people {5} (visit) Bukhara next year.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "old",
+              "answers": [
+                "oldest"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "small",
+              "answers": [
+                "smaller"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "beautiful",
+              "answers": [
+                "more beautiful"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "must/be",
+              "answers": [
+                "must be"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "visit",
+              "answers": [
+                "will visit"
+              ]
+            }
+          ],
+          "explanation_uz": "the + -est; -er than; more + uzun sifat; must be; taxmin → will.",
+          "id": "u3_p1",
+          "topic_ids": [
+            "u3_t2",
+            "u3_t3",
+            "u3_t4"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u3_t1",
+          "u3_t2",
+          "u3_t3",
+          "u3_t4"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 4,
+      "title": "Adjectives - Adverbs - Past Continuous",
+      "topics": [
+        {
+          "id": "u4_t1",
+          "title": "Adjectives and Adverbs",
+          "lesson": {
+            "formula": "sifat + -ly = ravish (slow → slowly, happy → happily, careful → carefully) | tartibsiz: good → well, fast → fast, hard → hard, early → early, late → late",
+            "explanation_uz": "Sifat otni (a slow car), ravish fe'lni (he drives slowly) tasvirlaydi. 'be, look, feel, smell, taste' dan keyin sifat keladi.",
+            "examples": [
+              "She is a careful driver. She drives carefully.",
+              "He speaks English well.",
+              "You look happy."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Please speak ___. I can't understand you.",
+              "options": [
+                "slowly",
+                "slow",
+                "slower",
+                "slowest"
+              ],
+              "answer": "slowly",
+              "explanation_uz": "Fe'lni tasvirlaydi → ravish.",
+              "id": "u4_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "She's a very ___ singer.",
+              "options": [
+                "good",
+                "well",
+                "goodly",
+                "better"
+              ],
+              "answer": "good",
+              "explanation_uz": "Otni tasvirlaydi → sifat.",
+              "id": "u4_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "He plays the piano very ___.",
+              "options": [
+                "well",
+                "good",
+                "goodly",
+                "better"
+              ],
+              "answer": "well",
+              "explanation_uz": "good → well.",
+              "id": "u4_t1_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "He works very ___.",
+              "options": [
+                "hard",
+                "hardly",
+                "harder",
+                "hardest"
+              ],
+              "answer": "hard",
+              "explanation_uz": "hard → hard (hardly = deyarli ... emas).",
+              "id": "u4_t1_e4"
+            },
+            {
+              "type": "mcq",
+              "question": "This soup tastes ___.",
+              "options": [
+                "delicious",
+                "deliciously",
+                "delicioused",
+                "more deliciously"
+              ],
+              "answer": "delicious",
+              "explanation_uz": "taste dan keyin sifat.",
+              "id": "u4_t1_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "The children played ___ (happy) in the garden.",
+              "answers": [
+                "happily"
+              ],
+              "explanation_uz": "happy → happily.",
+              "id": "u4_t1_e6"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Drive ___ (careful)! The road is wet.",
+              "answers": [
+                "carefully"
+              ],
+              "explanation_uz": "careful → carefully.",
+              "id": "u4_t1_e7"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She runs very fastly.",
+              "error_word": "fastly",
+              "options": [
+                "fast",
+                "faster",
+                "fastest"
+              ],
+              "answer": "fast",
+              "explanation_uz": "fast → fast (-ly qo'shilmaydi).",
+              "id": "u4_t1_e8"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u4_t2",
+          "title": "Past Continuous",
+          "lesson": {
+            "formula": "was/were + V-ing | when + Past Simple | while + Past Continuous",
+            "explanation_uz": "O'tmishdagi ma'lum paytda davom etayotgan ish. Uzun ish (Past Continuous) qisqa ish (Past Simple) bilan uzilishi mumkin.",
+            "examples": [
+              "At 8 o'clock I was having dinner.",
+              "I was walking home when it started to rain.",
+              "While Mum was cooking, Dad was reading."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ TV when the phone rang.",
+              "options": [
+                "was watching",
+                "watched",
+                "am watching",
+                "were watching"
+              ],
+              "answer": "was watching",
+              "explanation_uz": "Davomli ish uzildi → was + V-ing.",
+              "id": "u4_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "What ___ you doing at 10 last night?",
+              "options": [
+                "were",
+                "was",
+                "did",
+                "are"
+              ],
+              "answer": "were",
+              "explanation_uz": "you → were.",
+              "id": "u4_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "While she ___, her brother was sleeping.",
+              "options": [
+                "was studying",
+                "studied",
+                "studies",
+                "were studying"
+              ],
+              "answer": "was studying",
+              "explanation_uz": "while + Past Continuous.",
+              "id": "u4_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "We were playing football when it ___ to rain.",
+              "options": [
+                "started",
+                "was starting",
+                "starts",
+                "start"
+              ],
+              "answer": "started",
+              "explanation_uz": "Qisqa, uzuvchi ish → Past Simple.",
+              "id": "u4_t2_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "At 7 a.m. yesterday, I ___ (sleep).",
+              "answers": [
+                "was sleeping"
+              ],
+              "explanation_uz": "Ma'lum paytda davom etgan → was + V-ing.",
+              "id": "u4_t2_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "They ___ (not / listen) to the teacher.",
+              "answers": [
+                "weren't listening",
+                "were not listening"
+              ],
+              "explanation_uz": "They → weren't + V-ing.",
+              "id": "u4_t2_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She were reading a book when I came.",
+              "error_word": "were",
+              "options": [
+                "was",
+                "is",
+                "did"
+              ],
+              "answer": "was",
+              "explanation_uz": "She → was.",
+              "id": "u4_t2_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Qavs ichidagi so'zlarni to'g'ri shaklga qo'ying.",
+          "text": "Yesterday I {1} (walk) home {2} (slow) when I saw an accident. A man {3} (drive) very {4} (fast) and he hit a tree. Luckily, he wasn't hurt {5} (bad). A police officer arrived {6} (quick).",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "walk",
+              "answers": [
+                "was walking"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "slow",
+              "answers": [
+                "slowly"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "drive",
+              "answers": [
+                "was driving"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "fast",
+              "answers": [
+                "fast"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "bad",
+              "answers": [
+                "badly"
+              ]
+            },
+            {
+              "n": 6,
+              "hint": "quick",
+              "answers": [
+                "quickly"
+              ]
+            }
+          ],
+          "explanation_uz": "Davomli ish → was + V-ing; fe'lni tasvirlash → ravish (-ly); fast → fast.",
+          "id": "u4_p1",
+          "topic_ids": [
+            "u4_t1",
+            "u4_t2"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u4_t1",
+          "u4_t2"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 5,
+      "title": "Future Simple - Be going to - Present Continuous (future) - Conditionals Type 1 - When/If",
+      "topics": [
+        {
+          "id": "u5_t1",
+          "title": "Future Simple (will)",
+          "lesson": {
+            "formula": "will + V1",
+            "explanation_uz": "Shu zahoti qilingan qaror, va'da, taklif va taxmin uchun.",
+            "examples": [
+              "It's cold. I'll close the window.",
+              "I'll help you, I promise.",
+              "I think she'll like the present."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "'I'm thirsty.' 'I ___ get you some water.'",
+              "options": [
+                "'ll",
+                "am going to",
+                "am",
+                "would"
+              ],
+              "answer": "'ll",
+              "explanation_uz": "Shu zahoti qaror → will.",
+              "id": "u5_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I promise I ___ be late again.",
+              "options": [
+                "won't",
+                "don't",
+                "am not",
+                "willn't"
+              ],
+              "answer": "won't",
+              "explanation_uz": "Va'da → won't.",
+              "id": "u5_t1_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I think it ___ (be) sunny tomorrow.",
+              "answers": [
+                "will be",
+                "'ll be"
+              ],
+              "explanation_uz": "Taxmin → will.",
+              "id": "u5_t1_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Wait, I will to help you.",
+              "error_word": "will to help",
+              "options": [
+                "will help",
+                "help will",
+                "will helping"
+              ],
+              "answer": "will help",
+              "explanation_uz": "will + V1.",
+              "id": "u5_t1_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u5_t2",
+          "title": "Be going to",
+          "lesson": {
+            "formula": "am/is/are going to + V1",
+            "explanation_uz": "Oldindan rejalashtirilgan niyatlar va ko'rinib turgan dalilga asoslangan taxmin uchun.",
+            "examples": [
+              "I'm going to visit my aunt next week.",
+              "Look at the clouds! It's going to rain."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Look! That boy ___ fall off the tree!",
+              "options": [
+                "is going to",
+                "will",
+                "goes to",
+                "is go"
+              ],
+              "answer": "is going to",
+              "explanation_uz": "Ko'rinib turgan dalil → going to.",
+              "id": "u5_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "We ___ buy a new car next month. We've saved money.",
+              "options": [
+                "are going to",
+                "will",
+                "go to",
+                "going"
+              ],
+              "answer": "are going to",
+              "explanation_uz": "Reja → going to.",
+              "id": "u5_t2_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "She ___ (study) medicine at university.",
+              "answers": [
+                "is going to study",
+                "'s going to study"
+              ],
+              "explanation_uz": "Niyat → is going to.",
+              "id": "u5_t2_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "They are going to visiting Khiva.",
+              "error_word": "visiting",
+              "options": [
+                "visit",
+                "visited",
+                "visits"
+              ],
+              "answer": "visit",
+              "explanation_uz": "going to + V1.",
+              "id": "u5_t2_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u5_t3",
+          "title": "Present Continuous (future)",
+          "lesson": {
+            "formula": "am/is/are + V-ing + kelajak vaqti",
+            "explanation_uz": "Aniq kelishilgan, vaqti belgilangan rejalar uchun.",
+            "examples": [
+              "I'm meeting Aziz at 5 tomorrow.",
+              "We're flying to Dubai on Sunday."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ my friends tonight. We've got tickets for the cinema.",
+              "options": [
+                "am meeting",
+                "meet",
+                "will meet",
+                "met"
+              ],
+              "answer": "am meeting",
+              "explanation_uz": "Kelishilgan reja → Present Continuous.",
+              "id": "u5_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "What ___ you doing tomorrow evening?",
+              "options": [
+                "are",
+                "do",
+                "will",
+                "does"
+              ],
+              "answer": "are",
+              "explanation_uz": "Reja so'rog'i → are you doing.",
+              "id": "u5_t3_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "My parents ___ (come) back on Friday.",
+              "answers": [
+                "are coming",
+                "'re coming"
+              ],
+              "explanation_uz": "Aniq reja → are + V-ing.",
+              "id": "u5_t3_e3"
+            }
+          ],
+          "mini_test": {
+            "question_count": 3,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u5_t4",
+          "title": "Conditionals Type 1",
+          "lesson": {
+            "formula": "If + Present Simple, will + V1",
+            "explanation_uz": "Kelajakda bo'lishi mumkin bo'lgan shart va natija.",
+            "examples": [
+              "If it rains, we'll stay at home.",
+              "If you study, you'll pass."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "If you ___ hard, you will pass.",
+              "options": [
+                "study",
+                "will study",
+                "studied",
+                "studies"
+              ],
+              "answer": "study",
+              "explanation_uz": "If + Present Simple.",
+              "id": "u5_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "If it is sunny, we ___ to the beach.",
+              "options": [
+                "will go",
+                "go",
+                "went",
+                "going"
+              ],
+              "answer": "will go",
+              "explanation_uz": "Natija → will + V1.",
+              "id": "u5_t4_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "If you ___ (not / hurry), you'll miss the bus.",
+              "answers": [
+                "don't hurry",
+                "do not hurry"
+              ],
+              "explanation_uz": "If + Present Simple inkor.",
+              "id": "u5_t4_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "If it will rain, I'll take an umbrella.",
+              "error_word": "will rain",
+              "options": [
+                "rains",
+                "rain",
+                "rained"
+              ],
+              "answer": "rains",
+              "explanation_uz": "If dan keyin will yo'q.",
+              "id": "u5_t4_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u5_t5",
+          "title": "When / If",
+          "lesson": {
+            "formula": "if = agar (bo'lishi aniq emas) | when = qachonki (aniq bo'ladi) | ikkalasidan keyin ham Present Simple",
+            "explanation_uz": "'when' aniq bo'ladigan ish uchun, 'if' esa bo'lishi ham, bo'lmasligi ham mumkin bo'lgan ish uchun.",
+            "examples": [
+              "I'll call you when I get home. (albatta boraman)",
+              "I'll call you if I have time. (vaqtim bo'lmasligi mumkin)"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I'll phone you ___ I arrive in Tashkent. (Albatta boraman)",
+              "options": [
+                "when",
+                "if",
+                "while",
+                "so"
+              ],
+              "answer": "when",
+              "explanation_uz": "Aniq bo'ladi → when.",
+              "id": "u5_t5_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ you see Ali, tell him to call me. (Ko'rmasligingiz ham mumkin)",
+              "options": [
+                "If",
+                "When",
+                "While",
+                "Because"
+              ],
+              "answer": "If",
+              "explanation_uz": "Aniq emas → If.",
+              "id": "u5_t5_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I'll make dinner ___ I come home from work.",
+              "answers": [
+                "when",
+                "after",
+                "as soon as",
+                "once"
+              ],
+              "explanation_uz": "Uyga albatta qaytadi → when.",
+              "id": "u5_t5_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "When I will see her, I'll give her the book.",
+              "error_word": "will see",
+              "options": [
+                "see",
+                "saw",
+                "seeing"
+              ],
+              "answer": "see",
+              "explanation_uz": "When dan keyin will yo'q.",
+              "id": "u5_t5_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "dialogue_gap",
+          "instruction": "Dialogni to'ldiring (will, going to, Present Continuous, if/when).",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "What {1} (you/do) on Saturday?"
+            },
+            {
+              "speaker": "B",
+              "text": "I {2} (meet) Kamila at 10. We've already planned it."
+            },
+            {
+              "speaker": "A",
+              "text": "And what about the summer?"
+            },
+            {
+              "speaker": "B",
+              "text": "I {3} (learn) to swim. I've bought a swimsuit!"
+            },
+            {
+              "speaker": "A",
+              "text": "Great! If it {4} (be) hot, I {5} (come) with you."
+            }
+          ],
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "you/do",
+              "answers": [
+                "are you doing"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "meet",
+              "answers": [
+                "am meeting",
+                "'m meeting"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "learn",
+              "answers": [
+                "am going to learn",
+                "'m going to learn"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "be",
+              "answers": [
+                "is",
+                "'s"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "come",
+              "answers": [
+                "will come",
+                "'ll come"
+              ]
+            }
+          ],
+          "explanation_uz": "Kelishilgan reja → Present Continuous; niyat → going to; Type 1 → If + Present Simple, will.",
+          "id": "u5_p1",
+          "topic_ids": [
+            "u5_t1",
+            "u5_t2",
+            "u5_t3",
+            "u5_t4"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u5_t1",
+          "u5_t2",
+          "u5_t3",
+          "u5_t4",
+          "u5_t5"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 6,
+      "title": "Some/Any - Much/Many - A Few/A Little - Phrases of Quantity - Giving Advice - Conditionals Type 0 - Time Words",
+      "topics": [
+        {
+          "id": "u6_t1",
+          "title": "Some / Any",
+          "lesson": {
+            "formula": "some: darak gap, taklif va iltimos | any: inkor va so'roq gap",
+            "explanation_uz": "Sanaladigan ko'plik va sanalmaydigan otlar bilan ishlatiladi.",
+            "examples": [
+              "I've got some apples.",
+              "Would you like some tea?",
+              "There isn't any milk.",
+              "Have you got any brothers?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "There are ___ eggs in the fridge.",
+              "options": [
+                "some",
+                "any",
+                "a",
+                "much"
+              ],
+              "answer": "some",
+              "explanation_uz": "Darak gap → some.",
+              "id": "u6_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "We haven't got ___ bread.",
+              "options": [
+                "any",
+                "some",
+                "a",
+                "many"
+              ],
+              "answer": "any",
+              "explanation_uz": "Inkor → any.",
+              "id": "u6_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "Would you like ___ cake?",
+              "options": [
+                "some",
+                "any",
+                "many",
+                "a few"
+              ],
+              "answer": "some",
+              "explanation_uz": "Taklif → some.",
+              "id": "u6_t1_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "Is there ___ sugar in my tea?",
+              "options": [
+                "any",
+                "some",
+                "many",
+                "a"
+              ],
+              "answer": "any",
+              "explanation_uz": "So'roq → any.",
+              "id": "u6_t1_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Can I have ___ water, please?",
+              "answers": [
+                "some"
+              ],
+              "explanation_uz": "Iltimos → some.",
+              "id": "u6_t1_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I don't have some money.",
+              "error_word": "some",
+              "options": [
+                "any",
+                "many",
+                "a"
+              ],
+              "answer": "any",
+              "explanation_uz": "Inkor → any.",
+              "id": "u6_t1_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t2",
+          "title": "Much / Many",
+          "lesson": {
+            "formula": "many + sanaladigan ko'plik (books, people) | much + sanalmaydigan (water, money, time) | How many? How much?",
+            "explanation_uz": "Asosan inkor va so'roq gaplarda ishlatiladi.",
+            "examples": [
+              "How many brothers have you got?",
+              "I haven't got much time.",
+              "How much is this T-shirt?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "How ___ students are in your class?",
+              "options": [
+                "many",
+                "much",
+                "any",
+                "a lot"
+              ],
+              "answer": "many",
+              "explanation_uz": "students — sanaladigan → many.",
+              "id": "u6_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "There isn't ___ juice left.",
+              "options": [
+                "much",
+                "many",
+                "a few",
+                "some"
+              ],
+              "answer": "much",
+              "explanation_uz": "juice — sanalmaydigan → much.",
+              "id": "u6_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "How ___ does this book cost?",
+              "options": [
+                "much",
+                "many",
+                "any",
+                "some"
+              ],
+              "answer": "much",
+              "explanation_uz": "Narx → How much.",
+              "id": "u6_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "We haven't got ___ chairs. Only two.",
+              "answers": [
+                "many"
+              ],
+              "explanation_uz": "chairs — sanaladigan → many.",
+              "id": "u6_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "How many milk do you need?",
+              "error_word": "many",
+              "options": [
+                "much",
+                "lot",
+                "few"
+              ],
+              "answer": "much",
+              "explanation_uz": "milk — sanalmaydigan → much.",
+              "id": "u6_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t3",
+          "title": "A Few / A Little",
+          "lesson": {
+            "formula": "a few + sanaladigan ko'plik (= bir nechta) | a little + sanalmaydigan (= ozgina)",
+            "explanation_uz": "Ikkalasi ham 'ko'p emas, lekin bor' degan ma'noni beradi.",
+            "examples": [
+              "I've got a few friends here.",
+              "Add a little salt."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I need ___ eggs for the cake.",
+              "options": [
+                "a few",
+                "a little",
+                "much",
+                "any"
+              ],
+              "answer": "a few",
+              "explanation_uz": "eggs — sanaladigan → a few.",
+              "id": "u6_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "Can I have ___ milk in my coffee?",
+              "options": [
+                "a little",
+                "a few",
+                "many",
+                "few"
+              ],
+              "answer": "a little",
+              "explanation_uz": "milk — sanalmaydigan → a little.",
+              "id": "u6_t3_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "There are only ___ apples left.",
+              "answers": [
+                "a few"
+              ],
+              "explanation_uz": "Sanaladigan → a few.",
+              "id": "u6_t3_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I have a few money.",
+              "error_word": "a few",
+              "options": [
+                "a little",
+                "many",
+                "few"
+              ],
+              "answer": "a little",
+              "explanation_uz": "money — sanalmaydigan → a little.",
+              "id": "u6_t3_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t4",
+          "title": "Phrases of Quantity",
+          "lesson": {
+            "formula": "a bottle of, a glass of, a cup of, a jar of, a packet of, a bar of, a loaf of, a piece of, a kilo of, a carton of, a bowl of, a slice of",
+            "explanation_uz": "Sanalmaydigan narsalarni sanash uchun idish yoki o'lchov so'zlari ishlatiladi.",
+            "examples": [
+              "a bottle of water",
+              "two loaves of bread",
+              "a bar of chocolate",
+              "a carton of milk"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "a ___ of bread",
+              "options": [
+                "loaf",
+                "bar",
+                "bottle",
+                "glass"
+              ],
+              "answer": "loaf",
+              "explanation_uz": "Non → a loaf of.",
+              "id": "u6_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "a ___ of chocolate",
+              "options": [
+                "bar",
+                "jar",
+                "loaf",
+                "bowl"
+              ],
+              "answer": "bar",
+              "explanation_uz": "Shokolad → a bar of.",
+              "id": "u6_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "a ___ of honey",
+              "options": [
+                "jar",
+                "bar",
+                "loaf",
+                "slice"
+              ],
+              "answer": "jar",
+              "explanation_uz": "Asal → a jar of.",
+              "id": "u6_t4_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "a ___ of soup",
+              "options": [
+                "bowl",
+                "bar",
+                "loaf",
+                "packet"
+              ],
+              "answer": "bowl",
+              "explanation_uz": "Sho'rva → a bowl of.",
+              "id": "u6_t4_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Can I have a ___ of tea, please?",
+              "answers": [
+                "cup",
+                "glass",
+                "pot"
+              ],
+              "explanation_uz": "Choy → a cup of.",
+              "id": "u6_t4_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I bought two loafs of bread.",
+              "error_word": "loafs",
+              "options": [
+                "loaves",
+                "loaf",
+                "loafes"
+              ],
+              "answer": "loaves",
+              "explanation_uz": "loaf → loaves.",
+              "id": "u6_t4_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t5",
+          "title": "Giving Advice: Should / Shouldn't",
+          "lesson": {
+            "formula": "should + V1 = qilgan yaxshi | shouldn't + V1 = qilmagan yaxshi",
+            "explanation_uz": "Maslahat berish uchun ishlatiladi. 'should' dan keyin 'to' qo'yilmaydi.",
+            "examples": [
+              "You should eat more fruit.",
+              "You shouldn't stay up late.",
+              "Should I call her?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "You have a cold. You ___ stay in bed.",
+              "options": [
+                "should",
+                "shouldn't",
+                "can't",
+                "don't"
+              ],
+              "answer": "should",
+              "explanation_uz": "Yaxshi maslahat → should.",
+              "id": "u6_t5_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "You ___ eat so many sweets. They're bad for your teeth.",
+              "options": [
+                "shouldn't",
+                "should",
+                "must",
+                "can"
+              ],
+              "answer": "shouldn't",
+              "explanation_uz": "Yomon odat → shouldn't.",
+              "id": "u6_t5_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "You should ___ to the doctor.",
+              "options": [
+                "go",
+                "to go",
+                "going",
+                "goes"
+              ],
+              "answer": "go",
+              "explanation_uz": "should + V1.",
+              "id": "u6_t5_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "It's late. You ___ go to bed.",
+              "answers": [
+                "should"
+              ],
+              "explanation_uz": "Maslahat → should.",
+              "id": "u6_t5_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "You should to drink more water.",
+              "error_word": "should to",
+              "options": [
+                "should",
+                "shoulds",
+                "should for"
+              ],
+              "answer": "should",
+              "explanation_uz": "should dan keyin 'to' yo'q.",
+              "id": "u6_t5_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t6",
+          "title": "Conditionals Type 0",
+          "lesson": {
+            "formula": "If/When + Present Simple, Present Simple",
+            "explanation_uz": "Har doim to'g'ri bo'ladigan narsalar va ilmiy faktlar uchun. 'if' o'rniga 'when' ham ishlatilsa bo'ladi.",
+            "examples": [
+              "If you heat ice, it melts.",
+              "When I'm tired, I go to bed early."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "If you heat water to 100°C, it ___.",
+              "options": [
+                "boils",
+                "will boil",
+                "boiled",
+                "boiling"
+              ],
+              "answer": "boils",
+              "explanation_uz": "Doimiy fakt → Present Simple.",
+              "id": "u6_t6_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "If you mix red and white, you ___ pink.",
+              "options": [
+                "get",
+                "will got",
+                "got",
+                "getting"
+              ],
+              "answer": "get",
+              "explanation_uz": "Type 0 → Present Simple.",
+              "id": "u6_t6_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "When it ___ (rain), the streets get wet.",
+              "answers": [
+                "rains"
+              ],
+              "explanation_uz": "Type 0 → Present Simple.",
+              "id": "u6_t6_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "If you don't water plants, they will dying.",
+              "error_word": "will dying",
+              "options": [
+                "die",
+                "dies",
+                "died"
+              ],
+              "answer": "die",
+              "explanation_uz": "Type 0 → Present Simple.",
+              "id": "u6_t6_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u6_t7",
+          "title": "Time Words",
+          "lesson": {
+            "formula": "before, after, while, until, as soon as, when + Present Simple (kelajak ma'nosida ham)",
+            "explanation_uz": "Vaqt so'zlaridan keyin 'will' ishlatilmaydi. 'When' savol so'zi bo'lsa, undan keyin 'will' kelishi mumkin: When will he come?",
+            "examples": [
+              "I'll wait until you finish.",
+              "Call me as soon as you arrive.",
+              "When will the bus come? (savol)"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I'll wait here until you ___.",
+              "options": [
+                "come back",
+                "will come back",
+                "came back",
+                "coming back"
+              ],
+              "answer": "come back",
+              "explanation_uz": "until + Present Simple.",
+              "id": "u6_t7_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "Wash your hands before you ___.",
+              "options": [
+                "eat",
+                "will eat",
+                "ate",
+                "eating"
+              ],
+              "answer": "eat",
+              "explanation_uz": "before + Present Simple.",
+              "id": "u6_t7_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "___ will the film start? (savol)",
+              "options": [
+                "When",
+                "Until",
+                "Before",
+                "As soon as"
+              ],
+              "answer": "When",
+              "explanation_uz": "Savol so'zi → When will.",
+              "id": "u6_t7_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I'll call you as soon as I ___ (get) home.",
+              "answers": [
+                "get"
+              ],
+              "explanation_uz": "as soon as + Present Simple.",
+              "id": "u6_t7_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "After I will finish my homework, I'll play.",
+              "error_word": "will finish",
+              "options": [
+                "finish",
+                "finished",
+                "finishing"
+              ],
+              "answer": "finish",
+              "explanation_uz": "After dan keyin will yo'q.",
+              "id": "u6_t7_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "dialogue_gap",
+          "instruction": "Dialogni to'ldiring.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Let's make a salad. Have we got {1} tomatoes?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, but only {2}. And we need {3} bottle of olive oil."
+            },
+            {
+              "speaker": "A",
+              "text": "How {4} cheese do we need?"
+            },
+            {
+              "speaker": "B",
+              "text": "Not {5}. Just {6} little."
+            },
+            {
+              "speaker": "A",
+              "text": "OK. I'll go to the shop as soon as I {7} (finish) my tea."
+            }
+          ],
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "",
+              "answers": [
+                "any"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "a few/a little",
+              "answers": [
+                "a few"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "",
+              "answers": [
+                "a"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "much/many",
+              "answers": [
+                "much"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "much/many",
+              "answers": [
+                "much"
+              ]
+            },
+            {
+              "n": 6,
+              "hint": "",
+              "answers": [
+                "a"
+              ]
+            },
+            {
+              "n": 7,
+              "hint": "finish",
+              "answers": [
+                "finish"
+              ]
+            }
+          ],
+          "explanation_uz": "So'roq → any; sanaladigan → a few; cheese — sanalmaydigan → much, a little; as soon as + Present Simple.",
+          "id": "u6_p1",
+          "topic_ids": [
+            "u6_t1",
+            "u6_t2",
+            "u6_t3",
+            "u6_t7"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u6_t1",
+          "u6_t2",
+          "u6_t3",
+          "u6_t4",
+          "u6_t5",
+          "u6_t6",
+          "u6_t7"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 7,
+      "title": "Present Perfect Simple - Past Simple vs Present Perfect Simple - Present Perfect Continuous",
+      "topics": [
+        {
+          "id": "u7_t1",
+          "title": "Present Perfect Simple",
+          "lesson": {
+            "formula": "have/has + V3 | ever, never, already, yet, just, for, since",
+            "explanation_uz": "Vaqti aytilmagan o'tmishdagi ish, tajriba yoki natijasi hozir muhim bo'lgan ish uchun.",
+            "examples": [
+              "I have visited Samarkand.",
+              "She has just arrived.",
+              "Have you ever eaten sushi?",
+              "I haven't finished yet."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ my homework. Can I go out now?",
+              "options": [
+                "have finished",
+                "finished",
+                "finish",
+                "has finished"
+              ],
+              "answer": "have finished",
+              "explanation_uz": "Natija hozir muhim → have + V3.",
+              "id": "u7_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ you ever been to Moscow?",
+              "options": [
+                "Have",
+                "Did",
+                "Has",
+                "Are"
+              ],
+              "answer": "Have",
+              "explanation_uz": "Tajriba → Have you ever.",
+              "id": "u7_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "She ___ lost her keys.",
+              "options": [
+                "has",
+                "have",
+                "is",
+                "did"
+              ],
+              "answer": "has",
+              "explanation_uz": "She → has.",
+              "id": "u7_t1_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "I haven't seen that film ___.",
+              "options": [
+                "yet",
+                "already",
+                "just",
+                "ever"
+              ],
+              "answer": "yet",
+              "explanation_uz": "Inkor oxirida → yet.",
+              "id": "u7_t1_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "We have lived here ___ 2015.",
+              "answers": [
+                "since"
+              ],
+              "explanation_uz": "Boshlanish nuqtasi → since.",
+              "id": "u7_t1_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "They have been friends ___ five years.",
+              "answers": [
+                "for"
+              ],
+              "explanation_uz": "Davomiylik → for.",
+              "id": "u7_t1_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "He has went to the shop.",
+              "error_word": "went",
+              "options": [
+                "gone",
+                "go",
+                "goes"
+              ],
+              "answer": "gone",
+              "explanation_uz": "has + V3 (gone).",
+              "id": "u7_t1_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u7_t2",
+          "title": "Past Simple vs Present Perfect Simple",
+          "lesson": {
+            "formula": "Past Simple: aniq o'tgan vaqt (yesterday, last year, in 2010, ago) | Present Perfect: vaqt aytilmagan yoki hozir bilan bog'liq",
+            "explanation_uz": "Vaqt aniq aytilsa → Past Simple. Vaqt aytilmasa yoki hali tugamagan bo'lsa (today, this week) → Present Perfect.",
+            "examples": [
+              "I have been to Turkey. (qachonligi muhim emas)",
+              "I went to Turkey last summer. (aniq vaqt)"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ him yesterday.",
+              "options": [
+                "saw",
+                "have seen",
+                "see",
+                "has seen"
+              ],
+              "answer": "saw",
+              "explanation_uz": "yesterday → Past Simple.",
+              "id": "u7_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I ___ to London three times.",
+              "options": [
+                "have been",
+                "went",
+                "was",
+                "am"
+              ],
+              "answer": "have been",
+              "explanation_uz": "Tajriba, vaqt aytilmagan → Present Perfect.",
+              "id": "u7_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "She ___ her phone last week.",
+              "options": [
+                "lost",
+                "has lost",
+                "loses",
+                "have lost"
+              ],
+              "answer": "lost",
+              "explanation_uz": "last week → Past Simple.",
+              "id": "u7_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "'Where's Ali?' 'He ___ to the bank.'",
+              "options": [
+                "has gone",
+                "went",
+                "goes",
+                "has been"
+              ],
+              "answer": "has gone",
+              "explanation_uz": "Natija hozir (u yo'q) → has gone.",
+              "id": "u7_t2_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "When ___ you start school?",
+              "answers": [
+                "did"
+              ],
+              "explanation_uz": "When + o'tmish → did.",
+              "id": "u7_t2_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I have met her two years ago.",
+              "error_word": "have met",
+              "options": [
+                "met",
+                "meet",
+                "has met"
+              ],
+              "answer": "met",
+              "explanation_uz": "'ago' bilan Present Perfect bo'lmaydi.",
+              "id": "u7_t2_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u7_t3",
+          "title": "Present Perfect Continuous",
+          "lesson": {
+            "formula": "have/has been + V-ing",
+            "explanation_uz": "O'tmishda boshlanib, hozirgacha davom etayotgan ish. 'How long?', 'for', 'since' bilan ko'p ishlatiladi.",
+            "examples": [
+              "I've been waiting for an hour.",
+              "It has been raining since morning.",
+              "How long have you been learning English?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I ___ English since 2022.",
+              "options": [
+                "have been learning",
+                "am learning",
+                "learned",
+                "learn"
+              ],
+              "answer": "have been learning",
+              "explanation_uz": "Hozirgacha davom etmoqda → have been + V-ing.",
+              "id": "u7_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "How long ___ she been working here?",
+              "options": [
+                "has",
+                "have",
+                "is",
+                "did"
+              ],
+              "answer": "has",
+              "explanation_uz": "She → has been.",
+              "id": "u7_t3_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "It ___ (snow) all day.",
+              "answers": [
+                "has been snowing",
+                "'s been snowing"
+              ],
+              "explanation_uz": "Davom etmoqda → has been + V-ing.",
+              "id": "u7_t3_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "We have been wait for the bus for 20 minutes.",
+              "error_word": "wait",
+              "options": [
+                "waiting",
+                "waited",
+                "waits"
+              ],
+              "answer": "waiting",
+              "explanation_uz": "have been + V-ing.",
+              "id": "u7_t3_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Past Simple, Present Perfect yoki Present Perfect Continuous bilan to'ldiring.",
+          "text": "My cousin Jasur {1} (live) in Seoul for two years. He {2} (move) there in 2024 to study. He {3} (already/learn) a lot of Korean. He {4} (never/be) so happy! Last month he {5} (visit) Busan with his friends.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "live",
+              "answers": [
+                "has lived",
+                "has been living",
+                "'s lived",
+                "'s been living"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "move",
+              "answers": [
+                "moved"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "already/learn",
+              "answers": [
+                "has already learned",
+                "has already learnt",
+                "'s already learned",
+                "'s already learnt"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "never/be",
+              "answers": [
+                "has never been",
+                "'s never been"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "visit",
+              "answers": [
+                "visited"
+              ]
+            }
+          ],
+          "explanation_uz": "for two years → Present Perfect (Continuous); in 2024, last month → Past Simple; already/never → Present Perfect.",
+          "id": "u7_p1",
+          "topic_ids": [
+            "u7_t1",
+            "u7_t2",
+            "u7_t3"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u7_t1",
+          "u7_t2",
+          "u7_t3"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 8,
+      "title": "Past Perfect Simple - Past Continuous vs Past Perfect Simple",
+      "topics": [
+        {
+          "id": "u8_t1",
+          "title": "Past Perfect Simple",
+          "lesson": {
+            "formula": "had + V3",
+            "explanation_uz": "O'tmishdagi boshqa ishdan OLDIN tugagan ish uchun.",
+            "examples": [
+              "When I arrived, the bus had left.",
+              "She had never seen the sea before."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "When we got to the cinema, the film ___. We missed the beginning.",
+              "options": [
+                "had started",
+                "started",
+                "has started",
+                "starts"
+              ],
+              "answer": "had started",
+              "explanation_uz": "Bizdan oldin boshlangan → had + V3.",
+              "id": "u8_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I was hungry because I ___ breakfast.",
+              "options": [
+                "hadn't eaten",
+                "hasn't eaten",
+                "haven't eaten",
+                "don't eat"
+              ],
+              "answer": "hadn't eaten",
+              "explanation_uz": "Ochlikdan oldin → had not + V3.",
+              "id": "u8_t1_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "After he ___ (finish) his work, he went home.",
+              "answers": [
+                "had finished",
+                "'d finished"
+              ],
+              "explanation_uz": "Birinchi tugagan ish → had + V3.",
+              "id": "u8_t1_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She has already gone when I called.",
+              "error_word": "has",
+              "options": [
+                "had",
+                "have",
+                "was"
+              ],
+              "answer": "had",
+              "explanation_uz": "O'tmishdagi ishdan oldin → had.",
+              "id": "u8_t1_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u8_t2",
+          "title": "Past Continuous vs Past Perfect Simple",
+          "lesson": {
+            "formula": "Past Continuous: o'sha paytda davom etayotgan | Past Perfect: o'sha paytdan oldin tugagan",
+            "explanation_uz": "O'tmishdagi ma'lum paytga nisbatan: davom etayotgan → was/were + V-ing; allaqachon tugagan → had + V3.",
+            "examples": [
+              "When I came home, Mum was cooking. (hali pishiryapti)",
+              "When I came home, Mum had cooked dinner. (tayyor)"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "When I entered the room, everybody ___. It was very quiet.",
+              "options": [
+                "was sleeping",
+                "had slept",
+                "slept",
+                "has slept"
+              ],
+              "answer": "was sleeping",
+              "explanation_uz": "O'sha paytda davom etmoqda → was + V-ing.",
+              "id": "u8_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "When the police arrived, the thief ___. He was gone.",
+              "options": [
+                "had escaped",
+                "was escaping",
+                "escapes",
+                "has escaped"
+              ],
+              "answer": "had escaped",
+              "explanation_uz": "Politsiyadan oldin qochib ketgan → had + V3.",
+              "id": "u8_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "By 9 o'clock, I ___ my homework, so I went to bed.",
+              "options": [
+                "had finished",
+                "was finishing",
+                "finish",
+                "have finished"
+              ],
+              "answer": "had finished",
+              "explanation_uz": "Tugagan, keyin uxlagan → had finished.",
+              "id": "u8_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "When I phoned her, she ___ (have) a shower.",
+              "answers": [
+                "was having"
+              ],
+              "explanation_uz": "O'sha paytda davom etgan → was + V-ing.",
+              "id": "u8_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "When I got to the station, the train was already left.",
+              "error_word": "was already left",
+              "options": [
+                "had already left",
+                "has already left",
+                "already leaved"
+              ],
+              "answer": "had already left",
+              "explanation_uz": "Oldin ketgan → had left.",
+              "id": "u8_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Past Simple, Past Continuous yoki Past Perfect bilan to'ldiring.",
+          "text": "Last Sunday, Aziza {1} (wake up) late. She {2} (forget) to set her alarm. When she {3} (arrive) at the bus stop, the bus {4} (already/leave). While she {5} (wait) for the next one, it started to rain.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "wake up",
+              "answers": [
+                "woke up"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "forget",
+              "answers": [
+                "had forgotten",
+                "'d forgotten"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "arrive",
+              "answers": [
+                "arrived"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "already/leave",
+              "answers": [
+                "had already left",
+                "'d already left"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "wait",
+              "answers": [
+                "was waiting"
+              ]
+            }
+          ],
+          "explanation_uz": "Asosiy voqealar → Past Simple; ulardan oldin → had + V3; davom etayotgan → was + V-ing.",
+          "id": "u8_p1",
+          "topic_ids": [
+            "u8_t1",
+            "u8_t2"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u8_t1",
+          "u8_t2"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 9,
+      "title": "The Passive - Too - Enough",
+      "topics": [
+        {
+          "id": "u9_t1",
+          "title": "The Passive",
+          "lesson": {
+            "formula": "Present: am/is/are + V3 | Past: was/were + V3 | by + bajaruvchi",
+            "explanation_uz": "Kim qilgani emas, nima qilingani muhim bo'lganda ishlatiladi.",
+            "examples": [
+              "English is spoken in many countries.",
+              "This house was built in 1990.",
+              "The book was written by Abdulla Qodiriy."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Cotton ___ in Uzbekistan.",
+              "options": [
+                "is grown",
+                "grows",
+                "is growing",
+                "grown"
+              ],
+              "answer": "is grown",
+              "explanation_uz": "Present passiv → is + V3.",
+              "id": "u9_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "The window ___ by a ball yesterday.",
+              "options": [
+                "was broken",
+                "broke",
+                "is broken",
+                "breaks"
+              ],
+              "answer": "was broken",
+              "explanation_uz": "O'tmish passiv → was + V3.",
+              "id": "u9_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "These cars ___ in Asaka.",
+              "options": [
+                "are made",
+                "is made",
+                "make",
+                "made"
+              ],
+              "answer": "are made",
+              "explanation_uz": "Ko'plik, present → are + V3.",
+              "id": "u9_t1_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "The letter ___ (send) last week.",
+              "answers": [
+                "was sent"
+              ],
+              "explanation_uz": "O'tmish passiv → was + V3.",
+              "id": "u9_t1_e4"
+            },
+            {
+              "type": "transformation",
+              "instruction": "Passivga o'tkazing.",
+              "source": "They clean the classroom every day.",
+              "answers": [
+                "The classroom is cleaned every day."
+              ],
+              "explanation_uz": "is + V3.",
+              "id": "u9_t1_e5"
+            },
+            {
+              "type": "transformation",
+              "instruction": "Passivga o'tkazing.",
+              "source": "Somebody stole my bike.",
+              "answers": [
+                "My bike was stolen."
+              ],
+              "explanation_uz": "was + V3.",
+              "id": "u9_t1_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "The cake was make by my mum.",
+              "error_word": "make",
+              "options": [
+                "made",
+                "making",
+                "makes"
+              ],
+              "answer": "made",
+              "explanation_uz": "Passiv → V3 (made).",
+              "id": "u9_t1_e7"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u9_t2",
+          "title": "Too / Enough",
+          "lesson": {
+            "formula": "too + sifat (ortiqcha) | sifat + enough (yetarli) | enough + ot",
+            "explanation_uz": "'too' salbiy ma'no beradi: haddan tashqari. 'enough' sifatdan KEYIN, otdan OLDIN keladi.",
+            "examples": [
+              "The tea is too hot to drink.",
+              "He isn't old enough to drive.",
+              "We haven't got enough money."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "This T-shirt is ___ small for me.",
+              "options": [
+                "too",
+                "enough",
+                "very enough",
+                "so"
+              ],
+              "answer": "too",
+              "explanation_uz": "Ortiqcha kichik → too.",
+              "id": "u9_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "She isn't ___ to reach the shelf.",
+              "options": [
+                "tall enough",
+                "enough tall",
+                "too tall",
+                "tall too"
+              ],
+              "answer": "tall enough",
+              "explanation_uz": "sifat + enough.",
+              "id": "u9_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "We don't have ___ for everyone.",
+              "options": [
+                "enough chairs",
+                "chairs enough",
+                "too chairs",
+                "too much chair"
+              ],
+              "answer": "enough chairs",
+              "explanation_uz": "enough + ot.",
+              "id": "u9_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I can't drink this coffee. It's ___ hot.",
+              "answers": [
+                "too"
+              ],
+              "explanation_uz": "Ortiqcha issiq → too.",
+              "id": "u9_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "He is enough old to go to school.",
+              "error_word": "enough old",
+              "options": [
+                "old enough",
+                "too old",
+                "old too"
+              ],
+              "answer": "old enough",
+              "explanation_uz": "sifat + enough.",
+              "id": "u9_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Passiv yoki too/enough bilan to'ldiring.",
+          "text": "The Tashkent TV Tower {1} (build) in 1985. Today it {2} (visit) by many tourists. My little sister wanted to go up, but she was {3} scared. My brother wasn't old {4} to go alone, so we all went together.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "build",
+              "answers": [
+                "was built"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "visit",
+              "answers": [
+                "is visited"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "too/enough",
+              "answers": [
+                "too"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "too/enough",
+              "answers": [
+                "enough"
+              ]
+            }
+          ],
+          "explanation_uz": "O'tmish → was + V3; hozir → is + V3; too + sifat; sifat + enough.",
+          "id": "u9_p1",
+          "topic_ids": [
+            "u9_t1",
+            "u9_t2"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u9_t1",
+          "u9_t2"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 10,
+      "title": "The Imperative - Reflexive Pronouns - Might/Could - Must/Have to - Can/Be allowed to - Could/Couldn't",
+      "topics": [
+        {
+          "id": "u10_t1",
+          "title": "The Imperative",
+          "lesson": {
+            "formula": "V1 ... ! | Don't + V1 ... ! | Let's + V1",
+            "explanation_uz": "Buyruq, ko'rsatma va maslahat berish uchun. Ega (you) aytilmaydi.",
+            "examples": [
+              "Close the door, please.",
+              "Don't touch that!",
+              "Let's go to the park."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "___ quiet! The baby is sleeping.",
+              "options": [
+                "Be",
+                "Are",
+                "Is",
+                "Being"
+              ],
+              "answer": "Be",
+              "explanation_uz": "Buyruq → V1 (Be).",
+              "id": "u10_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ run in the corridor!",
+              "options": [
+                "Don't",
+                "Not",
+                "No",
+                "Doesn't"
+              ],
+              "answer": "Don't",
+              "explanation_uz": "Inkor buyruq → Don't + V1.",
+              "id": "u10_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "Let's ___ a pizza tonight.",
+              "options": [
+                "order",
+                "to order",
+                "ordering",
+                "orders"
+              ],
+              "answer": "order",
+              "explanation_uz": "Let's + V1.",
+              "id": "u10_t1_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "___ your books on page 20. (open)",
+              "answers": [
+                "Open"
+              ],
+              "explanation_uz": "Buyruq → V1.",
+              "id": "u10_t1_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Not be late tomorrow!",
+              "error_word": "Not be",
+              "options": [
+                "Don't be",
+                "Be not",
+                "No be"
+              ],
+              "answer": "Don't be",
+              "explanation_uz": "Inkor buyruq → Don't.",
+              "id": "u10_t1_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u10_t2",
+          "title": "Reflexive Pronouns",
+          "lesson": {
+            "formula": "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves",
+            "explanation_uz": "Ega va to'ldiruvchi bir kishi bo'lganda yoki 'o'zim, o'zi' ma'nosida ishlatiladi. Iboralar: enjoy yourself, help yourself.",
+            "examples": [
+              "I cut myself.",
+              "She made the cake herself.",
+              "Help yourself!"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Be careful! Don't hurt ___.",
+              "options": [
+                "yourself",
+                "you",
+                "your",
+                "yours"
+              ],
+              "answer": "yourself",
+              "explanation_uz": "you → yourself.",
+              "id": "u10_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "He taught ___ to play the guitar.",
+              "options": [
+                "himself",
+                "hisself",
+                "him",
+                "herself"
+              ],
+              "answer": "himself",
+              "explanation_uz": "he → himself.",
+              "id": "u10_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "We painted the room ___.",
+              "options": [
+                "ourselves",
+                "ourself",
+                "us",
+                "themselves"
+              ],
+              "answer": "ourselves",
+              "explanation_uz": "we → ourselves.",
+              "id": "u10_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Did the children enjoy ___ at the party?",
+              "answers": [
+                "themselves"
+              ],
+              "explanation_uz": "they → themselves.",
+              "id": "u10_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She looked at herselfs in the mirror.",
+              "error_word": "herselfs",
+              "options": [
+                "herself",
+                "himself",
+                "her"
+              ],
+              "answer": "herself",
+              "explanation_uz": "she → herself.",
+              "id": "u10_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u10_t3",
+          "title": "Might / Could (possibility)",
+          "lesson": {
+            "formula": "might/could + V1 = ehtimol, balki",
+            "explanation_uz": "Kelajakda bo'lishi mumkin, lekin aniq bo'lmagan narsalar uchun.",
+            "examples": [
+              "Take an umbrella. It might rain.",
+              "I could be late tonight."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I'm not sure. I ___ go to the party.",
+              "options": [
+                "might",
+                "must",
+                "should",
+                "have to"
+              ],
+              "answer": "might",
+              "explanation_uz": "Aniq emas → might.",
+              "id": "u10_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "Don't eat that mushroom. It ___ be dangerous.",
+              "options": [
+                "could",
+                "has to",
+                "musts",
+                "is"
+              ],
+              "answer": "could",
+              "explanation_uz": "Ehtimol → could.",
+              "id": "u10_t3_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Call her now. She ___ be at home. I'm not sure.",
+              "answers": [
+                "might",
+                "could",
+                "may"
+              ],
+              "explanation_uz": "Ehtimol → might/could.",
+              "id": "u10_t3_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She might comes tomorrow.",
+              "error_word": "comes",
+              "options": [
+                "come",
+                "coming",
+                "to come"
+              ],
+              "answer": "come",
+              "explanation_uz": "might + V1.",
+              "id": "u10_t3_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u10_t4",
+          "title": "Must / Have to",
+          "lesson": {
+            "formula": "must = o'zim zarur deb bilaman / qoida | have to = tashqi majburiyat | don't have to = shart emas | mustn't = mumkin emas",
+            "explanation_uz": "'mustn't' (taqiq) va 'don't have to' (shart emas) ma'nosi boshqa-boshqa.",
+            "examples": [
+              "I must study harder.",
+              "I have to wear a uniform at school.",
+              "You don't have to come. / You mustn't smoke here."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "You ___ smoke in the hospital.",
+              "options": [
+                "mustn't",
+                "don't have to",
+                "have to",
+                "must"
+              ],
+              "answer": "mustn't",
+              "explanation_uz": "Taqiq → mustn't.",
+              "id": "u10_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "It's Sunday. I ___ get up early.",
+              "options": [
+                "don't have to",
+                "mustn't",
+                "have to",
+                "must"
+              ],
+              "answer": "don't have to",
+              "explanation_uz": "Shart emas → don't have to.",
+              "id": "u10_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "My dad ___ work on Saturdays. His boss says so.",
+              "options": [
+                "has to",
+                "have to",
+                "must to",
+                "musts"
+              ],
+              "answer": "has to",
+              "explanation_uz": "Tashqi majburiyat, he → has to.",
+              "id": "u10_t4_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I ___ remember to buy bread.",
+              "answers": [
+                "must",
+                "have to"
+              ],
+              "explanation_uz": "Zarurat → must.",
+              "id": "u10_t4_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She have to finish her project.",
+              "error_word": "have to",
+              "options": [
+                "has to",
+                "must to",
+                "having to"
+              ],
+              "answer": "has to",
+              "explanation_uz": "She → has to.",
+              "id": "u10_t4_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u10_t5",
+          "title": "Can / Be allowed to",
+          "lesson": {
+            "formula": "can / can't = ruxsat bor/yo'q | be allowed to = ruxsat berilgan (rasmiy)",
+            "explanation_uz": "Ruxsat haqida gapirish uchun.",
+            "examples": [
+              "Can I use your phone?",
+              "We aren't allowed to use phones in class.",
+              "You can park here."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "Students ___ allowed to eat in the library.",
+              "options": [
+                "aren't",
+                "don't",
+                "can't",
+                "mustn't"
+              ],
+              "answer": "aren't",
+              "explanation_uz": "be allowed to → aren't allowed.",
+              "id": "u10_t5_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ I sit here?",
+              "options": [
+                "Can",
+                "Am",
+                "Allowed",
+                "Do"
+              ],
+              "answer": "Can",
+              "explanation_uz": "Ruxsat so'rash → Can I.",
+              "id": "u10_t5_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Are we ___ to take photos in the museum?",
+              "answers": [
+                "allowed"
+              ],
+              "explanation_uz": "be allowed to.",
+              "id": "u10_t5_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "We are not allow to run here.",
+              "error_word": "allow",
+              "options": [
+                "allowed",
+                "allowing",
+                "allows"
+              ],
+              "answer": "allowed",
+              "explanation_uz": "be allowed to (V3).",
+              "id": "u10_t5_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u10_t6",
+          "title": "Could / Couldn't (past ability)",
+          "lesson": {
+            "formula": "could + V1 = o'tmishda qila olardim | couldn't + V1",
+            "explanation_uz": "'can' ning o'tgan zamoni: o'tmishdagi qobiliyat.",
+            "examples": [
+              "I could swim when I was five.",
+              "She couldn't come yesterday."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "When I was three, I ___ read.",
+              "options": [
+                "couldn't",
+                "can't",
+                "can",
+                "could to"
+              ],
+              "answer": "couldn't",
+              "explanation_uz": "O'tmish, qila olmagan → couldn't.",
+              "id": "u10_t6_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "My grandma ___ speak four languages when she was young.",
+              "options": [
+                "could",
+                "can",
+                "cans",
+                "could to"
+              ],
+              "answer": "could",
+              "explanation_uz": "O'tmish qobiliyati → could.",
+              "id": "u10_t6_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "I ___ find my keys yesterday. I looked everywhere.",
+              "answers": [
+                "couldn't",
+                "could not"
+              ],
+              "explanation_uz": "O'tmish, topa olmagan → couldn't.",
+              "id": "u10_t6_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Last year I can't ride a bike.",
+              "error_word": "can't",
+              "options": [
+                "couldn't",
+                "can",
+                "could"
+              ],
+              "answer": "couldn't",
+              "explanation_uz": "Last year → couldn't.",
+              "id": "u10_t6_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "To'g'ri so'zni yozing.",
+          "text": "Welcome to our school! Please read the rules. You {1} (must/mustn't) run in the corridors. Students {2} (allow) to use phones in class. You {3} (have to/don't have to) bring lunch — there is a canteen. {4} (Not/forget) your student card!",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "must/mustn't",
+              "answers": [
+                "mustn't",
+                "must not"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "allow",
+              "answers": [
+                "aren't allowed",
+                "are not allowed"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "have to/don't have to",
+              "answers": [
+                "don't have to",
+                "do not have to"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "Not/forget",
+              "answers": [
+                "Don't forget",
+                "Do not forget"
+              ]
+            }
+          ],
+          "explanation_uz": "Taqiq → mustn't; ruxsat yo'q → aren't allowed to; shart emas → don't have to; inkor buyruq → Don't.",
+          "id": "u10_p1",
+          "topic_ids": [
+            "u10_t4",
+            "u10_t5",
+            "u10_t1"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u10_t1",
+          "u10_t2",
+          "u10_t3",
+          "u10_t4",
+          "u10_t5",
+          "u10_t6"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 11,
+      "title": "Conditionals Type 2",
+      "topics": [
+        {
+          "id": "u11_t1",
+          "title": "Conditionals Type 2",
+          "lesson": {
+            "formula": "If + Past Simple, would + V1 | If I were you, I would ...",
+            "explanation_uz": "Hozirgi yoki kelajakdagi haqiqiy bo'lmagan, xayoliy vaziyatlar uchun. Maslahat berish: If I were you...",
+            "examples": [
+              "If I had a lot of money, I would buy a house.",
+              "If I were you, I would tell the truth.",
+              "What would you do if you saw a lion?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "If I ___ a bird, I would fly.",
+              "options": [
+                "were",
+                "am",
+                "would be",
+                "be"
+              ],
+              "answer": "were",
+              "explanation_uz": "Xayoliy vaziyat → were.",
+              "id": "u11_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "If she had time, she ___ you.",
+              "options": [
+                "would help",
+                "will help",
+                "helps",
+                "helped"
+              ],
+              "answer": "would help",
+              "explanation_uz": "Natija → would + V1.",
+              "id": "u11_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "If I ___ his number, I would call him.",
+              "options": [
+                "knew",
+                "know",
+                "would know",
+                "known"
+              ],
+              "answer": "knew",
+              "explanation_uz": "If + Past Simple.",
+              "id": "u11_t1_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "What ___ you do if you won a million dollars?",
+              "options": [
+                "would",
+                "will",
+                "did",
+                "do"
+              ],
+              "answer": "would",
+              "explanation_uz": "Type 2 savol → would.",
+              "id": "u11_t1_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "If I ___ (be) you, I'd go to the doctor.",
+              "answers": [
+                "were",
+                "was"
+              ],
+              "explanation_uz": "If I were you — maslahat.",
+              "id": "u11_t1_e5"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "If we lived near the sea, we ___ (swim) every day.",
+              "answers": [
+                "would swim",
+                "'d swim"
+              ],
+              "explanation_uz": "Natija → would + V1.",
+              "id": "u11_t1_e6"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "If I would have a car, I would drive to work.",
+              "error_word": "would have",
+              "options": [
+                "had",
+                "have",
+                "has"
+              ],
+              "answer": "had",
+              "explanation_uz": "If qismida 'would' yo'q.",
+              "id": "u11_t1_e7"
+            },
+            {
+              "type": "transformation",
+              "instruction": "Type 2 bilan qayta yozing.",
+              "source": "I don't have a dog because I live in a flat.",
+              "answers": [
+                "If I didn't live in a flat, I would have a dog.",
+                "If I didn't live in a flat, I'd have a dog."
+              ],
+              "explanation_uz": "Teskari ma'no: live → didn't live; don't have → would have.",
+              "id": "u11_t1_e8"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "dialogue_gap",
+          "instruction": "Type 2 conditional bilan to'ldiring.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "What {1} (you/do) if you {2} (find) a wallet in the street?"
+            },
+            {
+              "speaker": "B",
+              "text": "I {3} (take) it to the police."
+            },
+            {
+              "speaker": "A",
+              "text": "And if there {4} (be) a lot of money inside?"
+            },
+            {
+              "speaker": "B",
+              "text": "I {5} (not/keep) it! If I {6} (be) the owner, I'd want it back."
+            }
+          ],
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "you/do",
+              "answers": [
+                "would you do"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "find",
+              "answers": [
+                "found"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "take",
+              "answers": [
+                "would take",
+                "'d take"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "be",
+              "answers": [
+                "was",
+                "were"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "not/keep",
+              "answers": [
+                "wouldn't keep",
+                "would not keep"
+              ]
+            },
+            {
+              "n": 6,
+              "hint": "be",
+              "answers": [
+                "were",
+                "was"
+              ]
+            }
+          ],
+          "explanation_uz": "If + Past Simple, would + V1.",
+          "id": "u11_p1",
+          "topic_ids": [
+            "u11_t1"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u11_t1"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 12,
+      "title": "Describing Location - Relative Pronouns - Relative Adverbs - Some/Any/No",
+      "topics": [
+        {
+          "id": "u12_t1",
+          "title": "Describing Location (Prepositions of Place)",
+          "lesson": {
+            "formula": "in, on, under, next to, behind, in front of, between, opposite, near, above, below, at",
+            "explanation_uz": "Narsaning qayerda turganini aytish uchun.",
+            "examples": [
+              "The cat is under the table.",
+              "The bank is next to the post office.",
+              "The school is opposite the park."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "The picture is ___ the wall.",
+              "options": [
+                "on",
+                "in",
+                "at",
+                "under"
+              ],
+              "answer": "on",
+              "explanation_uz": "Devor sirtida → on.",
+              "id": "u12_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "The shop is ___ the bank and the café.",
+              "options": [
+                "between",
+                "next",
+                "opposite of",
+                "among of"
+              ],
+              "answer": "between",
+              "explanation_uz": "Ikki narsa o'rtasida → between.",
+              "id": "u12_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "My car is ___ the house. You can't see it from the street.",
+              "options": [
+                "behind",
+                "in front of",
+                "on",
+                "at"
+              ],
+              "answer": "behind",
+              "explanation_uz": "Ko'rinmaydi → orqasida.",
+              "id": "u12_t1_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "The keys are ___ my bag. (ichida)",
+              "answers": [
+                "in"
+              ],
+              "explanation_uz": "Ichida → in.",
+              "id": "u12_t1_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Wait for me ___ the bus stop.",
+              "answers": [
+                "at"
+              ],
+              "explanation_uz": "Aniq nuqta → at.",
+              "id": "u12_t1_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "The cinema is next the museum.",
+              "error_word": "next",
+              "options": [
+                "next to",
+                "near to",
+                "opposite to"
+              ],
+              "answer": "next to",
+              "explanation_uz": "next to (to bilan).",
+              "id": "u12_t1_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u12_t2",
+          "title": "Relative Pronouns",
+          "lesson": {
+            "formula": "who (odamlar) | which (narsa, hayvon) | that (ikkalasi) | whose (kimningdir)",
+            "explanation_uz": "Ikki gapni bog'lash va kimligini/nima ekanini aniqlashtirish uchun.",
+            "examples": [
+              "The man who lives next door is a doctor.",
+              "This is the book which I bought yesterday.",
+              "She's the girl whose dog is very big."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "The woman ___ teaches us English is very kind.",
+              "options": [
+                "who",
+                "which",
+                "whose",
+                "where"
+              ],
+              "answer": "who",
+              "explanation_uz": "Odam → who.",
+              "id": "u12_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I like films ___ are funny.",
+              "options": [
+                "which",
+                "who",
+                "whose",
+                "where"
+              ],
+              "answer": "which",
+              "explanation_uz": "Narsa → which.",
+              "id": "u12_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "That's the boy ___ father is a pilot.",
+              "options": [
+                "whose",
+                "who",
+                "which",
+                "that"
+              ],
+              "answer": "whose",
+              "explanation_uz": "Egalik → whose.",
+              "id": "u12_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "This is the phone ___ my dad gave me.",
+              "answers": [
+                "which",
+                "that"
+              ],
+              "explanation_uz": "Narsa → which/that.",
+              "id": "u12_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "The girl which sits next to me is my cousin.",
+              "error_word": "which",
+              "options": [
+                "who",
+                "whose",
+                "where"
+              ],
+              "answer": "who",
+              "explanation_uz": "Odam → who.",
+              "id": "u12_t2_e5"
+            },
+            {
+              "type": "transformation",
+              "instruction": "'who' bilan bitta gapga birlashtiring.",
+              "source": "I have a friend. She speaks Chinese.",
+              "answers": [
+                "I have a friend who speaks Chinese."
+              ],
+              "explanation_uz": "She → who.",
+              "id": "u12_t2_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u12_t3",
+          "title": "Relative Adverbs",
+          "lesson": {
+            "formula": "where (joy) | when (vaqt)",
+            "explanation_uz": "Joy yoki vaqtni bildiruvchi otdan keyin ishlatiladi.",
+            "examples": [
+              "This is the house where I was born.",
+              "Sunday is the day when we relax."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "This is the café ___ we first met.",
+              "options": [
+                "where",
+                "when",
+                "which",
+                "who"
+              ],
+              "answer": "where",
+              "explanation_uz": "Joy → where.",
+              "id": "u12_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I remember the day ___ I started school.",
+              "options": [
+                "when",
+                "where",
+                "which",
+                "who"
+              ],
+              "answer": "when",
+              "explanation_uz": "Vaqt → when.",
+              "id": "u12_t3_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Tashkent is the city ___ I live.",
+              "answers": [
+                "where"
+              ],
+              "explanation_uz": "Joy → where.",
+              "id": "u12_t3_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "Summer is the season where we go to the beach.",
+              "error_word": "where",
+              "options": [
+                "when",
+                "which",
+                "who"
+              ],
+              "answer": "when",
+              "explanation_uz": "Fasl — vaqt → when.",
+              "id": "u12_t3_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u12_t4",
+          "title": "Some/Any/No compounds",
+          "lesson": {
+            "formula": "somebody/someone, something, somewhere (darak) | anybody, anything, anywhere (inkor, so'roq) | nobody, nothing, nowhere (fe'l darak shaklda)",
+            "explanation_uz": "'no-' bilan boshlangan so'zlar o'zi inkor ma'noda, shuning uchun fe'l inkor qilinmaydi.",
+            "examples": [
+              "Somebody is at the door.",
+              "I didn't see anybody.",
+              "There's nothing in the box."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "There's ___ at the door. Can you open it?",
+              "options": [
+                "somebody",
+                "anybody",
+                "nobody",
+                "nowhere"
+              ],
+              "answer": "somebody",
+              "explanation_uz": "Darak → somebody.",
+              "id": "u12_t4_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "I can't find my glasses ___.",
+              "options": [
+                "anywhere",
+                "somewhere",
+                "nowhere",
+                "nothing"
+              ],
+              "answer": "anywhere",
+              "explanation_uz": "Inkor → anywhere.",
+              "id": "u12_t4_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "'What's in the box?' '___. It's empty.'",
+              "options": [
+                "Nothing",
+                "Something",
+                "Anything",
+                "Nobody"
+              ],
+              "answer": "Nothing",
+              "explanation_uz": "Bo'sh → Nothing.",
+              "id": "u12_t4_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Is there ___ in the fridge? I'm hungry.",
+              "answers": [
+                "anything"
+              ],
+              "explanation_uz": "So'roq → anything.",
+              "id": "u12_t4_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I didn't see nobody in the park.",
+              "error_word": "nobody",
+              "options": [
+                "anybody",
+                "somebody",
+                "nothing"
+              ],
+              "answer": "anybody",
+              "explanation_uz": "didn't + anybody (ikki inkor yo'q).",
+              "id": "u12_t4_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "who/which/where yoki joy ko'makchisi bilan to'ldiring.",
+          "text": "This is the street {1} I live. My house is {2} the bakery and the pharmacy. The man {3} owns the bakery is very friendly. There's a big tree {4} front of my house. It's a place {5} I really love.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "",
+              "answers": [
+                "where"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "",
+              "answers": [
+                "between"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "",
+              "answers": [
+                "who",
+                "that"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "",
+              "answers": [
+                "in"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "",
+              "answers": [
+                "which",
+                "that"
+              ]
+            }
+          ],
+          "explanation_uz": "Joy → where; o'rtada → between; odam → who; in front of; narsa → which/that.",
+          "id": "u12_p1",
+          "topic_ids": [
+            "u12_t1",
+            "u12_t2",
+            "u12_t3"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u12_t1",
+          "u12_t2",
+          "u12_t3",
+          "u12_t4"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 13,
+      "title": "The Infinitive - The -ing form",
+      "topics": [
+        {
+          "id": "u13_t1",
+          "title": "The Infinitive",
+          "lesson": {
+            "formula": "want, would like, decide, hope, plan, learn, need, forget + to + V1 | maqsad: to + V1 | modal fe'llar + V1 (to siz)",
+            "explanation_uz": "Ba'zi fe'llardan keyin 'to + V1' keladi. Maqsadni bildirishda ham 'to' ishlatiladi.",
+            "examples": [
+              "I want to be a doctor.",
+              "She went to the shop to buy milk.",
+              "I'd like to visit Japan."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I'd like ___ a cup of tea.",
+              "options": [
+                "to have",
+                "having",
+                "have",
+                "had"
+              ],
+              "answer": "to have",
+              "explanation_uz": "would like + to-inf.",
+              "id": "u13_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "We decided ___ a new car.",
+              "options": [
+                "to buy",
+                "buying",
+                "buy",
+                "bought"
+              ],
+              "answer": "to buy",
+              "explanation_uz": "decide + to-inf.",
+              "id": "u13_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "I went to the library ___ a book.",
+              "options": [
+                "to get",
+                "for get",
+                "getting",
+                "get"
+              ],
+              "answer": "to get",
+              "explanation_uz": "Maqsad → to + V1.",
+              "id": "u13_t1_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "She is learning ___ (drive).",
+              "answers": [
+                "to drive"
+              ],
+              "explanation_uz": "learn + to-inf.",
+              "id": "u13_t1_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I want go home.",
+              "error_word": "want go",
+              "options": [
+                "want to go",
+                "want going",
+                "wants go"
+              ],
+              "answer": "want to go",
+              "explanation_uz": "want + to-inf.",
+              "id": "u13_t1_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u13_t2",
+          "title": "The -ing form",
+          "lesson": {
+            "formula": "like, love, enjoy, hate, don't mind, finish, stop, go (swimming) + V-ing | ko'makchidan keyin V-ing | gap egasi sifatida",
+            "explanation_uz": "Ba'zi fe'llardan va ko'makchilardan keyin -ing shakl keladi.",
+            "examples": [
+              "I enjoy reading.",
+              "She's good at drawing.",
+              "Swimming is good for you.",
+              "Let's go shopping."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "I enjoy ___ to music.",
+              "options": [
+                "listening",
+                "to listen",
+                "listen",
+                "listened"
+              ],
+              "answer": "listening",
+              "explanation_uz": "enjoy + -ing.",
+              "id": "u13_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "He's good at ___.",
+              "options": [
+                "cooking",
+                "cook",
+                "to cook",
+                "cooked"
+              ],
+              "answer": "cooking",
+              "explanation_uz": "Ko'makchidan keyin → -ing.",
+              "id": "u13_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "Let's go ___ this weekend.",
+              "options": [
+                "fishing",
+                "to fish",
+                "fish",
+                "fished"
+              ],
+              "answer": "fishing",
+              "explanation_uz": "go + -ing (faoliyat).",
+              "id": "u13_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "Have you finished ___ (write) your essay?",
+              "answers": [
+                "writing"
+              ],
+              "explanation_uz": "finish + -ing.",
+              "id": "u13_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "I don't mind to wait.",
+              "error_word": "to wait",
+              "options": [
+                "waiting",
+                "wait",
+                "waited"
+              ],
+              "answer": "waiting",
+              "explanation_uz": "don't mind + -ing.",
+              "id": "u13_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "to-infinitive yoki -ing bilan to'ldiring.",
+          "text": "My brother loves {1} (play) football. He wants {2} (become) a professional player. Every day he goes to the stadium {3} (train). He hates {4} (lose), but he never stops {5} (try).",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "play",
+              "answers": [
+                "playing",
+                "to play"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "become",
+              "answers": [
+                "to become"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "train",
+              "answers": [
+                "to train"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "lose",
+              "answers": [
+                "losing",
+                "to lose"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "try",
+              "answers": [
+                "trying"
+              ]
+            }
+          ],
+          "explanation_uz": "love/hate + -ing; want + to-inf; maqsad → to + V1; stop + -ing.",
+          "id": "u13_p1",
+          "topic_ids": [
+            "u13_t1",
+            "u13_t2"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u13_t1",
+          "u13_t2"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 14,
+      "title": "Reported Speech - Reported Statements - Say/Tell - Reported Questions",
+      "topics": [
+        {
+          "id": "u14_t1",
+          "title": "Say / Tell",
+          "lesson": {
+            "formula": "say + (that) ... | say + to + kishi | tell + kishi + (that) ...",
+            "explanation_uz": "'tell' dan keyin albatta kishi keladi (tell me, tell him). 'say' dan keyin kishi kelsa, 'to' kerak.",
+            "examples": [
+              "He said that he was tired.",
+              "He told me that he was tired.",
+              "She said hello to me."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "She ___ me she was busy.",
+              "options": [
+                "told",
+                "said",
+                "says",
+                "say"
+              ],
+              "answer": "told",
+              "explanation_uz": "Kishi (me) bor → told.",
+              "id": "u14_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "He ___ that he liked the film.",
+              "options": [
+                "said",
+                "told",
+                "tell",
+                "tells"
+              ],
+              "answer": "said",
+              "explanation_uz": "Kishisiz → said.",
+              "id": "u14_t1_e2"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "What did you ___ to her?",
+              "answers": [
+                "say"
+              ],
+              "explanation_uz": "say + to + kishi.",
+              "id": "u14_t1_e3"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "He said me the answer.",
+              "error_word": "said me",
+              "options": [
+                "told me",
+                "said to",
+                "tell me"
+              ],
+              "answer": "told me",
+              "explanation_uz": "Kishi bilan → told me.",
+              "id": "u14_t1_e4"
+            }
+          ],
+          "mini_test": {
+            "question_count": 4,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u14_t2",
+          "title": "Reported Statements",
+          "lesson": {
+            "formula": "Present Simple → Past Simple | Present Continuous → Past Continuous | will → would | can → could | I → he/she, my → his/her",
+            "explanation_uz": "Birovning gapini aytib berganda zamon bir qadam orqaga suriladi va olmoshlar o'zgaradi.",
+            "examples": [
+              "'I'm happy.' → She said she was happy.",
+              "'I can swim.' → He said he could swim.",
+              "'I will come.' → She said she would come."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "'I like tea.' → She said she ___ tea.",
+              "options": [
+                "liked",
+                "likes",
+                "like",
+                "is liking"
+              ],
+              "answer": "liked",
+              "explanation_uz": "like → liked.",
+              "id": "u14_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "'I am watching TV.' → He said he ___ TV.",
+              "options": [
+                "was watching",
+                "is watching",
+                "watched",
+                "were watching"
+              ],
+              "answer": "was watching",
+              "explanation_uz": "am watching → was watching.",
+              "id": "u14_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "'I will help you.' → She said she ___ help me.",
+              "options": [
+                "would",
+                "will",
+                "can",
+                "is"
+              ],
+              "answer": "would",
+              "explanation_uz": "will → would.",
+              "id": "u14_t2_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "'I can't come.' → He said he ___ come.",
+              "options": [
+                "couldn't",
+                "can't",
+                "doesn't",
+                "wouldn't can"
+              ],
+              "answer": "couldn't",
+              "explanation_uz": "can't → couldn't.",
+              "id": "u14_t2_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "'My name is Ali.' → He said his name ___ Ali.",
+              "answers": [
+                "was"
+              ],
+              "explanation_uz": "is → was.",
+              "id": "u14_t2_e5"
+            },
+            {
+              "type": "transformation",
+              "instruction": "O'zlashtirma gapga aylantiring.",
+              "source": "'I live in Tashkent,' said Dilshod.",
+              "answers": [
+                "Dilshod said (that) he lived in Tashkent.",
+                "Dilshod said that he lived in Tashkent.",
+                "Dilshod said he lived in Tashkent."
+              ],
+              "explanation_uz": "I → he; live → lived.",
+              "id": "u14_t2_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u14_t3",
+          "title": "Reported Questions",
+          "lesson": {
+            "formula": "asked + wh-so'z + ega + fe'l | asked + if + ega + fe'l | so'roq tartibi va 'do/does/did' yo'q",
+            "explanation_uz": "O'zlashtirma so'roqda gap tartibi darak gapdek bo'ladi va zamon orqaga suriladi.",
+            "examples": [
+              "'Where do you live?' → She asked me where I lived.",
+              "'Are you OK?' → He asked if I was OK."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "'What is your name?' → She asked me what my name ___.",
+              "options": [
+                "was",
+                "is",
+                "were",
+                "did"
+              ],
+              "answer": "was",
+              "explanation_uz": "Darak tartibi + is → was.",
+              "id": "u14_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "'Do you like music?' → He asked ___ I liked music.",
+              "options": [
+                "if",
+                "that",
+                "do",
+                "what"
+              ],
+              "answer": "if",
+              "explanation_uz": "Ha/yo'q savoli → if.",
+              "id": "u14_t3_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "'Where are you going?' → Mum asked me where ___.",
+              "options": [
+                "I was going",
+                "was I going",
+                "I am going",
+                "did I go"
+              ],
+              "answer": "I was going",
+              "explanation_uz": "Darak tartibi + zamon orqaga.",
+              "id": "u14_t3_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "'Can you swim?' → The teacher asked me ___ I could swim.",
+              "answers": [
+                "if",
+                "whether"
+              ],
+              "explanation_uz": "Ha/yo'q savoli → if.",
+              "id": "u14_t3_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "She asked me where did I live.",
+              "error_word": "did I live",
+              "options": [
+                "I lived",
+                "I did live",
+                "do I live"
+              ],
+              "answer": "I lived",
+              "explanation_uz": "'did' va so'roq tartibi yo'q.",
+              "id": "u14_t3_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "text_gap",
+          "instruction": "Gaplarni o'zlashtiring va to'ldiring.",
+          "text": "Yesterday I met Kamol. He {1} (say/tell) me that he {2} (be) very busy. I asked him {3} he wanted to come to my party. He said he {4} (can/not) come because he {5} (have) an exam.",
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "say/tell",
+              "answers": [
+                "told"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "be",
+              "answers": [
+                "was"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "",
+              "answers": [
+                "if",
+                "whether"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "can/not",
+              "answers": [
+                "couldn't",
+                "could not"
+              ]
+            },
+            {
+              "n": 5,
+              "hint": "have",
+              "answers": [
+                "had"
+              ]
+            }
+          ],
+          "explanation_uz": "tell + kishi; is → was; ha/yo'q savoli → if; can't → couldn't; have → had.",
+          "id": "u14_p1",
+          "topic_ids": [
+            "u14_t1",
+            "u14_t2",
+            "u14_t3"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u14_t1",
+          "u14_t2",
+          "u14_t3"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    },
+    {
+      "unit": 15,
+      "title": "Reported Instructions/Commands - Exclamations - Question Tags",
+      "topics": [
+        {
+          "id": "u15_t1",
+          "title": "Reported Instructions/Commands",
+          "lesson": {
+            "formula": "told + kishi + to + V1 | told + kishi + not to + V1 | asked + kishi + to + V1 (iltimos)",
+            "explanation_uz": "Buyruq va iltimoslarni o'zlashtirishda 'to + V1' ishlatiladi.",
+            "examples": [
+              "'Sit down.' → The teacher told us to sit down.",
+              "'Don't shout.' → Mum told me not to shout.",
+              "'Please help me.' → She asked me to help her."
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "'Open the window.' → He told me ___ the window.",
+              "options": [
+                "to open",
+                "open",
+                "opening",
+                "that I open"
+              ],
+              "answer": "to open",
+              "explanation_uz": "told + kishi + to + V1.",
+              "id": "u15_t1_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "'Don't be late.' → She told us ___ late.",
+              "options": [
+                "not to be",
+                "to not be",
+                "don't be",
+                "not being"
+              ],
+              "answer": "not to be",
+              "explanation_uz": "Inkor → not to + V1.",
+              "id": "u15_t1_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "'Please wait here.' → He ___ me to wait there.",
+              "options": [
+                "asked",
+                "said",
+                "told that",
+                "say"
+              ],
+              "answer": "asked",
+              "explanation_uz": "Iltimos → asked.",
+              "id": "u15_t1_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "'Don't touch it!' → Dad told me ___ touch it.",
+              "answers": [
+                "not to"
+              ],
+              "explanation_uz": "Inkor → not to.",
+              "id": "u15_t1_e4"
+            },
+            {
+              "type": "transformation",
+              "instruction": "O'zlashtirma gapga aylantiring.",
+              "source": "'Clean your room,' Mum said to me.",
+              "answers": [
+                "Mum told me to clean my room."
+              ],
+              "explanation_uz": "told + me + to + V1; your → my.",
+              "id": "u15_t1_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u15_t2",
+          "title": "Exclamations",
+          "lesson": {
+            "formula": "What + (a/an) + (sifat) + ot! | How + sifat/ravish! | such (a/an) + sifat + ot | so + sifat",
+            "explanation_uz": "Hayrat, xursandlik yoki boshqa kuchli his-tuyg'uni bildirish uchun.",
+            "examples": [
+              "What a beautiful day!",
+              "What nice people!",
+              "How tall you are!",
+              "It's such a good film! / It's so good!"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "___ a lovely dress!",
+              "options": [
+                "What",
+                "How",
+                "So",
+                "Such"
+              ],
+              "answer": "What",
+              "explanation_uz": "What + a + sifat + ot.",
+              "id": "u15_t2_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "___ beautiful!",
+              "options": [
+                "How",
+                "What",
+                "What a",
+                "Such"
+              ],
+              "answer": "How",
+              "explanation_uz": "How + sifat (otsiz).",
+              "id": "u15_t2_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "What ___ delicious food!",
+              "options": [
+                "—",
+                "a",
+                "an",
+                "the"
+              ],
+              "answer": "—",
+              "explanation_uz": "'food' sanalmaydi → artiklsiz.",
+              "id": "u15_t2_e3"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "It was ___ an interesting trip!",
+              "answers": [
+                "such"
+              ],
+              "explanation_uz": "such + a/an + sifat + ot.",
+              "id": "u15_t2_e4"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "What beautiful house!",
+              "error_word": "What beautiful",
+              "options": [
+                "What a beautiful",
+                "How beautiful",
+                "So beautiful"
+              ],
+              "answer": "What a beautiful",
+              "explanation_uz": "Birlikdagi sanaladigan ot → What a.",
+              "id": "u15_t2_e5"
+            }
+          ],
+          "mini_test": {
+            "question_count": 5,
+            "pass_percent": 80
+          }
+        },
+        {
+          "id": "u15_t3",
+          "title": "Question Tags",
+          "lesson": {
+            "formula": "darak gap → inkor tag | inkor gap → darak tag | yordamchi fe'l + olmosh | I am → aren't I?",
+            "explanation_uz": "Gap oxirida tasdiq so'rash uchun qo'shiladi.",
+            "examples": [
+              "You're a student, aren't you?",
+              "She can't swim, can she?",
+              "They went home, didn't they?"
+            ]
+          },
+          "exercises": [
+            {
+              "type": "mcq",
+              "question": "You like pizza, ___?",
+              "options": [
+                "don't you",
+                "do you",
+                "aren't you",
+                "didn't you"
+              ],
+              "answer": "don't you",
+              "explanation_uz": "Present Simple darak → don't you?",
+              "id": "u15_t3_e1"
+            },
+            {
+              "type": "mcq",
+              "question": "She isn't at home, ___?",
+              "options": [
+                "is she",
+                "isn't she",
+                "does she",
+                "has she"
+              ],
+              "answer": "is she",
+              "explanation_uz": "Inkor → is she?",
+              "id": "u15_t3_e2"
+            },
+            {
+              "type": "mcq",
+              "question": "They played well, ___?",
+              "options": [
+                "didn't they",
+                "don't they",
+                "weren't they",
+                "did they"
+              ],
+              "answer": "didn't they",
+              "explanation_uz": "Past Simple → didn't they?",
+              "id": "u15_t3_e3"
+            },
+            {
+              "type": "mcq",
+              "question": "He can drive, ___?",
+              "options": [
+                "can't he",
+                "can he",
+                "doesn't he",
+                "isn't he"
+              ],
+              "answer": "can't he",
+              "explanation_uz": "can → can't he?",
+              "id": "u15_t3_e4"
+            },
+            {
+              "type": "gap_fill",
+              "sentence": "It's cold today, ___ it?",
+              "answers": [
+                "isn't"
+              ],
+              "explanation_uz": "is → isn't.",
+              "id": "u15_t3_e5"
+            },
+            {
+              "type": "error_correction",
+              "sentence": "You have got a car, don't you?",
+              "error_word": "don't you",
+              "options": [
+                "haven't you",
+                "aren't you",
+                "hasn't you"
+              ],
+              "answer": "haven't you",
+              "explanation_uz": "have got → haven't you?",
+              "id": "u15_t3_e6"
+            }
+          ],
+          "mini_test": {
+            "question_count": 6,
+            "pass_percent": 80
+          }
+        }
+      ],
+      "unit_practice": [
+        {
+          "type": "dialogue_gap",
+          "instruction": "Dialogni to'ldiring.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "{1} a beautiful view!"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, it's amazing, {2} it?"
+            },
+            {
+              "speaker": "A",
+              "text": "The guide told us {3} (not/go) near the edge."
+            },
+            {
+              "speaker": "B",
+              "text": "You took a lot of photos, {4} you?"
+            }
+          ],
+          "gaps": [
+            {
+              "n": 1,
+              "hint": "",
+              "answers": [
+                "What"
+              ]
+            },
+            {
+              "n": 2,
+              "hint": "",
+              "answers": [
+                "isn't"
+              ]
+            },
+            {
+              "n": 3,
+              "hint": "not/go",
+              "answers": [
+                "not to go"
+              ]
+            },
+            {
+              "n": 4,
+              "hint": "",
+              "answers": [
+                "didn't"
+              ]
+            }
+          ],
+          "explanation_uz": "What a + ot; is → isn't it?; inkor buyruq → not to + V1; Past Simple → didn't you?",
+          "id": "u15_p1",
+          "topic_ids": [
+            "u15_t2",
+            "u15_t3",
+            "u15_t1"
+          ]
+        }
+      ],
+      "mini_test": {
+        "pick_from_topics": [
+          "u15_t1",
+          "u15_t2",
+          "u15_t3"
+        ],
+        "question_count": 10,
+        "pass_percent": 80
+      }
+    }
+  ],
+  "mixed_mode": {
+    "description": "Student picks a unit range (e.g. 1-5); exercises from all topics in those units are shuffled.",
+    "default_question_count": 15,
+    "include_types": [
+      "mcq",
+      "gap_fill",
+      "error_correction",
+      "transformation",
+      "word_order"
+    ],
+    "include_unit_practice": false
+  }
+}

@@ -1,0 +1,63 @@
+# Critical Thinking Gym — 5. Reason Ranking Game
+# reasons are listed in the teacher's order from strongest (1) to weakest (5).
+# Argument strength can depend on context, so a reason placed one step away from the
+# key still gets partial credit, and the justification is reviewed by the teacher.
+
+activity: reason_ranking
+sets:
+  - id: rr-uniforms
+    title: School uniforms
+    topic: School life
+    grades: [10, 11]
+    level: beginner
+    statement: Schools should keep compulsory uniforms.
+    reasons:
+      - text: Uniforms reduce pressure on students to wear expensive brands.
+        why: It deals with a real problem (pressure and inequality) and is relevant to all students.
+      - text: Uniforms save families money on daily clothes.
+        why: A practical, believable benefit, but a uniform also costs money.
+      - text: Uniforms help visitors recognise students on school trips.
+        why: True, but it is a small advantage.
+      - text: Uniforms look smart in photos.
+        why: Appearance in photos is not an important reason for a rule.
+      - text: My grandfather wore a uniform, so I should too.
+        why: Tradition in one family doesn't prove anything (appeal to tradition).
+    keywords: [pressure, brand, equal, money, cost, rich, poor, fair, smart, photo, tradition]
+
+  - id: rr-screen-time
+    title: Screen time
+    topic: Technology
+    grades: [10, 11]
+    level: intermediate
+    statement: Parents should limit teenagers' screen time.
+    reasons:
+      - text: Using screens late at night reduces sleep, which affects health and school results.
+        why: It explains a clear cause and effect with serious consequences.
+      - text: Teenagers who spend hours online have less time for exercise.
+        why: Relevant and logical, though not true for every teenager.
+      - text: Some online content is not suitable for young people.
+        why: A real risk, but limiting time doesn't solve it — filters do.
+      - text: Screens were not common when parents were young.
+        why: Comparing with the past is not a reason on its own.
+      - text: Everyone knows screens are bad.
+        why: '"Everyone knows" is an appeal to popularity with no evidence.'
+    keywords: [sleep, health, exercise, time, content, safe, past, everyone, school, results, eyes]
+
+  - id: rr-renewable
+    title: Renewable energy
+    topic: Environment
+    grades: [11]
+    level: advanced
+    statement: Governments should invest heavily in solar and wind energy.
+    reasons:
+      - text: Burning fossil fuels is the main cause of climate change, and solar and wind produce almost no emissions while working.
+        why: It links a major global problem to a direct solution with scientific support.
+      - text: Countries with lots of sun, like Uzbekistan, can produce cheap electricity and import less fuel.
+        why: Strong and specific, but depends on geography.
+      - text: Renewable energy creates new jobs in building and maintenance.
+        why: Relevant economic benefit, but other industries also create jobs.
+      - text: Solar panels look modern on buildings.
+        why: Appearance is a weak reason for national investment.
+      - text: If we don't switch to solar now, the whole planet will be destroyed next year.
+        why: An exaggerated slippery-slope claim that weakens a serious argument.
+    keywords: [climate, emission, pollution, sun, cheap, import, job, economy, modern, planet, future, cost]

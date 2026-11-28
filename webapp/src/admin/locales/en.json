@@ -1,0 +1,521 @@
+{
+  "nav": {
+    "overview": "Overview",
+    "inbox": "To review",
+    "students": "Students",
+    "classes": "Classes",
+    "gradebook": "Gradebook",
+    "requests": "Requests",
+    "announcements": "Announcements",
+    "reading": "Reading",
+    "content": "Courses & words",
+    "settings": "Settings",
+    "history": "History",
+    "teachers": "Teachers",
+    "platform": "Platform",
+    "profile": "Languages & sections",
+    "practice": "Extra Practice",
+    "marathons": "Marathons",
+    "resources": "Resources",
+    "leaderboard": "Leaderboard",
+    "billing": "Billing",
+    "console": "Billing console",
+    "signOut": "Sign out",
+    "language": "Panel language",
+    "groupSchool": "School",
+    "groupContent": "Content",
+    "groupBusiness": "Business",
+    "sections": "Section builder",
+    "leads": "Sign-ups",
+    "apps": "Sections",
+    "groupOwner": "Platform"
+  },
+  "common": {
+    "save": "Save",
+    "saved": "Saved ✓",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "create": "Create",
+    "published": "Published",
+    "draft": "Draft",
+    "error": "Something went wrong",
+    "confirmDelete": "Delete this? It can't be undone.",
+    "back": "Back",
+    "days": "days",
+    "none": "Nothing here yet.",
+    "tips": "Tips",
+    "students": "students",
+    "open": "Open"
+  },
+  "profile": {
+    "title": "Languages & sections",
+    "sub": "What your school teaches, which languages the app speaks, and which sections students see.",
+    "target": "Language you teach",
+    "targetHint": "Sets the pronunciation voice and the script of your content.",
+    "ui": "App languages for students",
+    "uiHint": "Students can switch between these in the app.",
+    "default": "Default language",
+    "sections": "Home-screen sections",
+    "sectionsHint": "A switched-off section disappears from the app.",
+    "alwaysOn": "always on",
+    "leaderboard": "Leaderboard period",
+    "week": "Week",
+    "month": "Month",
+    "all": "All time"
+  },
+  "setup": {
+    "title": "Welcome! Let's set up your school",
+    "sub": "4 short steps. You can change everything later.",
+    "step1": "Name & look",
+    "step2": "Languages",
+    "step3": "Sections",
+    "step4": "First content",
+    "next": "Next",
+    "back": "Back",
+    "finish": "Finish",
+    "skip": "Skip for now",
+    "appTitle": "App name",
+    "tagline": "Slogan",
+    "color": "Colour",
+    "firstContent": "Start from a ready template — you will fill it in later:",
+    "courseTpl": "Course skeleton",
+    "marathonTpl": "Marathon",
+    "importTpl": "Import a grammar book (JSON) as practice sets",
+    "created": "Created ✓",
+    "doneTitle": "Your school is ready 🎉",
+    "doneText": "Add students through your bot link, then fill in your content.",
+    "step5": "Telegram bot",
+    "botIntro": "Students open the app through your own bot. It takes a minute:",
+    "bot1": "Open @BotFather in Telegram and send /newbot.",
+    "bot2": "Give it a name and a username ending in “bot”.",
+    "bot3": "Paste the token BotFather gives you here.",
+    "botConnect": "Connect the bot",
+    "botOk": "Bot connected: @{{name}}",
+    "botLater": "You can also do this later on the “Languages & sections” page."
+  },
+  "billing": {
+    "title": "Billing",
+    "sub": "Your plan, payments and invoices.",
+    "platform": "Platform",
+    "platformHint": "The app and admin panel for your students.",
+    "ai": "AI add-on",
+    "aiHint": "AI feedback on speaking. Without it, answers go to you for review.",
+    "setup": "Setup fee (one-time)",
+    "setupText": "Includes your school, admin panel, onboarding and the first month.",
+    "payNow": "Pay now",
+    "state": {
+      "active": "Active",
+      "grace": "Payment overdue",
+      "suspended": "Paused",
+      "unpaid": "Not paid",
+      "off": "Off",
+      "exempt": "Free (platform school)"
+    },
+    "paidUntil": "Paid until {{date}}",
+    "daysLeft": "{{days}} days left",
+    "overdue": "Overdue by {{days}} days — pause on {{date}}",
+    "trial": "Free trial",
+    "buy": "Extend",
+    "months": "{{count}} mo.",
+    "perMonth": "/ month",
+    "off10": "−10%",
+    "off20": "−20%",
+    "payCard": "Pay by card",
+    "cardNumber": "Card number",
+    "testCards": "Test cards: {{ok}} pays, {{bad}} is declined.",
+    "pay": "Pay ${{amount}}",
+    "transfer": "I paid by bank/card transfer",
+    "transferNote": "Transfer details",
+    "transferHint": "Date, amount, last 4 card digits — the owner checks and confirms.",
+    "send": "Send for confirmation",
+    "invoices": "Invoices",
+    "number": "No.",
+    "product": "Product",
+    "amount": "Amount",
+    "status": "Status",
+    "method": "Method",
+    "inv": {
+      "open": "Awaiting payment",
+      "pending_review": "Waiting for confirmation",
+      "paid": "Paid",
+      "rejected": "Rejected",
+      "void": "Cancelled"
+    },
+    "prod": {
+      "setup": "Setup",
+      "platform": "Platform",
+      "ai": "AI"
+    },
+    "aiOn": "Turn AI on",
+    "aiOff": "Turn AI off",
+    "exempt": "This school is never billed.",
+    "fail": {
+      "insufficient_funds": "Declined: insufficient funds",
+      "card_expired": "Declined: card expired",
+      "invalid_card": "Card number must have 16 digits",
+      "unknown_test_card": "Use one of the test cards"
+    },
+    "paid": "Payment received ✓",
+    "sent": "Sent. The owner will confirm it."
+  },
+  "console": {
+    "title": "Billing console",
+    "sub": "Every school's plan, transfers to confirm, and the test clock.",
+    "schools": "Schools",
+    "pending": "Transfers to confirm",
+    "noPending": "Nothing to confirm.",
+    "confirm": "Confirm",
+    "reject": "Reject",
+    "reason": "Reason (optional)",
+    "revenue": "Revenue (paid)",
+    "extend": "Change days",
+    "exempt": "Free",
+    "clock": "Test clock",
+    "clockHint": "Move time forward to see reminders, grace days and pausing. Test only — never in production.",
+    "clockNow": "Platform time: {{date}} (offset {{days}} d)",
+    "reset": "Back to today",
+    "newSchool": "New school (no bot, for testing)",
+    "slug": "Short id (e.g. hangeul)",
+    "name": "School name",
+    "adminId": "Teacher's Telegram ID",
+    "target": "Teaches",
+    "recent": "Recent payments",
+    "setupPaid": "setup paid",
+    "setupUnpaid": "setup unpaid"
+  },
+  "practice": {
+    "title": "Extra Practice",
+    "sub": "Question sets students do in “Extra Practice”. Answers are checked on the server.",
+    "new": "New set",
+    "titleField": "Title",
+    "description": "Rule or instructions",
+    "skill": "Skill",
+    "level": "Level",
+    "group": "Group (e.g. Unit 1)",
+    "questions": "Questions",
+    "addQuestion": "Add question",
+    "type": "Type",
+    "question": "Question",
+    "options": "Options (one per line)",
+    "answer": "Correct answer",
+    "answers": "Accepted answers (one per line)",
+    "sentence": "Sentence — mark the gap with ___",
+    "errorWord": "Wrong word(s), exactly as in the sentence",
+    "fixes": "Choices to fix it (one per line, the correct one first)",
+    "instruction": "Instruction",
+    "source": "Sentence to rewrite",
+    "words": "Words in the right order (one per line)",
+    "explanation": "Explanation shown after a wrong answer",
+    "import": "Import JSON",
+    "importHint": "A grammar book file (units → topics → exercises) becomes one set per topic.",
+    "imported": "Imported {{count}} sets ✓",
+    "count": "{{count}} questions",
+    "average": "average {{score}}%",
+    "types": {
+      "mcq": "Multiple choice",
+      "gap_fill": "Fill the gap",
+      "error_correction": "Find & fix the error",
+      "transformation": "Rewrite",
+      "word_order": "Build the sentence"
+    },
+    "sheetTitle": "Drop your file — the system does the rest",
+    "sheetText": "Excel or CSV: one question per row. Columns: unit, topic, question, options or A/B/C/D, answer, explanation. Column names are recognised in Uzbek, English, Russian, Korean and Turkish. Questions are sorted into sets by unit → topic, with a mixed test for each unit.",
+    "sheetTemplate": "Sample file",
+    "sheetDrop": "Drop the file here or click",
+    "sheetFound": "{{groups}} units · {{sets}} sets · {{questions}} questions",
+    "sheetAi": "columns recognised by AI",
+    "sheetSkipped_one": "{{count}} row skipped:",
+    "sheetSkipped_other": "{{count}} rows skipped:",
+    "sheetSave": "Save {{count}} sets"
+  },
+  "marathons": {
+    "title": "Marathons",
+    "sub": "N-day challenges: one day opens each day after a student joins.",
+    "new": "Empty marathon",
+    "fromTemplate": "From a template",
+    "dayPoints": "Points per day",
+    "prize": "Prize",
+    "days": "Days",
+    "addDay": "Add day",
+    "dayTitle": "Day title",
+    "addTask": "Add task",
+    "taskText": "Task",
+    "taskLink": "Link",
+    "taskPractice": "Practice set",
+    "url": "https://…",
+    "chooseSet": "Choose a set",
+    "participants": "{{count}} participants",
+    "dayN": "Day {{day}}",
+    "kind": "Marathon type",
+    "kinds": {
+      "tasks": "Daily tasks",
+      "streak": "Days in a row",
+      "points": "Points race",
+      "collection": "Finish a section"
+    },
+    "kindText": {
+      "tasks": "Tasks you write open one day at a time.",
+      "streak": "Practise anything N days in a row — the app counts.",
+      "points": "Most points in the given time wins.",
+      "collection": "A race to learn a section's words before the end."
+    },
+    "streakDays": "Days in a row",
+    "length": "Length (days)",
+    "start": "Start date",
+    "collection": "Which section"
+  },
+  "resources": {
+    "title": "Resources",
+    "sub": "Links, videos, files and notes for your students.",
+    "new": "Add resource",
+    "kind": "Type",
+    "url": "Link (https://…)",
+    "body": "Text",
+    "tag": "Tag (e.g. Grammar)",
+    "kinds": {
+      "link": "Link",
+      "video": "Video",
+      "audio": "Audio",
+      "pdf": "PDF",
+      "note": "Note"
+    }
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "sub": "Points: lesson 10, activity 2, practice set up to 20, marathon day 10.",
+    "empty": "No points yet."
+  },
+  "builder": {
+    "title": "Section builder",
+    "sub": "Build your own sections in any language: a word path, unit games, a forms table or an outside activity. Students get the same app screens as Laylo.",
+    "pickEngine": "1. Choose a section type",
+    "yours": "Your sections",
+    "none": "No sections yet — choose a type above.",
+    "example": "Example",
+    "kinds": {
+      "word_path": {
+        "title": "Word path (days)",
+        "text": "New words every day; the next day opens when one is finished."
+      },
+      "word_units": {
+        "title": "Word games (units)",
+        "text": "Words by textbook unit with 5 games."
+      },
+      "forms": {
+        "title": "Forms table",
+        "text": "Like irregular verbs: you name the columns."
+      },
+      "embed": {
+        "title": "Outside activity",
+        "text": "H5P, Wordwall, Quizlet, YouTube — inside the app by a link."
+      }
+    },
+    "placements": {
+      "practice": "Extra Practice",
+      "games": "Games",
+      "both": "Extra Practice and Games",
+      "course": "Only inside a course"
+    },
+    "rows_one": "{{count}} row",
+    "rows_other": "{{count}} rows",
+    "learners_one": "{{count}} student",
+    "learners_other": "{{count}} students",
+    "confirmDelete": "Delete “{{title}}” and the students' results in it?",
+    "titleField": "Title (e.g. Korean 1000)",
+    "subtitleField": "Short line (shown on the card)",
+    "descriptionField": "Description (on the section page)",
+    "icon": "Icon",
+    "color": "Colour",
+    "where": "Where it appears",
+    "placement": "Placement",
+    "course": "Attach to a course",
+    "noCourse": "Not attached",
+    "courseHint": "Attached sections also appear on the course page under “Course materials”; “Only inside a course” shows them to enrolled students only.",
+    "url": "Activity link",
+    "urlHint": "Paste the embed (iframe) link; if it won't open inside, the student opens it in the browser.",
+    "games": "Games",
+    "gameNames": {
+      "flashcards": "Flashcards",
+      "quiz": "Quiz",
+      "reverse": "Reverse quiz",
+      "match": "Match",
+      "typing": "Spelling"
+    },
+    "formNames": "Column (form) names",
+    "formNamesHint": "E.g. V1 · V2 · V3, or Mastar · Geçmiş · Gelecek, or 가다 · 가요 · 갔어요.",
+    "addColumn": "column",
+    "perDay": "Words per day",
+    "battle": "Students can play Battle with these words",
+    "saveAndAdd": "Save and add words",
+    "back": "Back to the list",
+    "preview": "What students see",
+    "content": "2. Content",
+    "contentHint": "Columns: {{columns}}. Required: {{required}}. Upload Excel/CSV, paste from a spreadsheet or type here.",
+    "upload": "Upload Excel / CSV",
+    "template": "Sample file",
+    "pasteHint": "Copy rows from Excel or Google Sheets and paste them here (Ctrl+V)",
+    "uploaded": "Saved: {{count}} rows",
+    "addRow": "Add a row",
+    "saveRows": "Save {{count}} rows",
+    "columns": {
+      "day": "Day",
+      "unit": "Unit",
+      "group": "Group",
+      "term": "Word",
+      "translation": "Translation",
+      "transcription": "Pronunciation",
+      "example": "Example",
+      "example_translation": "Example translation"
+    },
+    "fromVocab": {
+      "title": "Words now live in the Section builder",
+      "text": "Any language: words by day, unit games or a forms table — and attach them to a course."
+    }
+  },
+  "leads": {
+    "title": "Sign-ups",
+    "sub": "People who signed up on /start and the schools opened for them automatically.",
+    "none": "Nobody yet.",
+    "who": "Who",
+    "organisation": "Organisation",
+    "students": "Students",
+    "contact": "Contact",
+    "result": "Result",
+    "when": "When",
+    "created": "School #{{id}} opened",
+    "audience": {
+      "tutor": "Private tutor",
+      "center": "Learning centre",
+      "university": "University"
+    }
+  },
+  "apps": {
+    "title": "Sections",
+    "sub": "Laid out the way students see the app. Open a section to fill it.",
+    "off": "Switched off",
+    "toggle": "Switch sections on / off",
+    "soon": "Coming soon",
+    "extraSub": "Students see these six skills when they open Extra Practice. Open a skill to add content.",
+    "tiles": {
+      "courses": {
+        "title": "My Course",
+        "text": "Courses, units, lessons, videos"
+      },
+      "extra_practice": {
+        "title": "Extra Practice",
+        "text": "Vocabulary, grammar, reading…"
+      },
+      "daily_task": {
+        "title": "Daily Task",
+        "text": "Daily speaking topics"
+      },
+      "marathons": {
+        "title": "Marathons",
+        "text": "Daily tasks, streaks, races"
+      },
+      "games": {
+        "title": "Games",
+        "text": "Unit games and Battle"
+      },
+      "progress": {
+        "title": "My Progress",
+        "text": "Gradebook: every student"
+      },
+      "leaderboard": {
+        "title": "Leaderboard",
+        "text": "Points and winners"
+      },
+      "resources": {
+        "title": "Resources",
+        "text": "Links, videos, PDFs, audio"
+      }
+    },
+    "skills": {
+      "vocabulary": {
+        "title": "Vocabulary",
+        "text": "Word sections (Excel)"
+      },
+      "grammar": {
+        "title": "Grammar",
+        "text": "Question sets (Excel)"
+      },
+      "reading": {
+        "title": "Reading",
+        "text": "Books (PDF) and tasks"
+      },
+      "listening": {
+        "title": "Listening",
+        "text": "Audio practice"
+      },
+      "speaking": {
+        "title": "Speaking",
+        "text": "Daily Task topics"
+      },
+      "writing": {
+        "title": "Writing",
+        "text": "Written tasks"
+      }
+    },
+    "count": {
+      "sections_one": "{{count}} section",
+      "sections_other": "{{count}} sections",
+      "sets_one": "{{count}} set",
+      "sets_other": "{{count}} sets",
+      "books_one": "{{count}} book",
+      "books_other": "{{count}} books",
+      "daily": "Daily Task"
+    },
+    "pageSub": {
+      "courses": "Courses, units, lessons and videos.",
+      "topics": "A topic for every day and level (A2–C1). AI writes one for any day you leave empty."
+    }
+  },
+  "vocab": {
+    "title": "Vocabulary",
+    "sub": "Create vocabulary types (like Beginner 1000 or Enterprise 3). Upload one CSV into each — units and games are made automatically.",
+    "new": "New vocabulary type",
+    "name": "Name (e.g. Enterprise 3)",
+    "line": "Short line (optional)",
+    "create": "Create and upload a CSV",
+    "empty": "No CSV uploaded yet",
+    "perDay": "Words per day",
+    "unitsLine": "{{words}} words · {{units}} units",
+    "pathLine": "{{words}} words · {{days}} days",
+    "kinds": {
+      "word_units": {
+        "title": "Games by unit",
+        "text": "Like Enterprise 3: every unit open, 4 games in each"
+      },
+      "word_path": {
+        "title": "Daily word path",
+        "text": "Like Beginner 1000: new words every day; the next day opens when one is done"
+      }
+    },
+    "uploadTitle": "Upload the CSV",
+    "drop": "Drop the CSV here or click",
+    "replace": "Upload a new CSV (replaces the old one; students' progress is kept)",
+    "reading": "Reading…",
+    "uploaded": "Done: {{words}} words in {{units}} units. Students see them now.",
+    "formatTitle": "What the CSV must contain",
+    "cols": {
+      "unit": "unit number (1, 2, 3…). A blank cell continues the unit above; without the column words are split 20 per unit",
+      "day": "day number (1, 2, 3…). Without the column words are split by “words per day”",
+      "word": "the word to learn ({{lang}}) — required",
+      "translation": "its translation (in the students' language)",
+      "definition": "a definition — used when there is no translation (give at least one)",
+      "example": "one example sentence; if it contains the word, a “Fill the Gap” question is made"
+    },
+    "formatNote": "The first row holds the column names, in English, Uzbek, Russian, Korean or Turkish. Excel (.xlsx) works too.",
+    "template": "Download a sample file",
+    "result": "{{units}} units · {{words}} words",
+    "unit": "Unit {{n}}",
+    "day": "Day {{n}}",
+    "words_one": "{{count}} word",
+    "words_other": "{{count}} words",
+    "gamesNote": "In every unit students get Flashcards + Quiz, Fill the Gap, Match Pairs, Spelling Sprint and both directions.",
+    "hide": "Hide",
+    "show": "Show to students"
+  }
+}

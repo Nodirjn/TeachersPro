@@ -1,0 +1,968 @@
+{
+  "brand": {
+    "name": "Laylo Ustozpro",
+    "tagline": "Your English Learning Platform"
+  },
+  "nav": {
+    "home": "Home",
+    "course": "Course",
+    "practice": "Practice",
+    "progress": "Progress",
+    "more": "More"
+  },
+  "home": {
+    "hello": "Hello, {{name}}!",
+    "subtitle": "Let's keep learning — a little every day!",
+    "continue": "Continue Learning",
+    "startLearning": "Start learning",
+    "noCourseTitle": "Pick your first course",
+    "noCourseText": "Explore free courses or request access to a private one.",
+    "explore": "Explore courses",
+    "tiles": {
+      "myCourse": "My Course",
+      "extraPractice": "Extra Practice",
+      "dailyTask": "Daily Task",
+      "marathons": "Marathons",
+      "games": "Games",
+      "myProgress": "My Progress",
+      "leaderboard": "Leaderboard",
+      "resources": "Resources"
+    }
+  },
+  "course": {
+    "myCourses": "My Courses",
+    "explore": "Explore Courses",
+    "units": "Units",
+    "overview": "Overview",
+    "unit": "Unit {{number}}",
+    "lesson": "Lesson {{number}}",
+    "lessons": "Lessons",
+    "materials": "Materials",
+    "lessonsCount": "{{count}} lessons",
+    "monthOf": "Month {{current}} of {{total}}",
+    "free": "Free",
+    "private": "Private",
+    "accessUntil": "Access until {{date}}",
+    "unlimited": "Unlimited access",
+    "join": "Request access",
+    "requestSent": "Request sent",
+    "pendingText": "Your request is waiting for the teacher's approval. You will get a message in Telegram.",
+    "expiredText": "Your access has ended. Request access again to continue.",
+    "lockedText": "This course is available to approved students. Send a request and the teacher will review it.",
+    "joinCourse": "Join a Course",
+    "noMaterials": "Materials appear here as you open lessons.",
+    "progressLabel": "{{completed}} of {{total}} lessons"
+  },
+  "lesson": {
+    "activities": "Lesson Activities",
+    "noVideo": "The video for this lesson will be added soon.",
+    "markComplete": "Mark lesson as complete",
+    "completed": "Completed",
+    "next": "Next lesson",
+    "locked": "Finish the previous lesson to unlock this one.",
+    "noActivities": "No activities for this lesson yet.",
+    "watchVideo": "Watch video",
+    "videoInChat": "The video opens in the bot chat. Forwarding and saving are disabled.",
+    "videoSent": "Video sent to the bot chat.",
+    "goToChat": "Go to chat",
+    "watchedIt": "I watched the video",
+    "sendFailed": "Could not send the video. Please try again.",
+    "botNotStarted": "Open the bot and press Start first, then try again."
+  },
+  "activity": {
+    "check": "Check answers",
+    "tryAgain": "Try again",
+    "result": "{{correct}} of {{total}} correct",
+    "backToLesson": "Back to lesson",
+    "download": "Download worksheet",
+    "markDone": "Mark as done",
+    "done": "Done",
+    "speakingHint": "Record your answer as a voice message (up to {{minutes}} min) and send it to the teacher in Telegram.",
+    "best": "Best score: {{score}}%",
+    "fileUnavailable": "The file is not available yet."
+  },
+  "progress": {
+    "title": "My Progress",
+    "overview": "Overview",
+    "skills": "Skill Progress",
+    "lessonsDone": "Lessons completed",
+    "activitiesDone": "Activities completed",
+    "noData": "No data yet",
+    "empty": "Start a course to see your progress here."
+  },
+  "more": {
+    "title": "More",
+    "language": "Interface language",
+    "role": {
+      "admin": "Teacher (admin)",
+      "student": "Student"
+    },
+    "about": "{{school}} helps you learn with short lessons and daily practice.",
+    "version": "Version {{version}}",
+    "languageHint": "Your teacher chose these languages for the app."
+  },
+  "soon": {
+    "title": "Coming soon",
+    "text": "We are preparing this section. It will appear in one of the next updates."
+  },
+  "skills": {
+    "vocabulary": "Vocabulary",
+    "grammar": "Grammar",
+    "listening": "Listening",
+    "reading": "Reading",
+    "speaking": "Speaking",
+    "writing": "Writing"
+  },
+  "kinds": {
+    "vocabulary": "Vocabulary",
+    "grammar": "Grammar",
+    "reading": "Reading",
+    "listening": "Listening",
+    "speaking": "Speaking",
+    "writing": "Writing",
+    "quiz": "Quiz",
+    "worksheet": "Worksheet"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "retry": "Retry",
+    "notFound": "Not found",
+    "auth": "Please open this app from your school's Telegram bot.",
+    "course_access_required": "You need access to this course to open this lesson.",
+    "lesson_locked": "Finish the previous lesson to unlock this one.",
+    "timeout": "The server didn't answer. Check your connection and try again.",
+    "otherTeacher": "You are a student of another teacher. Please open the app from your teacher's bot.",
+    "emptySection": "Nothing here yet. Your teacher will add activities soon 🙂",
+    "sectionOff": "This section is turned off in your school."
+  },
+  "daily": {
+    "title": "Daily Speaking Task",
+    "today": "Today's task",
+    "answer": "Answer with a voice message",
+    "answerHint": "The topic will be sent to the bot chat. Reply there with a voice message (up to {{minutes}} min) and AI will check it in seconds.",
+    "sent": "The topic was sent to the bot chat. Reply there with a voice message.",
+    "goToChat": "Go to chat",
+    "attempts": "Attempts today: {{used}} / {{max}}",
+    "limit": "You have used all attempts for today. Come back tomorrow for a new topic!",
+    "streak": "{{count}}-day streak",
+    "noStreak": "Start your streak today",
+    "best": "Best today",
+    "lastResult": "Last feedback",
+    "aiOff": "AI checking is not configured yet.",
+    "failed": "Could not send the topic. Please try again.",
+    "botNotStarted": "Open the bot and press Start first, then try again.",
+    "week": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "level": "Your level",
+    "levelNames": {
+      "A2": "Elementary",
+      "B1": "Intermediate",
+      "B2": "Upper-int.",
+      "C1": "Advanced"
+    },
+    "questions": "Think about",
+    "newTopic": "Preparing a topic for your level…"
+  },
+  "vocab": {
+    "title": "Enterprise 3",
+    "subtitle": "Word games · {{count}} words",
+    "continue": "Continue",
+    "unit": "Unit {{n}}",
+    "words": "{{count}} words",
+    "mixed": "Mixed",
+    "mixedText": "Review several units together",
+    "mistakes": "Practise mistakes",
+    "mistakesText": "{{count}} words",
+    "mistakesNone": "No mistakes yet",
+    "units": "Units",
+    "from": "from",
+    "to": "to",
+    "length": "Questions",
+    "start": "Continue",
+    "rangeError": "\"to\" can't be lower than \"from\"",
+    "chooseGame": "Choose a game",
+    "direction": "Direction",
+    "enUz": "EN → UZ",
+    "uzEn": "UZ → EN",
+    "games": {
+      "flashcards": {
+        "name": "Flashcards + Quiz",
+        "text": "Flip cards to learn, then a quiz"
+      },
+      "gap": {
+        "name": "Fill the Gap",
+        "text": "Pick the word that completes the sentence"
+      },
+      "match": {
+        "name": "Match Pairs",
+        "text": "Match 6 words and translations fast"
+      },
+      "spelling": {
+        "name": "Spelling Sprint",
+        "text": "Type the word from its translation · 60 s"
+      }
+    },
+    "know": "I know it",
+    "dontKnow": "I don't",
+    "tapToFlip": "Tap to flip",
+    "toQuiz": "Go to quiz",
+    "learn": "Learn",
+    "quiz": "Quiz",
+    "question": "Question {{n}} / {{total}}",
+    "card": "Card {{n}} / {{total}}",
+    "hint": "Translation (half points)",
+    "next": "Next",
+    "correct": "Correct!",
+    "wrong": "Wrong",
+    "board": "Board {{n}} / {{total}}",
+    "penalty": "+3 seconds",
+    "time": "Time",
+    "spellStart": "Start",
+    "spellRules": "Type as many English words as you can in 60 seconds. Spaces and capitals don't matter.",
+    "typeHere": "Type the English word",
+    "check": "Check",
+    "skip": "Skip",
+    "letters": "{{count}} letters",
+    "result": "Result",
+    "score": "Score",
+    "accuracy": "Accuracy",
+    "bestTime": "Best time",
+    "bestScore": "Best score",
+    "newBest": "New record! 🎉",
+    "byUnit": "By unit",
+    "yourMistakes": "Mistakes",
+    "noMistakes": "No mistakes, great job! 🎉",
+    "playAgain": "Play again",
+    "practiseMistakes": "Practise mistakes only",
+    "menu": "Menu",
+    "notEnough": "Not enough words for this game.",
+    "loading": "Loading…",
+    "notLoaded": "The word list isn't loaded yet. Please try again a little later."
+  },
+  "hub": {
+    "beginner": {
+      "title": "Beginner 1000",
+      "text": "10 words a day · 100-day path · with pronunciation"
+    },
+    "enterprise": {
+      "title": "Enterprise 3",
+      "text": "Word games for 22 units"
+    }
+  },
+  "path": {
+    "subtitle": "10 new words a day · review after 1, 3 and 7 days",
+    "learned": "Words learned",
+    "streak_one": "{{count}} day",
+    "streak_other": "{{count}} days",
+    "topicsDone": "Topics finished: {{done}} / {{total}}",
+    "today": "Today's lesson",
+    "day": "Day {{n}}",
+    "comeBack": "See you tomorrow",
+    "comeBackText": "Day {{n}} opens tomorrow. Keep reviewing today's words!",
+    "allDone": "Congratulations! You have learned all 1000 words.",
+    "days": "Days",
+    "topics": "Topics",
+    "steps": {
+      "flashcards": "Meet the words",
+      "listening": "Listen and choose",
+      "quizEnUz": "Translate EN → UZ",
+      "quizUzEn": "Translate UZ → EN",
+      "gap": "Fill the gap",
+      "dictation": "Dictation",
+      "review": "Review"
+    },
+    "hint": "Translation",
+    "typeWord": "Type the word",
+    "rightAnswer": "Correct answer",
+    "check": "Check",
+    "listenAgain": "Listen slowly",
+    "dayDone": "Day complete!",
+    "newWords": "new words",
+    "mistakesComeBack": "These words will come back in your next reviews.",
+    "premiumNote": "{{count}} more exercises (UZ → EN, fill the gap, dictation) are open to enrolled students.",
+    "backToMap": "Back to all days",
+    "again": "Do it again"
+  },
+  "critical": {
+    "title": "Critical Thinking",
+    "subtitle": "Detective game",
+    "stars": "stars",
+    "points": "points",
+    "solved": "solved",
+    "leaderboard": "Leaderboard",
+    "howTo": "Each case: a short text and 8 questions — analyze, compare, reason and conclude. Get at least ⭐ to open the next case.",
+    "case": "Case {{n}}",
+    "notPlayed": "Not played yet",
+    "locked": "Get ⭐ in the previous case",
+    "components": {
+      "analyzing": "Analyzing",
+      "comparing": "Comparing",
+      "reasoning": "Reasoning",
+      "conclusion": "Conclusion"
+    },
+    "rules": "{{count}} questions, {{seconds}} seconds each. A right answer is 10 points, up to +5 for speed.",
+    "start": "Start",
+    "text": "Text",
+    "timeUp": "Time is up",
+    "seeResult": "See result",
+    "needStar": "You need at least 4 right answers to open the next case.",
+    "badgeText": "You solved all 9 cases!",
+    "byComponent": "By skill",
+    "nextCase": "Next case",
+    "tryAgain": "Try again",
+    "allCases": "All cases",
+    "you": "you",
+    "noLeaders": "Nobody has played yet. Be the first!",
+    "leaderNote": "Ranked by the sum of your best score in each case."
+  },
+  "practice": {
+    "vocabReady": "Beginner 1000 · Enterprise 3",
+    "readingReady": "Books",
+    "sections_one": "{{count}} section",
+    "sections_other": "{{count}} sections",
+    "sets_one": "{{count}} set",
+    "sets_other": "{{count}} sets",
+    "books_one": "{{count}} book",
+    "books_other": "{{count}} books"
+  },
+  "games": {
+    "detective": "Analyze a text, compare, find reasons and conclude · 9 cases",
+    "debate": "Sort arguments, pick the strongest evidence, reach a fair conclusion · 10 debates",
+    "gym": "9 activities: opinions, reasons, examples and evaluating arguments · for IELTS Speaking/Writing"
+  },
+  "debate": {
+    "subtitle": "Arguments and evidence",
+    "howTo": "Each debate starts with a motion: 1) sort 6 statements, 2) pick the strongest evidence, 3) choose a balanced conclusion. Get at least ⭐ to open the next debate.",
+    "number": "Debate {{n}}",
+    "motion": "Motion",
+    "stages": {
+      "sort": "Sort",
+      "evidence": "Strongest evidence",
+      "conclusion": "Fair conclusion"
+    },
+    "stageText": {
+      "sort": "Mark 6 statements as 👍 For, 👎 Against or 🚫 Not relevant (6 points).",
+      "evidence": "Choose the argument based on evidence (2 points).",
+      "conclusion": "Choose the balanced conclusion that considers both sides (2 points)."
+    },
+    "sides": {
+      "for": "For",
+      "against": "Against",
+      "irrelevant": "Not relevant"
+    },
+    "statement": "Statement {{n}} / {{total}}",
+    "why": "Why:",
+    "board": "Board",
+    "toEvidence": "Go to strongest evidence",
+    "toConclusion": "Go to conclusion",
+    "hint": {
+      "evidence": "Find the one based on facts, not an opinion or a logical mistake.",
+      "conclusion": "Avoid extreme answers: think about both sides."
+    },
+    "needStar": "You need at least 5 points to open the next debate.",
+    "badgeText": "You finished all 10 debates!",
+    "next": "Next debate",
+    "all": "All debates"
+  },
+  "battle": {
+    "title": "Live 1 vs 1 duel",
+    "subtitle": "{{questions}} questions, {{time}} seconds each. You both get the same questions.",
+    "card": "Live 1-vs-1 duels with classmates: words and grammar. If nobody is online, the 🤖 Robot plays.",
+    "online_one": "{{count}} online",
+    "online_other": "{{count}} online",
+    "play": "Play",
+    "from": "Questions from",
+    "type": "Battle type",
+    "sources": {
+      "a1": "A1 Words",
+      "enterprise": "Enterprise",
+      "custom": "Teacher's words"
+    },
+    "sourceText": {
+      "a1": "1000 words + A1 grammar",
+      "enterprise": "Enterprise 3 words + B1 grammar"
+    },
+    "modes": {
+      "mixed": "Mixed",
+      "vocab": "Vocab",
+      "grammar": "Grammar"
+    },
+    "find": "Find an opponent",
+    "waiting": "Waiting for a battle",
+    "join": "Join",
+    "invite": "{{name}} challenges you!",
+    "rules": "A right answer is 100 points plus up to 50 for speed. Leave, or miss 2 questions in a row, and you lose.",
+    "nobody": "Nobody is online right now — anyone who opens the app will see you",
+    "searching": "Looking for an opponent…",
+    "cancel": "Cancel",
+    "robot": "Robot",
+    "vs": "Battle with {{name}}",
+    "you": "You",
+    "question": "Question {{n}} / {{total}}",
+    "prompts": {
+      "meaning": "What does it mean?",
+      "english": "Choose the English word",
+      "grammar": "Choose the correct answer"
+    },
+    "timeUp": "⏰ Time's up!",
+    "both": "Both answered…",
+    "waitingOpp": "Waiting for your opponent…",
+    "hurry": "⚡ Your opponent has answered! Hurry up!",
+    "leave": "Leave battle",
+    "leaveConfirm": "If you leave, your opponent wins. Leave the battle?",
+    "win": "You win!",
+    "lose": "You lose",
+    "draw": "Draw",
+    "reasons": {
+      "completed": {
+        "win": "You scored more points.",
+        "lose": "Your opponent scored more points.",
+        "draw": "Same score and same time!"
+      },
+      "faster": {
+        "win": "Same score, but you were faster!",
+        "lose": "Same score, but your opponent was faster."
+      },
+      "afk": {
+        "win": "Your opponent stopped answering.",
+        "lose": "You missed {{afk}} questions in a row."
+      },
+      "both_afk": {
+        "draw": "Nobody answered. The battle ended."
+      },
+      "left": {
+        "win": "Your opponent left the battle.",
+        "lose": "You left the battle."
+      },
+      "disconnected": {
+        "win": "Your opponent disconnected.",
+        "lose": "You lost connection."
+      }
+    },
+    "correctTime": "{{correct}} correct · {{time}} s",
+    "again": "Battle again",
+    "lobby": "Back to lobby",
+    "review": "Review your mistakes",
+    "yours": "yours",
+    "noAnswer": "no answer",
+    "offline": "Couldn't connect to the battle server.",
+    "leaderboard": "Battle leaderboard",
+    "noLeaders": "Nobody has battled yet. Be the first!",
+    "rowText": "{{wins}} wins · 🤖 {{robot}} · {{battles}} battles",
+    "leaderNote": "Ranked by wins against classmates, then total points.",
+    "tapToOpen": "tap to open",
+    "noOpponent": "No opponent found",
+    "robotQuestion": "Nobody joined within a minute. Play the 🤖 Robot?",
+    "playRobot": "Yes, play the Robot",
+    "keepWaiting": "Wait 1 more minute",
+    "notified_one": "{{count}} online student was notified",
+    "notified_other": "{{count}} online students were notified",
+    "wordsCount_one": "{{count}} word",
+    "wordsCount_other": "{{count}} words"
+  },
+  "gym": {
+    "completed": "completed",
+    "attempts": "attempts",
+    "average": "average",
+    "myProgress": "My progress",
+    "teacher": "Teacher",
+    "chooseLevel": "Difficulty level",
+    "levels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "levelText": {
+      "beginner": "guided",
+      "intermediate": "independent",
+      "advanced": "challenge + timer"
+    },
+    "assigned": "Assigned by your teacher",
+    "due": "Due: {{date}}",
+    "bestScore": "Best score: {{score}}%",
+    "objective": "Objective",
+    "instructions": "How it works",
+    "sets": "Sets",
+    "grades": "Grade {{grades}}",
+    "statement": "Statement",
+    "notesOk": "Short notes are fine — you'll turn them into sentences later.",
+    "submit": "Check",
+    "checking": "Checking…",
+    "next": "Next",
+    "back": "Back",
+    "timeUp": "Time's up — your answers are kept and you can still submit.",
+    "improving": "Your previous answers are loaded — improve them and submit again.",
+    "complete": "Activity complete!",
+    "sentToTeacher": "Your teacher will also look at some of your original ideas.",
+    "bySkill": "By skill",
+    "languageNote": "Language (grammar) is scored separately and never lowers your thinking score.",
+    "feedback": "Feedback",
+    "improve": "Improve my answers",
+    "otherSets": "Other sets",
+    "backToGym": "Back to the Gym",
+    "teacherComment": "Teacher's comment",
+    "yourAnswers": "Your answers",
+    "currentLevel": "Current level",
+    "strongest": "Strongest",
+    "toImprove": "To improve",
+    "badges": "Badges",
+    "activities": "Activities",
+    "history": "History",
+    "noHistory": "No activities yet.",
+    "teacherWillReview": "Original idea — your teacher will review it",
+    "teacherChanged": "Changed by your teacher",
+    "model": "Model answer",
+    "learnFromIt": "Model answers and explanations",
+    "otherIdeas": "Other possible ideas",
+    "status": {
+      "relevant": "Relevant",
+      "needs_development": "Needs development",
+      "reconsider": "Reconsider"
+    },
+    "dims": {
+      "relevance": "Idea relevance",
+      "reasoning": "Reasoning",
+      "explanation": "Explanation",
+      "example": "Examples",
+      "coherence": "Coherence",
+      "evaluation": "Evaluation",
+      "language": "Language"
+    },
+    "categories": {
+      "personal": "Personal",
+      "education": "Education",
+      "society": "Society",
+      "technology": "Technology",
+      "work": "Work",
+      "family": "Family"
+    },
+    "angles": {
+      "individual": "individual",
+      "economic": "economic",
+      "social": "social",
+      "educational": "educational",
+      "cultural": "cultural"
+    },
+    "opinions": {
+      "strongly_agree": "Strongly agree",
+      "agree": "Agree",
+      "disagree": "Disagree",
+      "strongly_disagree": "Strongly disagree"
+    },
+    "titles": {
+      "why_ladder": "The Why Ladder",
+      "argument_builder": "Argument Builder",
+      "example_hunter": "Example Hunter",
+      "three_reasons": "Think of Three Reasons",
+      "reason_ranking": "Reason Ranking Game",
+      "missing_link": "Find the Missing Link",
+      "five_perspectives": "One Topic, Five Perspectives",
+      "argument_auction": "Argument Auction",
+      "weak_argument": "Spot the Weak Argument"
+    },
+    "objectives": {
+      "why_ladder": "Turn an opinion into a complete argument with a reason, an explanation and an example.",
+      "argument_builder": "Organise arguments with PEEL: Point, Explanation, Example, Link.",
+      "example_hunter": "Find and write examples that really support an opinion.",
+      "three_reasons": "Find three reasons from different angles.",
+      "reason_ranking": "Rank reasons from strongest to weakest and justify your choice.",
+      "missing_link": "Find the missing logical step between a reason and a claim.",
+      "five_perspectives": "Look at one topic from five perspectives.",
+      "argument_auction": "Invest 100 virtual coins in the strongest arguments.",
+      "weak_argument": "Spot weak reasoning and make it stronger."
+    },
+    "instructionText": {
+      "why_ladder": "1. Choose your opinion.\n2. Why? — write your reason (notes are fine).\n3. Explain how the reason supports your opinion.\n4. Give a real-life example.\n5. The app combines everything into one argument — edit it.\n6. Check yourself.",
+      "argument_builder": "Put four sentences in the right order (tap them). Then write your own PEEL argument.",
+      "example_hunter": "Choose the best example, say why, mark the others as weak or unrelated, then write your own.",
+      "three_reasons": "Write three DIFFERENT reasons (notes are fine). Advanced sets are timed. Then develop your strongest one.",
+      "reason_ranking": "Use ▲▼ to rank five reasons from strongest to weakest, then explain your top choice.",
+      "missing_link": "Find the bridge between each claim and reason: Beginner — choose, Intermediate — choose and explain, Advanced — write it yourself.",
+      "five_perspectives": "Give at least one advantage and one disadvantage for each perspective, then choose and justify the most important one.",
+      "argument_auction": "You have 100 virtual coins (not real money). Bid on the strongest arguments and explain your choices.",
+      "weak_argument": "In each pair, find the stronger argument and the weakness of the other. Then rewrite a weak argument."
+    },
+    "why": {
+      "opinion": "Opinion",
+      "reason": "Reason",
+      "explanation": "Explanation",
+      "example": "Example",
+      "final": "Argument",
+      "reflection": "Reflection",
+      "opinionQ": "Do you agree with this statement?",
+      "opinionHint": "There is no right or wrong opinion.",
+      "reasonQ": "Why do you think so?",
+      "reasonPh": "e.g. practise new words",
+      "explanationQ": "How does this reason support your opinion?",
+      "explanationHint": "Try to write complete sentences.",
+      "yourReason": "Your reason",
+      "exampleQ": "Give a real-life example",
+      "exampleHint": "Choose a category, then be specific: who, where, when.",
+      "finalQ": "Your complete argument",
+      "finalHint": "Your answers are combined into one paragraph — read and improve it.",
+      "rebuild": "Rebuild from my answers",
+      "reflectionQ": "Check yourself",
+      "reflectionHint": "Evaluate your own answers.",
+      "reflect": {
+        "relevant": "Is your reason relevant?",
+        "develops": "Does your explanation develop your reason?",
+        "supports": "Does your example support your argument?"
+      },
+      "yes": "Yes",
+      "not_sure": "Not sure",
+      "goBack": "If you're not sure, press Back and improve that part."
+    },
+    "peel": {
+      "point": "Point",
+      "explanation": "Explanation",
+      "example": "Example",
+      "link": "Link",
+      "tapBelow": "tap a sentence below",
+      "orderHint": "Tap the sentences in the right order. Tap a placed sentence to remove it.",
+      "own": "Your own PEEL argument",
+      "intro": "PEEL: the main idea (Point), why (Explanation), a real example (Example) and back to the topic (Link)."
+    },
+    "hunter": {
+      "best": "Which example best supports the statement?",
+      "why": "Why is it relevant?",
+      "whyHint": "e.g. it is specific (who, when) and shows a result.",
+      "others": "What about the other examples?",
+      "othersHint": "Weak — on topic but too general. Unrelated — not connected to the topic.",
+      "weak": "Weak",
+      "unrelated": "Unrelated",
+      "best_": "Best",
+      "own": "Your own example",
+      "ownHint": "Choose a category and write a specific example."
+    },
+    "three": {
+      "title": "Three different reasons",
+      "timed": "You have {{min}} minutes.",
+      "angles": "Think from different angles",
+      "reason": "Reason",
+      "timeUp": "Time's up! Now choose your strongest reason.",
+      "strongest": "Which reason is the strongest?",
+      "develop": "Develop it into a complete argument",
+      "developHint": "Reason → explanation → example."
+    },
+    "rank": {
+      "title": "Rank the reasons",
+      "hint": "Use ▲▼ to move the strongest to the top.",
+      "strongest": "Strongest",
+      "weakest": "Weakest",
+      "criteria": "A strong reason is relevant, logical, important for many people and supported by evidence.",
+      "why": "Why did you choose this as your strongest argument?"
+    },
+    "link": {
+      "claim": "Claim",
+      "reason": "Reason",
+      "ownWords": "Explain in your own words"
+    },
+    "five": {
+      "individual": "Individual",
+      "family": "Family",
+      "education": "Education",
+      "society": "Society",
+      "government": "Government",
+      "advantage": "Advantage",
+      "disadvantage": "Disadvantage",
+      "explain": "Explanation or example (optional)",
+      "important": "Which perspective is most important, and why?",
+      "done": "{{done}} / {{total}} perspectives completed"
+    },
+    "auction": {
+      "hint": "Each tap is 10 coins. Coins are only for this auction and reset to 100 every time.",
+      "hintBeginner": "A strong argument is relevant, gives a reason and evidence. Be careful with generalisations like 'all' or 'always'. Each tap is 10 coins.",
+      "portfolio": "Your portfolio: {{count}} arguments",
+      "empty": "You haven't bought anything yet.",
+      "why": "Why did you invest in these arguments?",
+      "strong": "Strong",
+      "medium": "Medium",
+      "weak": "Weak"
+    },
+    "weak": {
+      "which": "Which argument is stronger?",
+      "whatsWrong": "What is wrong with the weaker one?",
+      "explain": "Why? (in your own words)",
+      "rewrite": "Rewrite the weak argument to make it stronger",
+      "rewriteHint": "Add a reason and avoid words like 'everyone' or 'never'.",
+      "pair": "Pair {{n}}",
+      "stronger": "stronger:"
+    }
+  },
+  "teacher": {
+    "students": "Students",
+    "toReview": "to review",
+    "class": "Class",
+    "assign": "Assign",
+    "noStudents": "No student has done an activity yet.",
+    "studentLine": "{{attempts}} attempts · {{activities}} activities · average {{average}}%",
+    "flags": {
+      "justification": "Struggles with justification",
+      "examples": "Struggles with examples",
+      "evaluation": "Struggles with evaluation"
+    },
+    "classSkills": "Class skills",
+    "struggling": "Students who need help",
+    "activityLine": "{{students}} students · {{attempts}} attempts",
+    "newAssignment": "New assignment",
+    "anySet": "Any set",
+    "notePh": "Note (e.g. by Friday)",
+    "due": "Due date",
+    "assignBtn": "Assign to everyone",
+    "current": "Active assignments",
+    "noAssignments": "No assignments yet.",
+    "overTime": "Scores over time",
+    "responses": "Responses",
+    "reviewed": "reviewed",
+    "needsReview": "needs review",
+    "changeStatus": "Review the statuses",
+    "comment": "Comment",
+    "commentPh": "Write a comment for the student…",
+    "saveReview": "Save",
+    "saved": "Saved",
+    "openFull": "Open in full",
+    "requests": "Requests",
+    "waiting": "Waiting requests",
+    "noRequests": "No new requests ✅",
+    "approve": "Approve",
+    "reject": "Reject",
+    "approvedList": "Approved students",
+    "search": "Search by name or class",
+    "revoke": "Remove access",
+    "revokeConfirm": "Close the app for this student?"
+  },
+  "access": {
+    "formTitle": "Teacher approval needed",
+    "formText": "Only students approved by the teacher can use {{school}}. Send your name and class.",
+    "again": "Your previous request was not approved. Check your details and send it again.",
+    "name": "First name and surname",
+    "group": "Class (e.g. 10-A)",
+    "send": "Send request",
+    "badInput": "Type your full name (at least 3 letters) and your class.",
+    "pendingTitle": "Request sent ⏳",
+    "pendingText": "Once your teacher approves it, the app opens by itself and the bot sends you a message.",
+    "check": "Check",
+    "toChat": "Back to the bot",
+    "rejectedTitle": "Request not approved",
+    "rejectedText": "If this is a mistake, you can send a new request when the timer below ends."
+  },
+  "certificate": {
+    "title": "Congratulations, course finished!",
+    "text": "Your certificate will arrive in the bot chat as a PDF.",
+    "get": "Get my certificate",
+    "sent": "Sent to the bot chat ✓"
+  },
+  "grammar": {
+    "passedTopics": "Topics passed (mini test ≥ 80%)",
+    "topicsPassed": "{{done}}/{{total}} topics passed",
+    "mixed": "Mixed practice",
+    "mixedText": "{{count}} mixed questions from every topic in the chosen units.",
+    "start": "Start",
+    "unitPage": "Unit practice and test",
+    "practise": "Practise · {{count}} questions",
+    "miniTest": "Mini test · {{count}} questions (pass {{pass}}%)",
+    "best": "best {{best}}%",
+    "prev": "Previous",
+    "nextTopic": "Next topic",
+    "unitPractice": "Text practice · {{count}}",
+    "unitTest": "Unit test · {{count}} questions (pass {{pass}}%)",
+    "check": "Check",
+    "next": "Next",
+    "finish": "Finish",
+    "skip": "Skip",
+    "submit": "Submit test",
+    "practiceDone": "{{right}} of {{total}} correct!",
+    "takeTest": "Take the mini test",
+    "again": "Try again",
+    "right": "Correct!",
+    "wrong": "Not quite",
+    "partly": "Partly correct · {{percent}}%",
+    "answer": "Correct answer",
+    "findError": "1. Tap the wrong word",
+    "fixWith": "2. Replace it with",
+    "delete": "delete",
+    "writeHere": "Write your answer here",
+    "order": "Tap the words in the right order",
+    "test": "Mini test",
+    "result": "{{correct}} of {{total}} correct",
+    "passed": "Topic passed",
+    "notPassed": "You need {{pass}}% to pass — try again",
+    "back": "Back",
+    "review": "Review",
+    "ready": "Enterprise 3 · 25 units"
+  },
+  "sections": {
+    "resources": {
+      "title": "Resources",
+      "empty": "Your teacher hasn't added resources yet.",
+      "open": "Open",
+      "kinds": {
+        "link": "Link",
+        "video": "Video",
+        "audio": "Audio",
+        "pdf": "PDF",
+        "note": "Note"
+      }
+    },
+    "practice": {
+      "title": "Practice sets",
+      "fromTeacher": "From your teacher",
+      "questions": "{{count}} questions",
+      "best": "Best: {{score}}%",
+      "start": "Start",
+      "submit": "Check answers",
+      "score": "Your score: {{score}}%",
+      "again": "Try again",
+      "back": "Back to sets",
+      "answered": "{{done}} of {{total}} answered",
+      "empty": "No practice sets yet.",
+      "correct": "Correct",
+      "wrong": "Not quite",
+      "answer": "Answer: {{answer}}",
+      "continue": "Continue",
+      "topics_one": "{{count}} topic",
+      "topics_other": "{{count}} topics"
+    },
+    "marathons": {
+      "title": "Marathons",
+      "empty": "No marathons yet. Your teacher will start one soon.",
+      "days": "{{count}} days",
+      "participants": "{{count}} participants",
+      "join": "Join the marathon",
+      "day": "Day {{day}}",
+      "locked": "Opens on day {{day}}",
+      "done": "Done",
+      "markDone": "I did today's tasks",
+      "progress": "{{done}} of {{total}} days",
+      "prize": "Prize",
+      "points": "+{{points}} points a day",
+      "openSet": "Open practice",
+      "openLink": "Open link",
+      "battle": "Battle — live duels",
+      "battleText": "1-vs-1 word duels with classmates",
+      "kinds": {
+        "tasks": "Daily tasks",
+        "streak": "Days in a row",
+        "points": "Points race",
+        "collection": "Finish a section"
+      },
+      "rules": {
+        "streak": "Practise anything {{days}} days in a row.",
+        "points": "Whoever earns the most points by {{ends}} wins.",
+        "collection": "Learn all {{goal}} words before {{ends}}."
+      },
+      "mine": {
+        "tasks": "{{value}} of {{goal}} days done",
+        "streak": "{{value}} of {{goal}} days in a row",
+        "points": "Your points: {{value}}",
+        "collection": "{{value}} of {{goal}} words learned"
+      },
+      "go": "Practise now",
+      "standings": "Standings"
+    },
+    "leaderboard": {
+      "title": "Leaderboard",
+      "week": "This week",
+      "month": "This month",
+      "all": "All time",
+      "points": "{{points}} pts",
+      "you": "You",
+      "empty": "No points yet. Finish lessons, practice sets and marathon days to get on the board!",
+      "how": "Points: lesson 10 · activity 2 · practice set up to 20 · marathon day 10"
+    },
+    "closed": {
+      "title": "The app is paused",
+      "text": "{{school}}'s subscription has ended. Your progress is safe — everything reopens as soon as your teacher renews it.",
+      "toChat": "Back to the bot"
+    },
+    "learning": "You are learning: {{language}}"
+  },
+  "collections": {
+    "kinds": {
+      "word_path": "Words day by day",
+      "word_units": "Word games by unit",
+      "forms": "Forms table",
+      "embed": "Interactive activity"
+    },
+    "question": "Question {{n}} of {{total}}",
+    "card": "Card {{n}} of {{total}}",
+    "whichWord": "Which word is it?",
+    "meaning": "What does it mean?",
+    "writeForm": "Write the form",
+    "writeWord": "Write the word",
+    "letters": "{{count}} letters",
+    "rightAnswer": "Right answer",
+    "next": "Next",
+    "check": "Check",
+    "tapToFlip": "Tap the card to see the answer",
+    "dontKnow": "Don't know",
+    "know": "I know it",
+    "matchPairs": "Match the pairs",
+    "games": {
+      "flashcards": {
+        "name": "Flashcards",
+        "text": "Flip the card, say if you knew it"
+      },
+      "quiz": {
+        "name": "Quiz",
+        "text": "Pick the right meaning"
+      },
+      "reverse": {
+        "name": "Reverse",
+        "text": "Meaning → the word"
+      },
+      "match": {
+        "name": "Match",
+        "text": "Join words with meanings"
+      },
+      "typing": {
+        "name": "Spelling",
+        "text": "Type the word yourself"
+      }
+    },
+    "learnedHint": "A word counts as learned after a right answer; a mistake brings it back.",
+    "battleText": "Play these words against a classmate",
+    "openOutside": "Open in the browser",
+    "empty": "Your teacher hasn't added anything here yet.",
+    "learn": "Learn",
+    "units": "Units",
+    "mixed": "All units together",
+    "revision": "Revision",
+    "mistakesCount_one": "{{count}} word to repeat",
+    "mistakesCount_other": "{{count}} words to repeat",
+    "practise": "Practise",
+    "search": "Search…",
+    "translation": "Translation",
+    "nothingHere": "Nothing to practise here yet.",
+    "materials": "Course materials",
+    "continue": "Continue",
+    "mixedTitle": "Mixed",
+    "direction": "Direction",
+    "chooseGame": "Choose a game",
+    "showWords": "Show the word list",
+    "hideWords": "Hide the word list",
+    "fillGap": "Fill the gap",
+    "step1": "Step 1 of 2 · Flashcards",
+    "step2": "Step 2 of 2 · Quiz",
+    "pathLine": "{{per}} words a day · {{days}}-day path",
+    "unitsLine_one": "Word games for {{count}} unit",
+    "unitsLine_other": "Word games for {{count}} units",
+    "vocab": {
+      "learn": {
+        "name": "Flashcards + Quiz",
+        "text": "Flip cards to learn, then a quiz"
+      },
+      "gap": {
+        "name": "Fill the Gap",
+        "text": "Pick the word that completes the sentence"
+      },
+      "match": {
+        "name": "Match Pairs",
+        "text": "Match 6 words and translations fast"
+      },
+      "spelling": {
+        "name": "Spelling Sprint",
+        "text": "Type the word from its translation · 60 s"
+      }
+    }
+  }
+}

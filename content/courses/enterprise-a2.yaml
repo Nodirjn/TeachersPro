@@ -1,0 +1,166 @@
+# Enterprise A2 — pilot private course.
+# Load with:  uv run python -m app.cli content load ../content/courses
+# Format reference: docs/content-format.md
+#
+# Adding a video: upload it to Mux with a *signed* playback policy, then set
+#   video:
+#     provider: mux
+#     id: <PLAYBACK_ID>
+#     duration: "18:24"
+
+slug: enterprise-a2
+title: Enterprise A2
+subtitle: Elementary English based on the Enterprise coursebook
+description: >
+  A three-month course that follows the Enterprise A2 coursebook. Every lesson has a
+  short video explanation followed by vocabulary, grammar and speaking practice.
+level: A2
+cover_url: /covers/enterprise-a2.svg
+access: private
+duration_days: 90
+sequential: true
+published: true
+position: 1
+
+units:
+  - number: 1
+    title: People and lifestyles
+    lessons:
+      - number: 1
+        title: Meet the family
+        free_preview: true
+        activities:
+          - key: vocab
+            kind: vocabulary
+            title: Vocabulary Practice
+            questions:
+              - id: q1
+                prompt: My mother's brother is my ___.
+                options: [cousin, uncle, nephew]
+                answer: 1
+                explanation: Your parent's brother is your uncle.
+              - id: q2
+                prompt: My aunt's children are my ___.
+                options: [cousins, grandparents, brothers]
+                answer: 0
+      - number: 2
+        title: Daily routines
+        activities:
+          - key: grammar
+            kind: grammar
+            title: Grammar Practice
+            questions:
+              - id: q1
+                prompt: She ___ to work every day.
+                options: [go, goes, going]
+                answer: 1
+                explanation: Present simple, third person singular adds -s/-es.
+              - id: q2
+                prompt: They ___ breakfast at 7 o'clock.
+                options: [has, have, having]
+                answer: 1
+
+  - number: 2
+    title: Shopping
+    lessons:
+      - number: 1
+        title: At the shops
+        activities:
+          - key: vocab
+            kind: vocabulary
+            title: Vocabulary Practice
+            questions:
+              - id: q1
+                prompt: You buy bread at the ___.
+                options: [baker's, butcher's, chemist's]
+                answer: 0
+      - number: 2
+        title: How much is it?
+        activities:
+          - key: grammar
+            kind: grammar
+            title: Grammar Practice
+            questions:
+              - id: q1
+                prompt: How ___ apples do you want?
+                options: [much, many, any]
+                answer: 1
+                explanation: Use "many" with countable nouns.
+
+  - number: 3
+    title: A trip
+    lessons:
+      - number: 1
+        title: Getting ready to travel
+      - number: 2
+        title: At the airport
+      - number: 3
+        title: Travel plans
+        description: Talking about future plans with "be going to" and the present continuous.
+        activities:
+          - key: vocab
+            kind: vocabulary
+            title: Vocabulary Practice
+            questions:
+              - id: q1
+                prompt: You show your ___ at passport control.
+                options: [passport, boarding pass, suitcase]
+                answer: 0
+              - id: q2
+                prompt: A ticket for going and coming back is a ___ ticket.
+                options: [single, return, one-way]
+                answer: 1
+          - key: grammar
+            kind: grammar
+            title: Grammar Practice
+            questions:
+              - id: q1
+                prompt: We ___ visit Samarkand next summer.
+                options: [are going to, going to, go to]
+                answer: 0
+                explanation: "be going to + verb for plans: we are going to visit."
+              - id: q2
+                prompt: I ___ to Tashkent tomorrow. I've already got the ticket.
+                options: [fly, am flying, flew]
+                answer: 1
+                explanation: Present continuous for fixed arrangements.
+          - key: worksheet
+            kind: worksheet
+            title: Worksheet (PDF)
+            file_key: worksheets/enterprise-a2/unit-3-lesson-3.pdf
+          - key: speaking
+            kind: speaking
+            title: Speaking Task
+            prompt: Talk about a trip you are planning. Where are you going? Who with? What are you going to do there?
+            max_seconds: 120
+          - key: quiz
+            kind: quiz
+            title: Quick Quiz
+            questions:
+              - id: q1
+                prompt: Choose the correct sentence.
+                options:
+                  - She are going to travel.
+                  - She is going to travel.
+                  - She going to travel.
+                answer: 1
+      - number: 4
+        title: On holiday
+      - number: 5
+        title: Review
+
+  - number: 4
+    title: Work
+    lessons:
+      - number: 1
+        title: Jobs and workplaces
+      - number: 2
+        title: A day at work
+
+  - number: 5
+    title: Health and fitness
+    lessons:
+      - number: 1
+        title: Healthy habits
+      - number: 2
+        title: At the doctor's

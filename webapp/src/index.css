@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #f6f2fd;
+  --color-surface: #ffffff;
+  --color-ink: #261c3c;
+  --color-ink-soft: #6b6082;
+  --color-line: #ebe4f8;
+
+  --color-brand-50: #f4effd;
+  --color-brand-100: #ebe2fb;
+  --color-brand-200: #d8c7f7;
+  --color-brand-300: #bda1f1;
+  --color-brand-400: #a07be8;
+  --color-brand-500: #8a5ce0;
+  --color-brand-600: #7647d0;
+  --color-brand-700: #6236b3;
+
+  --color-success: #2fb36d;
+  --shadow-card: 0 6px 24px -10px rgb(98 54 179 / 0.22), 0 1px 2px rgb(98 54 179 / 0.06);
+}
+
+@layer base {
+  :root {
+    --fs-top: 0px; /* room for Telegram's buttons in full screen */
+  }
+  :root.tg-fs {
+    --fs-top: calc(var(--tg-safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px));
+  }
+  :root.tg-fs body {
+    padding-top: var(--fs-top);
+  }
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    background-image:
+      radial-gradient(1200px 400px at 100% -10%, var(--color-brand-100) 0%, transparent 60%),
+      radial-gradient(800px 360px at -20% 0%, var(--color-brand-50) 0%, transparent 55%);
+    background-attachment: fixed;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@utility card {
+  @apply bg-surface rounded-3xl shadow-card;
+}
+
+@utility pressable {
+  @apply transition-transform duration-150 active:scale-[0.98];
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-6px);
+  }
+  40%,
+  80% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    transform: translateY(-120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* pdf.js text layer: invisible words over the page picture (tap to translate, select). */
+.textLayer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  line-height: 1;
+  text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  z-index: 2;
+}
+.textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: pointer;
+  transform-origin: 0% 0%;
+}
+.textLayer span.markedContent {
+  top: 0;
+  height: 0;
+}
+.textLayer span.hl {
+  background: rgb(250 204 21 / 0.38);
+  border-radius: 2px;
+}
+.textLayer ::selection {
+  background: rgb(59 130 246 / 0.3);
+}

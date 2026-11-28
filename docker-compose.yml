@@ -1,0 +1,62 @@
+# Production stack for a single DigitalOcean Droplet.
+#   cp .env.example .env   # fill in values
+#   docker compose up -d --build
+name: ustozpro
+
+services:
+  caddy:
+    build: ./webapp
+    restart: unless-stopped
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN:?set DOMAIN in .env}
+      EXTRA_DOMAINS: ${EXTRA_DOMAINS:-}
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [backend]
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      ENVIRONMENT: production
+      BOT_MODE: webhook
+      DEV_AUTH_ENABLED: "false"
+      WEBHOOK_BASE_URL: https://${DOMAIN}
+      WEBAPP_URL: https://${DOMAIN}
+      APP_RELEASE: ${APP_RELEASE:-}  # new value on every deploy (scripts/deploy.sh)
+      CORS_ORIGINS: https://${DOMAIN}
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      TTS_CACHE_DIR: /data/tts
+      READING_DIR: /data/reading
+    volumes:
+      - ./content:/content:ro  # course YAML, loaded with the CLI
+      - tts_cache:/data/tts  # pronunciation audio, made once per word
+      - reading_files:/data/reading  # teachers' reading PDFs (served only to assigned students)
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-ustozpro}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-ustozpro}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  caddy_data:
+  caddy_config:
+  pg_data:
+  reading_files:
+  tts_cache:

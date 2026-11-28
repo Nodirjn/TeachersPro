@@ -1,0 +1,32 @@
+# DOMAIN comes from the environment (docker-compose). Caddy obtains HTTPS certificates
+# automatically, which Telegram requires for Mini Apps and webhooks.
+# EXTRA_DOMAINS (optional, space-separated): old addresses that keep working, e.g. the
+# previous sslip.io name, so buttons in old Telegram messages still open the app.
+{$DOMAIN:localhost} {$EXTRA_DOMAINS} {
+	encode zstd gzip
+
+	@backend path /api/* /bot/* /health
+	handle @backend {
+		reverse_proxy backend:8000
+	}
+
+	handle {
+		root * /srv
+		# Hashed assets can be cached forever; index.html must always be fresh.
+		@assets path /assets/*
+		header @assets Cache-Control "public, max-age=31536000, immutable"
+		# Every other address (/, /verbs, /reading/...) is index.html: never keep an old copy,
+		# so phones get a new release right after a deploy.
+		@page not path /assets/*
+		header @page Cache-Control "no-cache, no-store, must-revalidate"
+		try_files {path} /index.html
+		file_server
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		-Server
+	}
+}

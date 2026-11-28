@@ -1,0 +1,96 @@
+# Critical Thinking Gym — 4. Think of Three Reasons
+# Students list three DIFFERENT reasons (notes are fine), within a time limit at
+# higher levels, then develop the strongest one. ideas: answer bank tagged with a
+# dimension (individual, economic, social, educational, cultural) so two reasons from
+# the same idea can be spotted.
+
+activity: three_reasons
+sets:
+  - id: tr-free-university
+    title: Free university
+    topic: Education
+    grades: [10, 11]
+    level: beginner
+    seconds: 0
+    statement: University education should be free for everyone.
+    keywords: [university, free, education, student, money, pay, fee, cost, job, family, country, government, tax, degree]
+    ideas:
+      - dimension: economic
+        keywords: [money, poor, afford, cost, fee, loan, debt, family, rich, price]
+        idea: Poor families could afford higher education.
+      - dimension: social
+        keywords: [equal, fair, chance, opportunity, everyone, same, rich, poor]
+        idea: It gives everyone an equal chance in life.
+      - dimension: educational
+        keywords: [educated, knowledge, skill, doctor, engineer, teacher, learn, study]
+        idea: The country would have more educated workers.
+      - dimension: individual
+        keywords: [dream, career, choose, future, job, talent]
+        idea: Talented students can follow their dreams, not their wallets.
+      - dimension: economic
+        keywords: [tax, taxes, government, expensive, budget, pay for]
+        idea: Taxpayers would have to pay a very high cost.
+    model: >-
+      The strongest reason is fairness. If university is free, a talented student from
+      a poor village has the same chance as a rich student in the capital. As a result,
+      jobs like doctors and engineers are given to the best students, not only to those
+      whose parents can pay.
+
+  - id: tr-four-day-week
+    title: A four-day school week
+    topic: School life
+    grades: [10, 11]
+    level: intermediate
+    seconds: 240
+    statement: Schools should change to a four-day week.
+    keywords: [school, week, day, four, five, study, rest, family, teacher, parents, work, time, learn, tired]
+    ideas:
+      - dimension: individual
+        keywords: [rest, tired, sleep, stress, health, energy, relax]
+        idea: Students would be less tired and stressed.
+      - dimension: social
+        keywords: [family, friends, parents, together, weekend]
+        idea: More time with family.
+      - dimension: educational
+        keywords: [learn, lesson, forget, longer, less time, results, exam]
+        idea: Longer school days could make learning harder.
+      - dimension: economic
+        keywords: [money, cost, electricity, transport, bus, save, parents work, childcare]
+        idea: Schools save on transport and electricity; parents may need childcare.
+      - dimension: cultural
+        keywords: [hobby, club, sport, music, art, volunteer, culture]
+        idea: Time for hobbies, clubs and culture.
+    model: >-
+      My strongest reason is students' wellbeing. With a three-day weekend, students
+      could rest and come back to school with more energy. This means they would
+      concentrate better on four full days than on five tired ones.
+
+  - id: tr-tourism
+    title: Tourism
+    topic: Society
+    grades: [11]
+    level: advanced
+    seconds: 180
+    statement: Tourism does more harm than good to historic cities.
+    keywords: [tourism, tourist, city, historic, history, money, job, crowd, price, culture, building, local, people, hotel, pollution]
+    ideas:
+      - dimension: economic
+        keywords: [money, job, jobs, income, business, hotel, restaurant, economy]
+        idea: Tourism creates jobs and income.
+      - dimension: economic
+        keywords: [price, prices, rent, expensive, housing, cost]
+        idea: Prices and rents rise for local people.
+      - dimension: cultural
+        keywords: [culture, tradition, history, heritage, learn, understand]
+        idea: Visitors learn about history and culture; money can protect monuments.
+      - dimension: social
+        keywords: [crowd, crowded, noise, traffic, local, residents, queue]
+        idea: Crowds make daily life hard for residents.
+      - dimension: individual
+        keywords: [damage, building, rubbish, litter, pollution, destroy]
+        idea: Monuments can be damaged and polluted.
+    model: >-
+      The most important point is the economy. In Samarkand and Bukhara, thousands of
+      families earn a living from hotels, guides and crafts. As a result, tourism money
+      can also pay for restoring old buildings, so careful tourism does more good than
+      harm.

@@ -1,0 +1,406 @@
+{
+  "brand": {
+    "name": "Ustozpro",
+    "tagline": "Dil öğrenme platformu"
+  },
+  "nav": {
+    "home": "Ana sayfa",
+    "course": "Kurs",
+    "practice": "Pratik",
+    "progress": "İlerleme",
+    "more": "Daha fazla"
+  },
+  "home": {
+    "hello": "Merhaba, {{name}}!",
+    "subtitle": "Her gün biraz — öğrenmeye devam!",
+    "continue": "Öğrenmeye devam et",
+    "startLearning": "Öğrenmeye başla",
+    "noCourseTitle": "İlk kursunu seç",
+    "noCourseText": "Ücretsiz kurslara göz at ya da özel bir kursa erişim iste.",
+    "explore": "Kurslara göz at",
+    "tiles": {
+      "myCourse": "Kursum",
+      "extraPractice": "Ek pratik",
+      "dailyTask": "Günün görevi",
+      "marathons": "Maratonlar",
+      "games": "Oyunlar",
+      "myProgress": "İlerlemem",
+      "leaderboard": "Sıralama",
+      "resources": "Kaynaklar"
+    }
+  },
+  "course": {
+    "myCourses": "Kurslarım",
+    "explore": "Kurslara göz at",
+    "units": "Üniteler",
+    "overview": "Genel bakış",
+    "unit": "Ünite {{number}}",
+    "lesson": "Ders {{number}}",
+    "lessons": "Dersler",
+    "materials": "Materyaller",
+    "lessonsCount": "{{count}} ders",
+    "monthOf": "{{total}} ayın {{current}}. ayı",
+    "free": "Ücretsiz",
+    "private": "Özel",
+    "accessUntil": "{{date}} tarihine kadar erişim",
+    "unlimited": "Sınırsız erişim",
+    "join": "Erişim iste",
+    "requestSent": "İstek gönderildi",
+    "pendingText": "İsteğin öğretmen onayını bekliyor. Telegram'dan mesaj alacaksın.",
+    "expiredText": "Erişimin sona erdi. Devam etmek için yeniden iste.",
+    "lockedText": "Bu kurs onaylı öğrencilere açık. İstek gönder, öğretmen inceleyecek.",
+    "joinCourse": "Bir kursa katıl",
+    "noMaterials": "Dersleri açtıkça materyaller burada görünür.",
+    "progressLabel": "{{total}} dersten {{completed}} tanesi"
+  },
+  "lesson": {
+    "activities": "Ders etkinlikleri",
+    "noVideo": "Bu dersin videosu yakında eklenecek.",
+    "markComplete": "Dersi tamamlandı olarak işaretle",
+    "completed": "Tamamlandı",
+    "next": "Sonraki ders",
+    "locked": "Bunu açmak için önceki dersi bitir.",
+    "noActivities": "Bu derste henüz etkinlik yok.",
+    "watchVideo": "Videoyu izle",
+    "videoInChat": "Video bot sohbetinde açılır. İletme ve kaydetme kapalıdır.",
+    "videoSent": "Video bot sohbetine gönderildi.",
+    "goToChat": "Sohbete git",
+    "watchedIt": "Videoyu izledim",
+    "sendFailed": "Video gönderilemedi. Tekrar dene.",
+    "botNotStarted": "Önce botu açıp Başlat'a bas, sonra tekrar dene."
+  },
+  "activity": {
+    "check": "Cevapları kontrol et",
+    "tryAgain": "Tekrar dene",
+    "result": "{{total}} sorudan {{correct}} doğru",
+    "backToLesson": "Derse dön",
+    "download": "Çalışma kâğıdını indir",
+    "markDone": "Tamamlandı olarak işaretle",
+    "done": "Tamamlandı",
+    "speakingHint": "Cevabını sesli mesaj olarak kaydet (en fazla {{minutes}} dk) ve Telegram'dan öğretmene gönder.",
+    "best": "En iyi puan: %{{score}}",
+    "fileUnavailable": "Dosya henüz hazır değil."
+  },
+  "progress": {
+    "title": "İlerlemem",
+    "overview": "Genel bakış",
+    "skills": "Beceri ilerlemesi",
+    "lessonsDone": "Tamamlanan dersler",
+    "activitiesDone": "Tamamlanan etkinlikler",
+    "noData": "Henüz veri yok",
+    "empty": "İlerlemeni görmek için bir kursa başla."
+  },
+  "more": {
+    "title": "Daha fazla",
+    "language": "Uygulama dili",
+    "role": {
+      "admin": "Öğretmen (yönetici)",
+      "student": "Öğrenci"
+    },
+    "about": "{{school}}, kısa dersler ve günlük pratikle öğrenmene yardım eder.",
+    "version": "Sürüm {{version}}",
+    "languageHint": "Bu dilleri öğretmenin seçti."
+  },
+  "soon": {
+    "title": "Yakında",
+    "text": "Bu bölümü hazırlıyoruz. Sonraki güncellemelerden birinde gelecek."
+  },
+  "skills": {
+    "vocabulary": "Kelime",
+    "grammar": "Dilbilgisi",
+    "listening": "Dinleme",
+    "reading": "Okuma",
+    "speaking": "Konuşma",
+    "writing": "Yazma"
+  },
+  "kinds": {
+    "vocabulary": "Kelime",
+    "grammar": "Dilbilgisi",
+    "reading": "Okuma",
+    "listening": "Dinleme",
+    "speaking": "Konuşma",
+    "writing": "Yazma",
+    "quiz": "Test",
+    "worksheet": "Çalışma kâğıdı"
+  },
+  "errors": {
+    "generic": "Bir şeyler ters gitti. Tekrar dene.",
+    "retry": "Tekrar dene",
+    "notFound": "Bulunamadı",
+    "auth": "Lütfen uygulamayı okulunun Telegram botundan aç.",
+    "course_access_required": "Bu dersi açmak için kursa erişimin olmalı.",
+    "lesson_locked": "Bunu açmak için önceki dersi bitir.",
+    "timeout": "Sunucu yanıt vermedi. Bağlantını kontrol edip tekrar dene.",
+    "otherTeacher": "Başka bir öğretmenin öğrencisisin. Uygulamayı öğretmeninin botundan aç.",
+    "emptySection": "Burası henüz boş. Öğretmenin yakında etkinlik ekleyecek 🙂",
+    "sectionOff": "Bu bölüm okulunda kapalı."
+  },
+  "daily": {
+    "title": "Günlük konuşma görevi",
+    "today": "Bugünün görevi",
+    "answer": "Sesli mesajla cevap ver",
+    "answerHint": "Konu bot sohbetine gönderilir. Orada sesli mesajla (en fazla {{minutes}} dk) cevap ver, yapay zekâ saniyeler içinde değerlendirsin.",
+    "sent": "Konu bot sohbetine gönderildi. Orada sesli mesajla cevap ver.",
+    "goToChat": "Sohbete git",
+    "attempts": "Bugünkü denemeler: {{used}} / {{max}}",
+    "limit": "Bugünkü denemelerin bitti. Yeni konu için yarın gel!",
+    "streak": "{{count}} günlük seri",
+    "noStreak": "Serine bugün başla",
+    "best": "Bugünün en iyisi",
+    "lastResult": "Son geri bildirim",
+    "aiOff": "Yapay zekâ kontrolü şu an kapalı — öğretmenin inceleyecek.",
+    "failed": "Konu gönderilemedi. Tekrar dene.",
+    "botNotStarted": "Önce botu açıp Başlat'a bas, sonra tekrar dene.",
+    "week": ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"],
+    "level": "Seviyen",
+    "levelNames": {
+      "A2": "Temel",
+      "B1": "Orta",
+      "B2": "Orta üstü",
+      "C1": "İleri"
+    },
+    "questions": "Şunları düşün",
+    "newTopic": "Seviyene uygun konu hazırlanıyor…"
+  },
+  "practice": {
+    "vocabReady": "Kelime listeleri",
+    "readingReady": "Kitaplar",
+    "sections_one": "{{count}} bölüm",
+    "sections_other": "{{count}} bölüm",
+    "sets_one": "{{count}} set",
+    "sets_other": "{{count}} set",
+    "books_one": "{{count}} kitap",
+    "books_other": "{{count}} kitap"
+  },
+  "access": {
+    "formTitle": "Öğretmen onayı gerekli",
+    "formText": "{{school}} uygulamasını yalnızca öğretmenin onayladığı öğrenciler kullanabilir. Adını ve sınıfını gönder.",
+    "again": "Önceki isteğin onaylanmadı. Bilgilerini kontrol edip tekrar gönder.",
+    "name": "Ad ve soyad",
+    "group": "Sınıf (ör. 10-A)",
+    "send": "İstek gönder",
+    "badInput": "Tam adını (en az 3 harf) ve sınıfını yaz.",
+    "pendingTitle": "İstek gönderildi ⏳",
+    "pendingText": "Öğretmenin onayladığında uygulama kendiliğinden açılır ve bot sana mesaj gönderir.",
+    "check": "Kontrol et",
+    "toChat": "Bota dön",
+    "rejectedTitle": "İstek onaylanmadı",
+    "rejectedText": "Bir hata varsa aşağıdaki süre bitince yeni istek gönderebilirsin."
+  },
+  "certificate": {
+    "title": "Tebrikler, kursu bitirdin!",
+    "text": "Sertifikan PDF olarak bot sohbetine gelecek.",
+    "get": "Sertifikamı al",
+    "sent": "Bot sohbetine gönderildi ✓"
+  },
+  "sections": {
+    "resources": {
+      "title": "Kaynaklar",
+      "empty": "Öğretmenin henüz kaynak eklemedi.",
+      "open": "Aç",
+      "kinds": {
+        "link": "Bağlantı",
+        "video": "Video",
+        "audio": "Ses",
+        "pdf": "PDF",
+        "note": "Not"
+      }
+    },
+    "practice": {
+      "title": "Alıştırma setleri",
+      "fromTeacher": "Öğretmeninden",
+      "questions": "{{count}} soru",
+      "best": "En iyi: %{{score}}",
+      "start": "Başla",
+      "submit": "Kontrol et",
+      "score": "Puanın: %{{score}}",
+      "again": "Tekrar dene",
+      "back": "Setlere dön",
+      "answered": "{{total}} sorudan {{done}} cevaplandı",
+      "empty": "Henüz alıştırma seti yok.",
+      "correct": "Doğru",
+      "wrong": "Yanlış",
+      "answer": "Cevap: {{answer}}",
+      "continue": "Devam et",
+      "topics_one": "{{count}} konu",
+      "topics_other": "{{count}} konu"
+    },
+    "marathons": {
+      "title": "Maratonlar",
+      "empty": "Henüz maraton yok. Öğretmenin yakında başlatacak.",
+      "days": "{{count}} gün",
+      "participants": "{{count}} katılımcı",
+      "join": "Maratona katıl",
+      "day": "{{day}}. gün",
+      "locked": "{{day}}. gün açılır",
+      "done": "Tamamlandı",
+      "markDone": "Bugünün görevlerini yaptım",
+      "progress": "{{total}} günden {{done}} gün",
+      "prize": "Ödül",
+      "points": "Günde +{{points}} puan",
+      "openSet": "Alıştırmayı aç",
+      "openLink": "Bağlantıyı aç",
+      "battle": "Battle — canlı düello",
+      "battleText": "Sınıf arkadaşlarınla 1'e 1 kelime düellosu",
+      "kinds": {
+        "tasks": "Günlük görevler",
+        "streak": "Art arda günler",
+        "points": "Puan yarışı",
+        "collection": "Bölümü bitir"
+      },
+      "rules": {
+        "streak": "{{days}} gün art arda çalışın.",
+        "points": "{{ends}} tarihine kadar en çok puanı toplayan kazanır.",
+        "collection": "{{ends}} tarihine kadar {{goal}} kelimenin hepsini öğrenin."
+      },
+      "mine": {
+        "tasks": "{{goal}} günden {{value}} tanesi tamam",
+        "streak": "{{goal}} günden {{value}} gün art arda",
+        "points": "Puanınız: {{value}}",
+        "collection": "{{goal}} kelimeden {{value}} tanesi öğrenildi"
+      },
+      "go": "Çalışmaya başla",
+      "standings": "Sıralama"
+    },
+    "leaderboard": {
+      "title": "Sıralama",
+      "week": "Bu hafta",
+      "month": "Bu ay",
+      "all": "Tüm zamanlar",
+      "points": "{{points}} puan",
+      "you": "Sen",
+      "empty": "Henüz puan yok. Dersleri, alıştırmaları ve maraton günlerini tamamlayarak sıralamaya gir!",
+      "how": "Puanlar: ders 10 · etkinlik 2 · alıştırma seti en fazla 20 · maraton günü 10"
+    },
+    "closed": {
+      "title": "Uygulama duraklatıldı",
+      "text": "{{school}} aboneliği sona erdi. İlerlemen güvende — öğretmenin yenilediğinde her şey yeniden açılır.",
+      "toChat": "Bota dön"
+    },
+    "learning": "Öğrendiğin dil: {{language}}"
+  },
+  "grammar": {
+    "answer": "Doğru cevap",
+    "delete": "sil",
+    "findError": "1. Yanlış kelimeye dokun",
+    "fixWith": "2. Bununla değiştir",
+    "order": "Kelimelere doğru sırayla dokun",
+    "partly": "Kısmen doğru · %{{percent}}",
+    "right": "Doğru!",
+    "writeHere": "Cevabını buraya yaz",
+    "wrong": "Tam değil"
+  },
+  "collections": {
+    "kinds": {
+      "word_path": "Gün gün kelimeler",
+      "word_units": "Ünitelere göre oyunlar",
+      "forms": "Çekim tablosu",
+      "embed": "Etkileşimli etkinlik"
+    },
+    "question": "Soru {{n}} / {{total}}",
+    "card": "Kart {{n}} / {{total}}",
+    "whichWord": "Bu hangi kelime?",
+    "meaning": "Anlamı ne?",
+    "writeForm": "Biçimi yazın",
+    "writeWord": "Kelimeyi yazın",
+    "letters": "{{count}} harf",
+    "rightAnswer": "Doğru cevap",
+    "next": "Sonraki",
+    "check": "Kontrol et",
+    "tapToFlip": "Cevabı görmek için karta dokunun",
+    "dontKnow": "Bilmiyorum",
+    "know": "Biliyorum",
+    "matchPairs": "Eşleri bulun",
+    "games": {
+      "flashcards": {
+        "name": "Kartlar",
+        "text": "Kartı çevirin, bilip bilmediğinizi söyleyin"
+      },
+      "quiz": {
+        "name": "Test",
+        "text": "Doğru anlamı seçin"
+      },
+      "reverse": {
+        "name": "Ters",
+        "text": "Anlam → kelime"
+      },
+      "match": {
+        "name": "Eşleştirme",
+        "text": "Kelimeleri anlamlarıyla birleştirin"
+      },
+      "typing": {
+        "name": "Yazma",
+        "text": "Kelimeyi kendiniz yazın"
+      }
+    },
+    "learnedHint": "Doğru cevaptan sonra kelime öğrenilmiş sayılır; hata yaparsanız geri gelir.",
+    "battleText": "Bu kelimelerle sınıf arkadaşınızla yarışın",
+    "openOutside": "Tarayıcıda aç",
+    "empty": "Öğretmeniniz buraya henüz bir şey eklemedi.",
+    "learn": "Öğren",
+    "units": "Üniteler",
+    "mixed": "Tüm üniteler karışık",
+    "revision": "Tekrar",
+    "mistakesCount_one": "Tekrar edilecek {{count}} kelime",
+    "mistakesCount_other": "Tekrar edilecek {{count}} kelime",
+    "practise": "Alıştırma",
+    "search": "Ara…",
+    "translation": "Çeviri",
+    "nothingHere": "Burada henüz alıştırma yok.",
+    "materials": "Kurs materyalleri",
+    "continue": "Devam et",
+    "mixedTitle": "Karışık",
+    "direction": "Yön",
+    "chooseGame": "Bir oyun seçin",
+    "showWords": "Kelime listesini göster",
+    "hideWords": "Listeyi gizle",
+    "fillGap": "Boşluğu doldurun",
+    "step1": "Adım 1/2 · Kartlar",
+    "step2": "Adım 2/2 · Test",
+    "pathLine": "Günde {{per}} kelime · {{days}} günlük yol",
+    "unitsLine_one": "{{count}} ünite için kelime oyunları",
+    "unitsLine_other": "{{count}} ünite için kelime oyunları",
+    "vocab": {
+      "learn": {
+        "name": "Kartlar + Test",
+        "text": "Kartlarla öğrenin, sonra test"
+      },
+      "gap": {
+        "name": "Boşluk Doldurma",
+        "text": "Cümleyi tamamlayan kelimeyi seçin"
+      },
+      "match": {
+        "name": "Eşleştirme",
+        "text": "6 kelimeyi çevirileriyle hızla eşleştirin"
+      },
+      "spelling": {
+        "name": "Yazım Yarışı",
+        "text": "Çevirisinden kelimeyi yazın · 60 sn"
+      }
+    }
+  },
+  "battle": {
+    "sources": {
+      "custom": "Öğretmen kelimeleri"
+    },
+    "wordsCount_one": "{{count}} kelime",
+    "wordsCount_other": "{{count}} kelime"
+  },
+  "vocab": {
+    "result": "Sonuç",
+    "accuracy": "Doğruluk",
+    "yourMistakes": "Hatalar",
+    "noMistakes": "Hiç hata yok, harika! 🎉",
+    "playAgain": "Tekrar oyna",
+    "practiseMistakes": "Sadece hatalar",
+    "menu": "Menü",
+    "unit": "Ünite {{n}}",
+    "words_one": "{{count}} kelime",
+    "words_other": "{{count}} kelime"
+  },
+  "path": {
+    "today": "Bugünkü ders",
+    "day": "{{n}}. gün",
+    "days": "Günler"
+  }
+}

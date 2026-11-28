@@ -1,0 +1,102 @@
+# Critical Thinking Gym — 6. Find the Missing Link
+# Each item: claim + reason; the student explains HOW the reason leads to the claim.
+# Beginner: choose from options. Intermediate: choose, then explain in your own words.
+# Advanced: write the link yourself. keywords recognise relevant explanations.
+
+activity: missing_link
+sets:
+  - id: ml-guided
+    title: Everyday connections
+    topic: Mixed
+    grades: [10, 11]
+    level: beginner
+    items:
+      - claim: Reading books improves academic performance.
+        reason: Reading develops vocabulary.
+        question: How does a bigger vocabulary improve academic performance?
+        options:
+          - Students understand textbooks and exam questions faster and more accurately.
+          - Books are usually expensive.
+          - Reading is a popular hobby.
+        answer: 1
+        keywords: [understand, textbook, exam, question, express, write, essay, faster, accurately]
+        model: With more words, students understand texts and questions better and can express their answers clearly, so their marks improve.
+      - claim: Cycling to school is good for students' health.
+        reason: Cycling is regular physical exercise.
+        question: How does regular exercise improve health?
+        options:
+          - Bicycles come in many colours.
+          - It strengthens the heart and muscles and reduces stress.
+          - Some schools have bike parking.
+        answer: 2
+        keywords: [heart, muscle, stress, fit, weight, energy, sleep, strong]
+        model: Daily exercise makes the heart and muscles stronger and lowers stress, so students are healthier.
+      - claim: Learning English can increase your future income.
+        reason: Many international companies use English.
+        question: Why does that lead to a higher income?
+        options:
+          - English speakers can apply for jobs at international companies, which often pay more.
+          - English has 26 letters.
+          - Many films are in English.
+        answer: 1
+        keywords: [job, company, salary, pay, apply, international, opportunity, career]
+        model: People who speak English can get jobs at international companies, and these jobs usually offer higher salaries.
+
+  - id: ml-cause-effect
+    title: Cause and effect
+    topic: Society
+    grades: [10, 11]
+    level: intermediate
+    items:
+      - claim: Planting trees in cities makes summers more bearable.
+        reason: Trees provide shade and release water vapour.
+        question: How do shade and water vapour make city summers more bearable?
+        options:
+          - Trees are green and beautiful.
+          - They lower the temperature of streets and buildings, so people feel cooler.
+          - Birds live in trees.
+        answer: 2
+        keywords: [temperature, cool, cooler, heat, hot, shade, sun, lower]
+        model: Shade stops the sun from heating streets and the water vapour cools the air, so the city's temperature falls.
+      - claim: Online shopping hurts small local shops.
+        reason: Big online stores can sell at lower prices.
+        question: Why do lower online prices hurt local shops?
+        options:
+          - Customers buy online instead, so local shops lose income and may close.
+          - Online stores have websites.
+          - Local shops are near people's homes.
+        answer: 1
+        keywords: [customer, buy, income, lose, close, money, sales, profit, compete]
+        model: Customers choose the cheaper option online, so local shops sell less, earn less and some have to close.
+      - claim: Learning to cook makes teenagers more independent.
+        reason: Cooking is a basic everyday skill.
+        question: How does a basic everyday skill make someone more independent?
+        options:
+          - Cooking shows are popular.
+          - Kitchens can be dangerous.
+          - They can look after themselves without relying on parents or expensive cafés.
+        answer: 3
+        keywords: [themselves, alone, rely, parents, healthy, money, look after, without help]
+        model: A teenager who can cook can feed themselves healthily without relying on parents, which is a big part of living independently.
+
+  - id: ml-open
+    title: Build the bridge
+    topic: Mixed
+    grades: [11]
+    level: advanced
+    items:
+      - claim: Learning a musical instrument improves results in other subjects.
+        reason: Playing music trains concentration and memory.
+        question: How do concentration and memory affect results in other subjects?
+        keywords: [focus, concentrate, remember, memory, attention, homework, study, lesson, learn, exam]
+        model: Students who can focus for longer and remember more learn faster in every lesson and recall information in exams, so their results rise.
+      - claim: Cheaper public transport can reduce air pollution.
+        reason: Lower fares attract more passengers.
+        question: How do more passengers lead to less air pollution?
+        keywords: [car, cars, drive, fewer, traffic, exhaust, emission, fuel, leave, replace]
+        model: If more people take the bus or metro, fewer people drive their own cars, so there are fewer exhaust gases in the air.
+      - claim: Social media can lower teenagers' self-esteem.
+        reason: Social media shows edited images of other people's lives.
+        question: Why do edited images affect self-esteem?
+        keywords: [compare, comparison, perfect, unreal, feel, worse, body, life, jealous, confidence]
+        model: Teenagers compare their real lives with other people's perfect, edited moments, so they feel that they are not good enough.

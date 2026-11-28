@@ -1,0 +1,17 @@
+# Local development: only PostgreSQL runs in Docker; API and Mini App run on your machine.
+#   docker compose -f docker-compose.dev.yml up -d
+name: ustozpro-dev
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ustozpro
+      POSTGRES_PASSWORD: ustozpro
+      POSTGRES_DB: ustozpro
+    ports: ["5432:5432"]
+    volumes:
+      - pg_dev:/var/lib/postgresql/data
+
+volumes:
+  pg_dev:

@@ -1,0 +1,3792 @@
+{
+ "title": "Irregular Verbs",
+ "groups": {
+  "AAA": {
+   "name": "A – A – A",
+   "text": "Uchala shakl bir xil: cut – cut – cut"
+  },
+  "ABB": {
+   "name": "A – B – B",
+   "text": "V2 va V3 bir xil: buy – bought – bought"
+  },
+  "ABA": {
+   "name": "A – B – A",
+   "text": "V1 va V3 bir xil: come – came – come"
+  },
+  "ABC": {
+   "name": "A – B – C",
+   "text": "Uchala shakl har xil: go – went – gone"
+  }
+ },
+ "verbs": [
+  {
+   "id": "be",
+   "v1": "be",
+   "v2": "was",
+   "v3": "been",
+   "alt": {
+    "v2": [
+     "were"
+    ],
+    "v3": []
+   },
+   "uz": "bo'lmoq",
+   "ipa": {
+    "v1": "/biː/",
+    "v2": "/wɒz/",
+    "v3": "/biːn/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I want to be a doctor one day.",
+     "word": "be",
+     "form": "v1"
+    },
+    {
+     "text": "She was very tired yesterday.",
+     "word": "was",
+     "form": "v2"
+    },
+    {
+     "text": "I have been to Tashkent twice.",
+     "word": "been",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "have",
+   "v1": "have",
+   "v2": "had",
+   "v3": "had",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ega bo'lmoq, bor bo'lmoq",
+   "ipa": {
+    "v1": "/hæv/",
+    "v2": "/hæd/",
+    "v3": "/hæd/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "We have two cats at home.",
+     "word": "have",
+     "form": "v1"
+    },
+    {
+     "text": "I had a great time at the party.",
+     "word": "had",
+     "form": "v2"
+    },
+    {
+     "text": "She has had this phone for three years.",
+     "word": "had",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "v1": "do",
+   "v2": "did",
+   "v3": "done",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qilmoq, bajarmoq",
+   "ipa": {
+    "v1": "/duː/",
+    "v2": "/dɪd/",
+    "v3": "/dʌn/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I do my homework after dinner.",
+     "word": "do",
+     "form": "v1"
+    },
+    {
+     "text": "We did the shopping on Saturday.",
+     "word": "did",
+     "form": "v2"
+    },
+    {
+     "text": "Have you done your homework?",
+     "word": "done",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "go",
+   "v1": "go",
+   "v2": "went",
+   "v3": "gone",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "bormoq",
+   "ipa": {
+    "v1": "/ɡəʊ/",
+    "v2": "/went/",
+    "v3": "/ɡɒn/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "We go to school by bus.",
+     "word": "go",
+     "form": "v1"
+    },
+    {
+     "text": "They went to the park last Sunday.",
+     "word": "went",
+     "form": "v2"
+    },
+    {
+     "text": "My father has gone to work.",
+     "word": "gone",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "come",
+   "v1": "come",
+   "v2": "came",
+   "v3": "come",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "kelmoq",
+   "ipa": {
+    "v1": "/kʌm/",
+    "v2": "/keɪm/",
+    "v3": "/kʌm/"
+   },
+   "level": "A1",
+   "group": "ABA",
+   "examples": [
+    {
+     "text": "Please come to my birthday party.",
+     "word": "come",
+     "form": "v1"
+    },
+    {
+     "text": "My grandma came to visit us last week.",
+     "word": "came",
+     "form": "v2"
+    },
+    {
+     "text": "Winter has come early this year.",
+     "word": "come",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "get",
+   "v1": "get",
+   "v2": "got",
+   "v3": "got",
+   "alt": {
+    "v2": [],
+    "v3": [
+     "gotten"
+    ]
+   },
+   "uz": "olmoq, ega bo'lmoq",
+   "ipa": {
+    "v1": "/ɡet/",
+    "v2": "/ɡɒt/",
+    "v3": "/ɡɒt/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I get up at seven every day.",
+     "word": "get",
+     "form": "v1"
+    },
+    {
+     "text": "She got a new bike for her birthday.",
+     "word": "got",
+     "form": "v2"
+    },
+    {
+     "text": "Have you got my message?",
+     "word": "got",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "make",
+   "v1": "make",
+   "v2": "made",
+   "v3": "made",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yasamoq, tayyorlamoq",
+   "ipa": {
+    "v1": "/meɪk/",
+    "v2": "/meɪd/",
+    "v3": "/meɪd/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Let's make a cake for Mum.",
+     "word": "make",
+     "form": "v1"
+    },
+    {
+     "text": "He made a lot of mistakes in the test.",
+     "word": "made",
+     "form": "v2"
+    },
+    {
+     "text": "I have made a new friend at school.",
+     "word": "made",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "take",
+   "v1": "take",
+   "v2": "took",
+   "v3": "taken",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "olmoq, olib ketmoq",
+   "ipa": {
+    "v1": "/teɪk/",
+    "v2": "/tʊk/",
+    "v3": "/ˈteɪkən/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Don't forget to take your umbrella.",
+     "word": "take",
+     "form": "v1"
+    },
+    {
+     "text": "We took a lot of photos on holiday.",
+     "word": "took",
+     "form": "v2"
+    },
+    {
+     "text": "Someone has taken my pen!",
+     "word": "taken",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "see",
+   "v1": "see",
+   "v2": "saw",
+   "v3": "seen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ko'rmoq",
+   "ipa": {
+    "v1": "/siː/",
+    "v2": "/sɔː/",
+    "v3": "/siːn/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I can see the mountains from my window.",
+     "word": "see",
+     "form": "v1"
+    },
+    {
+     "text": "We saw a funny film last night.",
+     "word": "saw",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever seen the sea?",
+     "word": "seen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "know",
+   "v1": "know",
+   "v2": "knew",
+   "v3": "known",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "bilmoq",
+   "ipa": {
+    "v1": "/nəʊ/",
+    "v2": "/njuː/",
+    "v3": "/nəʊn/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Do you know the answer?",
+     "word": "know",
+     "form": "v1"
+    },
+    {
+     "text": "I knew her name, but I forgot it.",
+     "word": "knew",
+     "form": "v2"
+    },
+    {
+     "text": "We have known each other since childhood.",
+     "word": "known",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "v1": "think",
+   "v2": "thought",
+   "v3": "thought",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'ylamoq",
+   "ipa": {
+    "v1": "/θɪŋk/",
+    "v2": "/θɔːt/",
+    "v3": "/θɔːt/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I think it will rain today.",
+     "word": "think",
+     "form": "v1"
+    },
+    {
+     "text": "He thought the test was easy.",
+     "word": "thought",
+     "form": "v2"
+    },
+    {
+     "text": "Have you thought about your future job?",
+     "word": "thought",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "v1": "say",
+   "v2": "said",
+   "v3": "said",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "aytmoq, demoq",
+   "ipa": {
+    "v1": "/seɪ/",
+    "v2": "/sed/",
+    "v3": "/sed/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "What did you say?",
+     "word": "say",
+     "form": "v1"
+    },
+    {
+     "text": "She said hello to everyone.",
+     "word": "said",
+     "form": "v2"
+    },
+    {
+     "text": "The teacher has said that the test is on Friday.",
+     "word": "said",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "tell",
+   "v1": "tell",
+   "v2": "told",
+   "v3": "told",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "aytib bermoq",
+   "ipa": {
+    "v1": "/tel/",
+    "v2": "/təʊld/",
+    "v3": "/təʊld/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can you tell me the time, please?",
+     "word": "tell",
+     "form": "v1"
+    },
+    {
+     "text": "My grandpa told us a funny story.",
+     "word": "told",
+     "form": "v2"
+    },
+    {
+     "text": "I have told you many times to be careful.",
+     "word": "told",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "give",
+   "v1": "give",
+   "v2": "gave",
+   "v3": "given",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "bermoq",
+   "ipa": {
+    "v1": "/ɡɪv/",
+    "v2": "/ɡeɪv/",
+    "v3": "/ˈɡɪvən/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Please give me that book.",
+     "word": "give",
+     "form": "v1"
+    },
+    {
+     "text": "She gave me a beautiful present.",
+     "word": "gave",
+     "form": "v2"
+    },
+    {
+     "text": "The teacher has given us a lot of homework.",
+     "word": "given",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "v1": "eat",
+   "v2": "ate",
+   "v3": "eaten",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yemoq",
+   "ipa": {
+    "v1": "/iːt/",
+    "v2": "/et/",
+    "v3": "/ˈiːtən/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "We eat breakfast at eight.",
+     "word": "eat",
+     "form": "v1"
+    },
+    {
+     "text": "I ate plov for lunch yesterday.",
+     "word": "ate",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever eaten sushi?",
+     "word": "eaten",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "v1": "drink",
+   "v2": "drank",
+   "v3": "drunk",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ichmoq",
+   "ipa": {
+    "v1": "/drɪŋk/",
+    "v2": "/dræŋk/",
+    "v3": "/drʌŋk/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I drink green tea every morning.",
+     "word": "drink",
+     "form": "v1"
+    },
+    {
+     "text": "He drank two glasses of water.",
+     "word": "drank",
+     "form": "v2"
+    },
+    {
+     "text": "She has drunk all the milk.",
+     "word": "drunk",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "buy",
+   "v1": "buy",
+   "v2": "bought",
+   "v3": "bought",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "sotib olmoq",
+   "ipa": {
+    "v1": "/baɪ/",
+    "v2": "/bɔːt/",
+    "v3": "/bɔːt/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I want to buy a new phone.",
+     "word": "buy",
+     "form": "v1"
+    },
+    {
+     "text": "We bought some fruit at the market.",
+     "word": "bought",
+     "form": "v2"
+    },
+    {
+     "text": "Dad has bought tickets for the match.",
+     "word": "bought",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "v1": "read",
+   "v2": "read",
+   "v3": "read",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'qimoq",
+   "ipa": {
+    "v1": "/riːd/",
+    "v2": "/red/",
+    "v3": "/red/"
+   },
+   "level": "A1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "I read a book every week.",
+     "word": "read",
+     "form": "v1"
+    },
+    {
+     "text": "She read the whole story in one evening.",
+     "word": "read",
+     "form": "v2"
+    },
+    {
+     "text": "Have you read this article?",
+     "word": "read",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "write",
+   "v1": "write",
+   "v2": "wrote",
+   "v3": "written",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yozmoq",
+   "ipa": {
+    "v1": "/raɪt/",
+    "v2": "/rəʊt/",
+    "v3": "/ˈrɪtən/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Please write your name here.",
+     "word": "write",
+     "form": "v1"
+    },
+    {
+     "text": "I wrote a letter to my friend.",
+     "word": "wrote",
+     "form": "v2"
+    },
+    {
+     "text": "She has written three poems.",
+     "word": "written",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "v1": "sleep",
+   "v2": "slept",
+   "v3": "slept",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "uxlamoq",
+   "ipa": {
+    "v1": "/sliːp/",
+    "v2": "/slept/",
+    "v3": "/slept/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Babies sleep a lot.",
+     "word": "sleep",
+     "form": "v1"
+    },
+    {
+     "text": "I slept for ten hours last night.",
+     "word": "slept",
+     "form": "v2"
+    },
+    {
+     "text": "He hasn't slept well this week.",
+     "word": "slept",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "sit",
+   "v1": "sit",
+   "v2": "sat",
+   "v3": "sat",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'tirmoq",
+   "ipa": {
+    "v1": "/sɪt/",
+    "v2": "/sæt/",
+    "v3": "/sæt/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Please sit down.",
+     "word": "sit",
+     "form": "v1"
+    },
+    {
+     "text": "We sat in the garden after dinner.",
+     "word": "sat",
+     "form": "v2"
+    },
+    {
+     "text": "I have sat in this chair all day.",
+     "word": "sat",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "stand",
+   "v1": "stand",
+   "v2": "stood",
+   "v3": "stood",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "turmoq (tik turmoq)",
+   "ipa": {
+    "v1": "/stænd/",
+    "v2": "/stʊd/",
+    "v3": "/stʊd/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Please stand in a line.",
+     "word": "stand",
+     "form": "v1"
+    },
+    {
+     "text": "We stood at the bus stop for twenty minutes.",
+     "word": "stood",
+     "form": "v2"
+    },
+    {
+     "text": "The old tree has stood there for a hundred years.",
+     "word": "stood",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "v1": "run",
+   "v2": "ran",
+   "v3": "run",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yugurmoq",
+   "ipa": {
+    "v1": "/rʌn/",
+    "v2": "/ræn/",
+    "v3": "/rʌn/"
+   },
+   "level": "A1",
+   "group": "ABA",
+   "examples": [
+    {
+     "text": "I run in the park every morning.",
+     "word": "run",
+     "form": "v1"
+    },
+    {
+     "text": "The dog ran after the ball.",
+     "word": "ran",
+     "form": "v2"
+    },
+    {
+     "text": "She has run five kilometres today.",
+     "word": "run",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "swim",
+   "v1": "swim",
+   "v2": "swam",
+   "v3": "swum",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "suzmoq",
+   "ipa": {
+    "v1": "/swɪm/",
+    "v2": "/swæm/",
+    "v3": "/swʌm/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Can you swim?",
+     "word": "swim",
+     "form": "v1"
+    },
+    {
+     "text": "We swam in the lake last summer.",
+     "word": "swam",
+     "form": "v2"
+    },
+    {
+     "text": "I have never swum in the sea.",
+     "word": "swum",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "sing",
+   "v1": "sing",
+   "v2": "sang",
+   "v3": "sung",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qo'shiq aytmoq",
+   "ipa": {
+    "v1": "/sɪŋ/",
+    "v2": "/sæŋ/",
+    "v3": "/sʌŋ/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "My sister likes to sing.",
+     "word": "sing",
+     "form": "v1"
+    },
+    {
+     "text": "The children sang a song for their teacher.",
+     "word": "sang",
+     "form": "v2"
+    },
+    {
+     "text": "She has sung on TV twice.",
+     "word": "sung",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "v1": "speak",
+   "v2": "spoke",
+   "v3": "spoken",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "gapirmoq",
+   "ipa": {
+    "v1": "/spiːk/",
+    "v2": "/spəʊk/",
+    "v3": "/ˈspəʊkən/"
+   },
+   "level": "A1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Do you speak English?",
+     "word": "speak",
+     "form": "v1"
+    },
+    {
+     "text": "He spoke to the teacher after the lesson.",
+     "word": "spoke",
+     "form": "v2"
+    },
+    {
+     "text": "I have spoken to your mother.",
+     "word": "spoken",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "v1": "meet",
+   "v2": "met",
+   "v3": "met",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "uchrashmoq, tanishmoq",
+   "ipa": {
+    "v1": "/miːt/",
+    "v2": "/met/",
+    "v3": "/met/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Let's meet after school.",
+     "word": "meet",
+     "form": "v1"
+    },
+    {
+     "text": "I met my best friend in first grade.",
+     "word": "met",
+     "form": "v2"
+    },
+    {
+     "text": "Have you met our new teacher?",
+     "word": "met",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "leave",
+   "v1": "leave",
+   "v2": "left",
+   "v3": "left",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ketmoq, tark etmoq",
+   "ipa": {
+    "v1": "/liːv/",
+    "v2": "/left/",
+    "v3": "/left/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "We leave home at half past seven.",
+     "word": "leave",
+     "form": "v1"
+    },
+    {
+     "text": "The train left at six o'clock.",
+     "word": "left",
+     "form": "v2"
+    },
+    {
+     "text": "She has already left for work.",
+     "word": "left",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "put",
+   "v1": "put",
+   "v2": "put",
+   "v3": "put",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qo'ymoq",
+   "ipa": {
+    "v1": "/pʊt/",
+    "v2": "/pʊt/",
+    "v3": "/pʊt/"
+   },
+   "level": "A1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Put your bag on the chair.",
+     "word": "Put",
+     "form": "v1"
+    },
+    {
+     "text": "I put the milk in the fridge.",
+     "word": "put",
+     "form": "v2"
+    },
+    {
+     "text": "Where have you put my keys?",
+     "word": "put",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "v1": "find",
+   "v2": "found",
+   "v3": "found",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "topmoq",
+   "ipa": {
+    "v1": "/faɪnd/",
+    "v2": "/faʊnd/",
+    "v3": "/faʊnd/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I can't find my glasses.",
+     "word": "find",
+     "form": "v1"
+    },
+    {
+     "text": "She found some money in the street.",
+     "word": "found",
+     "form": "v2"
+    },
+    {
+     "text": "Have you found your phone yet?",
+     "word": "found",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "v1": "feel",
+   "v2": "felt",
+   "v3": "felt",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "his qilmoq",
+   "ipa": {
+    "v1": "/fiːl/",
+    "v2": "/felt/",
+    "v3": "/felt/"
+   },
+   "level": "A1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I feel happy today.",
+     "word": "feel",
+     "form": "v1"
+    },
+    {
+     "text": "He felt tired after the long walk.",
+     "word": "felt",
+     "form": "v2"
+    },
+    {
+     "text": "I have never felt so cold.",
+     "word": "felt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "begin",
+   "v1": "begin",
+   "v2": "began",
+   "v3": "begun",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "boshlamoq",
+   "ipa": {
+    "v1": "/bɪˈɡɪn/",
+    "v2": "/bɪˈɡæn/",
+    "v3": "/bɪˈɡʌn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "The lesson will begin at nine.",
+     "word": "begin",
+     "form": "v1"
+    },
+    {
+     "text": "It began to rain in the afternoon.",
+     "word": "began",
+     "form": "v2"
+    },
+    {
+     "text": "The film has already begun.",
+     "word": "begun",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "bring",
+   "v1": "bring",
+   "v2": "brought",
+   "v3": "brought",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "olib kelmoq",
+   "ipa": {
+    "v1": "/brɪŋ/",
+    "v2": "/brɔːt/",
+    "v3": "/brɔːt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Please bring your dictionary tomorrow.",
+     "word": "bring",
+     "form": "v1"
+    },
+    {
+     "text": "She brought a cake to the party.",
+     "word": "brought",
+     "form": "v2"
+    },
+    {
+     "text": "Have you brought your homework?",
+     "word": "brought",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "v1": "cost",
+   "v2": "cost",
+   "v3": "cost",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "turmoq (narxi)",
+   "ipa": {
+    "v1": "/kɒst/",
+    "v2": "/kɒst/",
+    "v3": "/kɒst/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "How much does this shirt cost?",
+     "word": "cost",
+     "form": "v1"
+    },
+    {
+     "text": "The tickets cost fifty thousand sum.",
+     "word": "cost",
+     "form": "v2"
+    },
+    {
+     "text": "The repairs have cost a lot of money.",
+     "word": "cost",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "cut",
+   "v1": "cut",
+   "v2": "cut",
+   "v3": "cut",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "kesmoq",
+   "ipa": {
+    "v1": "/kʌt/",
+    "v2": "/kʌt/",
+    "v3": "/kʌt/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Can you cut the bread, please?",
+     "word": "cut",
+     "form": "v1"
+    },
+    {
+     "text": "I cut my finger with a knife.",
+     "word": "cut",
+     "form": "v2"
+    },
+    {
+     "text": "Mum has cut the cake into eight pieces.",
+     "word": "cut",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "draw",
+   "v1": "draw",
+   "v2": "drew",
+   "v3": "drawn",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "chizmoq, rasm solmoq",
+   "ipa": {
+    "v1": "/drɔː/",
+    "v2": "/druː/",
+    "v3": "/drɔːn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Can you draw a cat?",
+     "word": "draw",
+     "form": "v1"
+    },
+    {
+     "text": "He drew a picture of his house.",
+     "word": "drew",
+     "form": "v2"
+    },
+    {
+     "text": "She has drawn a beautiful map.",
+     "word": "drawn",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "v1": "drive",
+   "v2": "drove",
+   "v3": "driven",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "haydamoq (mashina)",
+   "ipa": {
+    "v1": "/draɪv/",
+    "v2": "/drəʊv/",
+    "v3": "/ˈdrɪvən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "My uncle can drive a bus.",
+     "word": "drive",
+     "form": "v1"
+    },
+    {
+     "text": "We drove to Samarkand last summer.",
+     "word": "drove",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever driven a car?",
+     "word": "driven",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "v1": "fly",
+   "v2": "flew",
+   "v3": "flown",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "uchmoq",
+   "ipa": {
+    "v1": "/flaɪ/",
+    "v2": "/fluː/",
+    "v3": "/fləʊn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Birds fly south in winter.",
+     "word": "fly",
+     "form": "v1"
+    },
+    {
+     "text": "We flew to Istanbul last year.",
+     "word": "flew",
+     "form": "v2"
+    },
+    {
+     "text": "I have never flown in a plane.",
+     "word": "flown",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "forget",
+   "v1": "forget",
+   "v2": "forgot",
+   "v3": "forgotten",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "unutmoq",
+   "ipa": {
+    "v1": "/fəˈɡet/",
+    "v2": "/fəˈɡɒt/",
+    "v3": "/fəˈɡɒtən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Don't forget to call me.",
+     "word": "forget",
+     "form": "v1"
+    },
+    {
+     "text": "I forgot my keys at home.",
+     "word": "forgot",
+     "form": "v2"
+    },
+    {
+     "text": "Have you forgotten her birthday?",
+     "word": "forgotten",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hear",
+   "v1": "hear",
+   "v2": "heard",
+   "v3": "heard",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "eshitmoq",
+   "ipa": {
+    "v1": "/hɪə/",
+    "v2": "/hɜːd/",
+    "v3": "/hɜːd/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can you hear the music?",
+     "word": "hear",
+     "form": "v1"
+    },
+    {
+     "text": "I heard a strange noise last night.",
+     "word": "heard",
+     "form": "v2"
+    },
+    {
+     "text": "Have you heard the news?",
+     "word": "heard",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "keep",
+   "v1": "keep",
+   "v2": "kept",
+   "v3": "kept",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "saqlamoq",
+   "ipa": {
+    "v1": "/kiːp/",
+    "v2": "/kept/",
+    "v3": "/kept/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Please keep the door closed.",
+     "word": "keep",
+     "form": "v1"
+    },
+    {
+     "text": "She kept all her old letters.",
+     "word": "kept",
+     "form": "v2"
+    },
+    {
+     "text": "I have kept your secret.",
+     "word": "kept",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "lose",
+   "v1": "lose",
+   "v2": "lost",
+   "v3": "lost",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yo'qotmoq",
+   "ipa": {
+    "v1": "/luːz/",
+    "v2": "/lɒst/",
+    "v3": "/lɒst/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Don't lose your ticket.",
+     "word": "lose",
+     "form": "v1"
+    },
+    {
+     "text": "Our team lost the match on Sunday.",
+     "word": "lost",
+     "form": "v2"
+    },
+    {
+     "text": "I have lost my wallet!",
+     "word": "lost",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "v1": "pay",
+   "v2": "paid",
+   "v3": "paid",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "to'lamoq",
+   "ipa": {
+    "v1": "/peɪ/",
+    "v2": "/peɪd/",
+    "v3": "/peɪd/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can I pay by card?",
+     "word": "pay",
+     "form": "v1"
+    },
+    {
+     "text": "Dad paid for our dinner.",
+     "word": "paid",
+     "form": "v2"
+    },
+    {
+     "text": "Have you paid the bill?",
+     "word": "paid",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "ride",
+   "v1": "ride",
+   "v2": "rode",
+   "v3": "ridden",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "minmoq (velosiped, ot)",
+   "ipa": {
+    "v1": "/raɪd/",
+    "v2": "/rəʊd/",
+    "v3": "/ˈrɪdən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I ride my bike to school.",
+     "word": "ride",
+     "form": "v1"
+    },
+    {
+     "text": "We rode horses in the mountains.",
+     "word": "rode",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever ridden a camel?",
+     "word": "ridden",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "v1": "sell",
+   "v2": "sold",
+   "v3": "sold",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "sotmoq",
+   "ipa": {
+    "v1": "/sel/",
+    "v2": "/səʊld/",
+    "v3": "/səʊld/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "They sell fresh bread at that shop.",
+     "word": "sell",
+     "form": "v1"
+    },
+    {
+     "text": "He sold his old car last month.",
+     "word": "sold",
+     "form": "v2"
+    },
+    {
+     "text": "We have sold all the tickets.",
+     "word": "sold",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "send",
+   "v1": "send",
+   "v2": "sent",
+   "v3": "sent",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "jo'natmoq",
+   "ipa": {
+    "v1": "/send/",
+    "v2": "/sent/",
+    "v3": "/sent/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I'll send you a photo.",
+     "word": "send",
+     "form": "v1"
+    },
+    {
+     "text": "She sent me a message this morning.",
+     "word": "sent",
+     "form": "v2"
+    },
+    {
+     "text": "Have you sent the email?",
+     "word": "sent",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "spend",
+   "v1": "spend",
+   "v2": "spent",
+   "v3": "spent",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "sarflamoq, o'tkazmoq (vaqt)",
+   "ipa": {
+    "v1": "/spend/",
+    "v2": "/spent/",
+    "v3": "/spent/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I spend a lot of time reading.",
+     "word": "spend",
+     "form": "v1"
+    },
+    {
+     "text": "We spent the weekend at our grandparents' house.",
+     "word": "spent",
+     "form": "v2"
+    },
+    {
+     "text": "She has spent all her money.",
+     "word": "spent",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "teach",
+   "v1": "teach",
+   "v2": "taught",
+   "v3": "taught",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'rgatmoq, dars bermoq",
+   "ipa": {
+    "v1": "/tiːtʃ/",
+    "v2": "/tɔːt/",
+    "v3": "/tɔːt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I want to teach children one day.",
+     "word": "teach",
+     "form": "v1"
+    },
+    {
+     "text": "My father taught me to swim.",
+     "word": "taught",
+     "form": "v2"
+    },
+    {
+     "text": "She has taught English for ten years.",
+     "word": "taught",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "understand",
+   "v1": "understand",
+   "v2": "understood",
+   "v3": "understood",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "tushunmoq",
+   "ipa": {
+    "v1": "/ˌʌndəˈstænd/",
+    "v2": "/ˌʌndəˈstʊd/",
+    "v3": "/ˌʌndəˈstʊd/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I don't understand this word.",
+     "word": "understand",
+     "form": "v1"
+    },
+    {
+     "text": "He understood the rules quickly.",
+     "word": "understood",
+     "form": "v2"
+    },
+    {
+     "text": "Have you understood the task?",
+     "word": "understood",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "wear",
+   "v1": "wear",
+   "v2": "wore",
+   "v3": "worn",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "kiymoq (kiyib yurmoq)",
+   "ipa": {
+    "v1": "/weə/",
+    "v2": "/wɔː/",
+    "v3": "/wɔːn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I wear a uniform at school.",
+     "word": "wear",
+     "form": "v1"
+    },
+    {
+     "text": "She wore a red dress to the wedding.",
+     "word": "wore",
+     "form": "v2"
+    },
+    {
+     "text": "He has worn the same jacket for years.",
+     "word": "worn",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "win",
+   "v1": "win",
+   "v2": "won",
+   "v3": "won",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yutmoq, g'olib bo'lmoq",
+   "ipa": {
+    "v1": "/wɪn/",
+    "v2": "/wʌn/",
+    "v3": "/wʌn/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I hope we win the game.",
+     "word": "win",
+     "form": "v1"
+    },
+    {
+     "text": "Our class won the football match.",
+     "word": "won",
+     "form": "v2"
+    },
+    {
+     "text": "She has won three medals.",
+     "word": "won",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "wake",
+   "v1": "wake",
+   "v2": "woke",
+   "v3": "woken",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "uyg'onmoq",
+   "ipa": {
+    "v1": "/weɪk/",
+    "v2": "/wəʊk/",
+    "v3": "/ˈwəʊkən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I wake up at six on school days.",
+     "word": "wake",
+     "form": "v1"
+    },
+    {
+     "text": "The baby woke up at night.",
+     "word": "woke",
+     "form": "v2"
+    },
+    {
+     "text": "The noise has woken everyone up.",
+     "word": "woken",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "break",
+   "v1": "break",
+   "v2": "broke",
+   "v3": "broken",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "sindirmoq",
+   "ipa": {
+    "v1": "/breɪk/",
+    "v2": "/brəʊk/",
+    "v3": "/ˈbrəʊkən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Be careful, don't break the glass.",
+     "word": "break",
+     "form": "v1"
+    },
+    {
+     "text": "He broke his arm playing football.",
+     "word": "broke",
+     "form": "v2"
+    },
+    {
+     "text": "Someone has broken the window.",
+     "word": "broken",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "v1": "build",
+   "v2": "built",
+   "v3": "built",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qurmoq",
+   "ipa": {
+    "v1": "/bɪld/",
+    "v2": "/bɪlt/",
+    "v3": "/bɪlt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "They want to build a new school here.",
+     "word": "build",
+     "form": "v1"
+    },
+    {
+     "text": "My grandfather built this house.",
+     "word": "built",
+     "form": "v2"
+    },
+    {
+     "text": "The city has built a new bridge.",
+     "word": "built",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "catch",
+   "v1": "catch",
+   "v2": "caught",
+   "v3": "caught",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "tutmoq, ushlamoq",
+   "ipa": {
+    "v1": "/kætʃ/",
+    "v2": "/kɔːt/",
+    "v3": "/kɔːt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Try to catch the ball!",
+     "word": "catch",
+     "form": "v1"
+    },
+    {
+     "text": "I caught a cold last week.",
+     "word": "caught",
+     "form": "v2"
+    },
+    {
+     "text": "The police have caught the thief.",
+     "word": "caught",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "choose",
+   "v1": "choose",
+   "v2": "chose",
+   "v3": "chosen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "tanlamoq",
+   "ipa": {
+    "v1": "/tʃuːz/",
+    "v2": "/tʃəʊz/",
+    "v3": "/ˈtʃəʊzən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "You can choose any book you like.",
+     "word": "choose",
+     "form": "v1"
+    },
+    {
+     "text": "She chose the blue dress.",
+     "word": "chose",
+     "form": "v2"
+    },
+    {
+     "text": "Have you chosen a present for him?",
+     "word": "chosen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "v1": "fall",
+   "v2": "fell",
+   "v3": "fallen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yiqilmoq, tushmoq",
+   "ipa": {
+    "v1": "/fɔːl/",
+    "v2": "/fel/",
+    "v3": "/ˈfɔːlən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Leaves fall in autumn.",
+     "word": "fall",
+     "form": "v1"
+    },
+    {
+     "text": "He fell off his bike yesterday.",
+     "word": "fell",
+     "form": "v2"
+    },
+    {
+     "text": "The prices have fallen this month.",
+     "word": "fallen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "v1": "grow",
+   "v2": "grew",
+   "v3": "grown",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'smoq, o'stirmoq",
+   "ipa": {
+    "v1": "/ɡrəʊ/",
+    "v2": "/ɡruː/",
+    "v3": "/ɡrəʊn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "We grow tomatoes in our garden.",
+     "word": "grow",
+     "form": "v1"
+    },
+    {
+     "text": "She grew up in Bukhara.",
+     "word": "grew",
+     "form": "v2"
+    },
+    {
+     "text": "You have grown so tall!",
+     "word": "grown",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hit",
+   "v1": "hit",
+   "v2": "hit",
+   "v3": "hit",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "urmoq",
+   "ipa": {
+    "v1": "/hɪt/",
+    "v2": "/hɪt/",
+    "v3": "/hɪt/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Don't hit your brother!",
+     "word": "hit",
+     "form": "v1"
+    },
+    {
+     "text": "The ball hit the window.",
+     "word": "hit",
+     "form": "v2"
+    },
+    {
+     "text": "A storm has hit the city.",
+     "word": "hit",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hold",
+   "v1": "hold",
+   "v2": "held",
+   "v3": "held",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ushlab turmoq",
+   "ipa": {
+    "v1": "/həʊld/",
+    "v2": "/held/",
+    "v3": "/held/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can you hold my bag for a minute?",
+     "word": "hold",
+     "form": "v1"
+    },
+    {
+     "text": "She held the baby in her arms.",
+     "word": "held",
+     "form": "v2"
+    },
+    {
+     "text": "They have held the festival here every year.",
+     "word": "held",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hurt",
+   "v1": "hurt",
+   "v2": "hurt",
+   "v3": "hurt",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "og'ritmoq, jarohatlamoq",
+   "ipa": {
+    "v1": "/hɜːt/",
+    "v2": "/hɜːt/",
+    "v3": "/hɜːt/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "These new shoes hurt my feet.",
+     "word": "hurt",
+     "form": "v1"
+    },
+    {
+     "text": "I hurt my leg during the game.",
+     "word": "hurt",
+     "form": "v2"
+    },
+    {
+     "text": "Have you hurt yourself?",
+     "word": "hurt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "v1": "learn",
+   "v2": "learnt",
+   "v3": "learnt",
+   "alt": {
+    "v2": [
+     "learned"
+    ],
+    "v3": [
+     "learned"
+    ]
+   },
+   "uz": "o'rganmoq",
+   "ipa": {
+    "v1": "/lɜːn/",
+    "v2": "/lɜːnt/",
+    "v3": "/lɜːnt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I want to learn Spanish.",
+     "word": "learn",
+     "form": "v1"
+    },
+    {
+     "text": "We learnt a new song today.",
+     "word": "learnt",
+     "form": "v2"
+    },
+    {
+     "text": "She has learnt a lot of new words.",
+     "word": "learnt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "let",
+   "v1": "let",
+   "v2": "let",
+   "v3": "let",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ruxsat bermoq, qo'ymoq",
+   "ipa": {
+    "v1": "/let/",
+    "v2": "/let/",
+    "v3": "/let/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Let me help you.",
+     "word": "Let",
+     "form": "v1"
+    },
+    {
+     "text": "My parents let me stay up late on Friday.",
+     "word": "let",
+     "form": "v2"
+    },
+    {
+     "text": "The teacher has let us go home early.",
+     "word": "let",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "lend",
+   "v1": "lend",
+   "v2": "lent",
+   "v3": "lent",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qarzga bermoq",
+   "ipa": {
+    "v1": "/lend/",
+    "v2": "/lent/",
+    "v3": "/lent/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can you lend me your pencil?",
+     "word": "lend",
+     "form": "v1"
+    },
+    {
+     "text": "I lent him some money.",
+     "word": "lent",
+     "form": "v2"
+    },
+    {
+     "text": "She has lent her car to her brother.",
+     "word": "lent",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "mean",
+   "v1": "mean",
+   "v2": "meant",
+   "v3": "meant",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "anglatmoq, nazarda tutmoq",
+   "ipa": {
+    "v1": "/miːn/",
+    "v2": "/ment/",
+    "v3": "/ment/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "What does this word mean?",
+     "word": "mean",
+     "form": "v1"
+    },
+    {
+     "text": "I meant to call you, but I forgot.",
+     "word": "meant",
+     "form": "v2"
+    },
+    {
+     "text": "This trip has meant a lot to me.",
+     "word": "meant",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "v1": "ring",
+   "v2": "rang",
+   "v3": "rung",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "jiringlamoq, qo'ng'iroq qilmoq",
+   "ipa": {
+    "v1": "/rɪŋ/",
+    "v2": "/ræŋ/",
+    "v3": "/rʌŋ/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I'll ring you tonight.",
+     "word": "ring",
+     "form": "v1"
+    },
+    {
+     "text": "The phone rang in the middle of the night.",
+     "word": "rang",
+     "form": "v2"
+    },
+    {
+     "text": "Has the bell rung yet?",
+     "word": "rung",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "show",
+   "v1": "show",
+   "v2": "showed",
+   "v3": "shown",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ko'rsatmoq",
+   "ipa": {
+    "v1": "/ʃəʊ/",
+    "v2": "/ʃəʊd/",
+    "v3": "/ʃəʊn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Can you show me the way?",
+     "word": "show",
+     "form": "v1"
+    },
+    {
+     "text": "She showed us her new house.",
+     "word": "showed",
+     "form": "v2"
+    },
+    {
+     "text": "He has shown me his photos.",
+     "word": "shown",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "shut",
+   "v1": "shut",
+   "v2": "shut",
+   "v3": "shut",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yopmoq",
+   "ipa": {
+    "v1": "/ʃʌt/",
+    "v2": "/ʃʌt/",
+    "v3": "/ʃʌt/"
+   },
+   "level": "A2",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Please shut the door.",
+     "word": "shut",
+     "form": "v1"
+    },
+    {
+     "text": "He shut the window because it was cold.",
+     "word": "shut",
+     "form": "v2"
+    },
+    {
+     "text": "The shop has shut for the day.",
+     "word": "shut",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "steal",
+   "v1": "steal",
+   "v2": "stole",
+   "v3": "stolen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'g'irlamoq",
+   "ipa": {
+    "v1": "/stiːl/",
+    "v2": "/stəʊl/",
+    "v3": "/ˈstəʊlən/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "It is wrong to steal.",
+     "word": "steal",
+     "form": "v1"
+    },
+    {
+     "text": "Someone stole my bike last night.",
+     "word": "stole",
+     "form": "v2"
+    },
+    {
+     "text": "My wallet has been stolen!",
+     "word": "stolen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "v1": "throw",
+   "v2": "threw",
+   "v3": "thrown",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "otmoq, uloqtirmoq",
+   "ipa": {
+    "v1": "/θrəʊ/",
+    "v2": "/θruː/",
+    "v3": "/θrəʊn/"
+   },
+   "level": "A2",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Throw the ball to me!",
+     "word": "Throw",
+     "form": "v1"
+    },
+    {
+     "text": "He threw the paper in the bin.",
+     "word": "threw",
+     "form": "v2"
+    },
+    {
+     "text": "Have you thrown away the old newspapers?",
+     "word": "thrown",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "become",
+   "v1": "become",
+   "v2": "became",
+   "v3": "become",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "bo'lmoq (aylanmoq)",
+   "ipa": {
+    "v1": "/bɪˈkʌm/",
+    "v2": "/bɪˈkeɪm/",
+    "v3": "/bɪˈkʌm/"
+   },
+   "level": "A2",
+   "group": "ABA",
+   "examples": [
+    {
+     "text": "I want to become a pilot.",
+     "word": "become",
+     "form": "v1"
+    },
+    {
+     "text": "She became a famous singer.",
+     "word": "became",
+     "form": "v2"
+    },
+    {
+     "text": "It has become very cold.",
+     "word": "become",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "v1": "spell",
+   "v2": "spelt",
+   "v3": "spelt",
+   "alt": {
+    "v2": [
+     "spelled"
+    ],
+    "v3": [
+     "spelled"
+    ]
+   },
+   "uz": "harflab aytmoq",
+   "ipa": {
+    "v1": "/spel/",
+    "v2": "/spelt/",
+    "v3": "/spelt/"
+   },
+   "level": "A2",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "How do you spell your name?",
+     "word": "spell",
+     "form": "v1"
+    },
+    {
+     "text": "I spelt the word wrong in the test.",
+     "word": "spelt",
+     "form": "v2"
+    },
+    {
+     "text": "Have you spelt it correctly?",
+     "word": "spelt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "v1": "set",
+   "v2": "set",
+   "v3": "set",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "o'rnatmoq, qo'ymoq",
+   "ipa": {
+    "v1": "/set/",
+    "v2": "/set/",
+    "v3": "/set/"
+   },
+   "level": "B1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Please set the table for dinner.",
+     "word": "set",
+     "form": "v1"
+    },
+    {
+     "text": "I set my alarm for six o'clock.",
+     "word": "set",
+     "form": "v2"
+    },
+    {
+     "text": "The sun has set.",
+     "word": "set",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "blow",
+   "v1": "blow",
+   "v2": "blew",
+   "v3": "blown",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "esmoq, puflamoq",
+   "ipa": {
+    "v1": "/bləʊ/",
+    "v2": "/bluː/",
+    "v3": "/bləʊn/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Blow out the candles!",
+     "word": "Blow",
+     "form": "v1"
+    },
+    {
+     "text": "The wind blew all night.",
+     "word": "blew",
+     "form": "v2"
+    },
+    {
+     "text": "The storm has blown down some trees.",
+     "word": "blown",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "bite",
+   "v1": "bite",
+   "v2": "bit",
+   "v3": "bitten",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "tishlamoq",
+   "ipa": {
+    "v1": "/baɪt/",
+    "v2": "/bɪt/",
+    "v3": "/ˈbɪtən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Don't worry, the dog won't bite.",
+     "word": "bite",
+     "form": "v1"
+    },
+    {
+     "text": "A mosquito bit me last night.",
+     "word": "bit",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever been bitten by a snake?",
+     "word": "bitten",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "burn",
+   "v1": "burn",
+   "v2": "burnt",
+   "v3": "burnt",
+   "alt": {
+    "v2": [
+     "burned"
+    ],
+    "v3": [
+     "burned"
+    ]
+   },
+   "uz": "yonmoq, kuydirmoq",
+   "ipa": {
+    "v1": "/bɜːn/",
+    "v2": "/bɜːnt/",
+    "v3": "/bɜːnt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Be careful, you might burn your hand.",
+     "word": "burn",
+     "form": "v1"
+    },
+    {
+     "text": "I burnt the toast this morning.",
+     "word": "burnt",
+     "form": "v2"
+    },
+    {
+     "text": "The fire has burnt the old house.",
+     "word": "burnt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "deal",
+   "v1": "deal",
+   "v2": "dealt",
+   "v3": "dealt",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "hal qilmoq, shug'ullanmoq",
+   "ipa": {
+    "v1": "/diːl/",
+    "v2": "/delt/",
+    "v3": "/delt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I can deal with this problem.",
+     "word": "deal",
+     "form": "v1"
+    },
+    {
+     "text": "She dealt with the angry customer very well.",
+     "word": "dealt",
+     "form": "v2"
+    },
+    {
+     "text": "We have dealt with all the questions.",
+     "word": "dealt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "dig",
+   "v1": "dig",
+   "v2": "dug",
+   "v3": "dug",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qazimoq",
+   "ipa": {
+    "v1": "/dɪɡ/",
+    "v2": "/dʌɡ/",
+    "v3": "/dʌɡ/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Dogs like to dig holes.",
+     "word": "dig",
+     "form": "v1"
+    },
+    {
+     "text": "We dug a hole to plant the tree.",
+     "word": "dug",
+     "form": "v2"
+    },
+    {
+     "text": "They have dug a well in the village.",
+     "word": "dug",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "dream",
+   "v1": "dream",
+   "v2": "dreamt",
+   "v3": "dreamt",
+   "alt": {
+    "v2": [
+     "dreamed"
+    ],
+    "v3": [
+     "dreamed"
+    ]
+   },
+   "uz": "tush ko'rmoq, orzu qilmoq",
+   "ipa": {
+    "v1": "/driːm/",
+    "v2": "/dremt/",
+    "v3": "/dremt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "I dream of travelling around the world.",
+     "word": "dream",
+     "form": "v1"
+    },
+    {
+     "text": "Last night I dreamt about flying.",
+     "word": "dreamt",
+     "form": "v2"
+    },
+    {
+     "text": "She has always dreamt of being an actress.",
+     "word": "dreamt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "feed",
+   "v1": "feed",
+   "v2": "fed",
+   "v3": "fed",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "boqmoq, ovqatlantirmoq",
+   "ipa": {
+    "v1": "/fiːd/",
+    "v2": "/fed/",
+    "v3": "/fed/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Don't forget to feed the cat.",
+     "word": "feed",
+     "form": "v1"
+    },
+    {
+     "text": "We fed the ducks in the park.",
+     "word": "fed",
+     "form": "v2"
+    },
+    {
+     "text": "Have you fed the dog today?",
+     "word": "fed",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "fight",
+   "v1": "fight",
+   "v2": "fought",
+   "v3": "fought",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "urishmoq, kurashmoq",
+   "ipa": {
+    "v1": "/faɪt/",
+    "v2": "/fɔːt/",
+    "v3": "/fɔːt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "My brothers often fight over the TV.",
+     "word": "fight",
+     "form": "v1"
+    },
+    {
+     "text": "The soldiers fought bravely.",
+     "word": "fought",
+     "form": "v2"
+    },
+    {
+     "text": "Doctors have fought this disease for years.",
+     "word": "fought",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "forgive",
+   "v1": "forgive",
+   "v2": "forgave",
+   "v3": "forgiven",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "kechirmoq",
+   "ipa": {
+    "v1": "/fəˈɡɪv/",
+    "v2": "/fəˈɡeɪv/",
+    "v3": "/fəˈɡɪvən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Please forgive me.",
+     "word": "forgive",
+     "form": "v1"
+    },
+    {
+     "text": "She forgave her friend for the mistake.",
+     "word": "forgave",
+     "form": "v2"
+    },
+    {
+     "text": "Have you forgiven him?",
+     "word": "forgiven",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "freeze",
+   "v1": "freeze",
+   "v2": "froze",
+   "v3": "frozen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "muzlamoq",
+   "ipa": {
+    "v1": "/friːz/",
+    "v2": "/frəʊz/",
+    "v3": "/ˈfrəʊzən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "In January the river can freeze.",
+     "word": "freeze",
+     "form": "v1"
+    },
+    {
+     "text": "The lake froze last winter.",
+     "word": "froze",
+     "form": "v2"
+    },
+    {
+     "text": "My hands have frozen!",
+     "word": "frozen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hang",
+   "v1": "hang",
+   "v2": "hung",
+   "v3": "hung",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "osmoq, ilmoq",
+   "ipa": {
+    "v1": "/hæŋ/",
+    "v2": "/hʌŋ/",
+    "v3": "/hʌŋ/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "You can hang your coat here.",
+     "word": "hang",
+     "form": "v1"
+    },
+    {
+     "text": "She hung the picture on the wall.",
+     "word": "hung",
+     "form": "v2"
+    },
+    {
+     "text": "We have hung lights on the tree.",
+     "word": "hung",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "hide",
+   "v1": "hide",
+   "v2": "hid",
+   "v3": "hidden",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yashirmoq, berkinmoq",
+   "ipa": {
+    "v1": "/haɪd/",
+    "v2": "/hɪd/",
+    "v3": "/ˈhɪdən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Let's hide behind the door.",
+     "word": "hide",
+     "form": "v1"
+    },
+    {
+     "text": "The cat hid under the bed.",
+     "word": "hid",
+     "form": "v2"
+    },
+    {
+     "text": "Where have you hidden the keys?",
+     "word": "hidden",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "lead",
+   "v1": "lead",
+   "v2": "led",
+   "v3": "led",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "boshqarmoq, yetaklamoq",
+   "ipa": {
+    "v1": "/liːd/",
+    "v2": "/led/",
+    "v3": "/led/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "This road will lead you to the city centre.",
+     "word": "lead",
+     "form": "v1"
+    },
+    {
+     "text": "The guide led us through the old town.",
+     "word": "led",
+     "form": "v2"
+    },
+    {
+     "text": "She has led the team for five years.",
+     "word": "led",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "lie",
+   "v1": "lie",
+   "v2": "lay",
+   "v3": "lain",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yotmoq",
+   "ipa": {
+    "v1": "/laɪ/",
+    "v2": "/leɪ/",
+    "v3": "/leɪn/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I like to lie on the beach.",
+     "word": "lie",
+     "form": "v1"
+    },
+    {
+     "text": "He lay in bed all morning.",
+     "word": "lay",
+     "form": "v2"
+    },
+    {
+     "text": "The book has lain on the table for weeks.",
+     "word": "lain",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "v1": "light",
+   "v2": "lit",
+   "v3": "lit",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yoqmoq (olov, chiroq)",
+   "ipa": {
+    "v1": "/laɪt/",
+    "v2": "/lɪt/",
+    "v3": "/lɪt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Can you light the candles?",
+     "word": "light",
+     "form": "v1"
+    },
+    {
+     "text": "We lit a fire to keep warm.",
+     "word": "lit",
+     "form": "v2"
+    },
+    {
+     "text": "Have you lit the oven?",
+     "word": "lit",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "quit",
+   "v1": "quit",
+   "v2": "quit",
+   "v3": "quit",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "tashlamoq, to'xtatmoq",
+   "ipa": {
+    "v1": "/kwɪt/",
+    "v2": "/kwɪt/",
+    "v3": "/kwɪt/"
+   },
+   "level": "B1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "My uncle wants to quit smoking.",
+     "word": "quit",
+     "form": "v1"
+    },
+    {
+     "text": "She quit her job last year.",
+     "word": "quit",
+     "form": "v2"
+    },
+    {
+     "text": "He has quit the football team.",
+     "word": "quit",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "rise",
+   "v1": "rise",
+   "v2": "rose",
+   "v3": "risen",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "ko'tarilmoq, chiqmoq",
+   "ipa": {
+    "v1": "/raɪz/",
+    "v2": "/rəʊz/",
+    "v3": "/ˈrɪzən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Prices often rise in winter.",
+     "word": "rise",
+     "form": "v1"
+    },
+    {
+     "text": "Prices rose last month.",
+     "word": "rose",
+     "form": "v2"
+    },
+    {
+     "text": "The river has risen after the rain.",
+     "word": "risen",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "seek",
+   "v1": "seek",
+   "v2": "sought",
+   "v3": "sought",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "izlamoq",
+   "ipa": {
+    "v1": "/siːk/",
+    "v2": "/sɔːt/",
+    "v3": "/sɔːt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Many people seek advice from her.",
+     "word": "seek",
+     "form": "v1"
+    },
+    {
+     "text": "They sought help from the police.",
+     "word": "sought",
+     "form": "v2"
+    },
+    {
+     "text": "Scientists have sought the answer for years.",
+     "word": "sought",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "shake",
+   "v1": "shake",
+   "v2": "shook",
+   "v3": "shaken",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "silkitmoq, qo'l berib ko'rishmoq",
+   "ipa": {
+    "v1": "/ʃeɪk/",
+    "v2": "/ʃʊk/",
+    "v3": "/ˈʃeɪkən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Shake the bottle before you open it.",
+     "word": "Shake",
+     "form": "v1"
+    },
+    {
+     "text": "He shook my hand and smiled.",
+     "word": "shook",
+     "form": "v2"
+    },
+    {
+     "text": "The earthquake has shaken the whole city.",
+     "word": "shaken",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "shine",
+   "v1": "shine",
+   "v2": "shone",
+   "v3": "shone",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "porlamoq, yarqiramoq",
+   "ipa": {
+    "v1": "/ʃaɪn/",
+    "v2": "/ʃɒn/",
+    "v3": "/ʃɒn/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "The stars shine at night.",
+     "word": "shine",
+     "form": "v1"
+    },
+    {
+     "text": "The sun shone all day yesterday.",
+     "word": "shone",
+     "form": "v2"
+    },
+    {
+     "text": "The sun has shone all week.",
+     "word": "shone",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "shoot",
+   "v1": "shoot",
+   "v2": "shot",
+   "v3": "shot",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "otmoq (o'q), suratga olmoq",
+   "ipa": {
+    "v1": "/ʃuːt/",
+    "v2": "/ʃɒt/",
+    "v3": "/ʃɒt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "He likes to shoot videos with his phone.",
+     "word": "shoot",
+     "form": "v1"
+    },
+    {
+     "text": "She shot the ball into the goal.",
+     "word": "shot",
+     "form": "v2"
+    },
+    {
+     "text": "They have shot a new film in Khiva.",
+     "word": "shot",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "sink",
+   "v1": "sink",
+   "v2": "sank",
+   "v3": "sunk",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "cho'kmoq",
+   "ipa": {
+    "v1": "/sɪŋk/",
+    "v2": "/sæŋk/",
+    "v3": "/sʌŋk/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Stones sink in water.",
+     "word": "sink",
+     "form": "v1"
+    },
+    {
+     "text": "The old ship sank in a storm.",
+     "word": "sank",
+     "form": "v2"
+    },
+    {
+     "text": "The boat has sunk.",
+     "word": "sunk",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "spread",
+   "v1": "spread",
+   "v2": "spread",
+   "v3": "spread",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yoymoq, tarqalmoq",
+   "ipa": {
+    "v1": "/spred/",
+    "v2": "/spred/",
+    "v3": "/spred/"
+   },
+   "level": "B1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "Spread some butter on the bread.",
+     "word": "Spread",
+     "form": "v1"
+    },
+    {
+     "text": "The news spread quickly.",
+     "word": "spread",
+     "form": "v2"
+    },
+    {
+     "text": "The fire has spread to the next building.",
+     "word": "spread",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "stick",
+   "v1": "stick",
+   "v2": "stuck",
+   "v3": "stuck",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yopishtirmoq, tiqilib qolmoq",
+   "ipa": {
+    "v1": "/stɪk/",
+    "v2": "/stʌk/",
+    "v3": "/stʌk/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Stick the stamp on the envelope.",
+     "word": "Stick",
+     "form": "v1"
+    },
+    {
+     "text": "The children stuck their pictures on the wall.",
+     "word": "stuck",
+     "form": "v2"
+    },
+    {
+     "text": "The door has stuck again.",
+     "word": "stuck",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "strike",
+   "v1": "strike",
+   "v2": "struck",
+   "v3": "struck",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "urmoq, zarba bermoq",
+   "ipa": {
+    "v1": "/straɪk/",
+    "v2": "/strʌk/",
+    "v3": "/strʌk/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Lightning can strike tall trees.",
+     "word": "strike",
+     "form": "v1"
+    },
+    {
+     "text": "The clock struck twelve.",
+     "word": "struck",
+     "form": "v2"
+    },
+    {
+     "text": "A strong storm has struck the coast.",
+     "word": "struck",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "swear",
+   "v1": "swear",
+   "v2": "swore",
+   "v3": "sworn",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qasam ichmoq",
+   "ipa": {
+    "v1": "/sweə/",
+    "v2": "/swɔː/",
+    "v3": "/swɔːn/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I swear I didn't do it!",
+     "word": "swear",
+     "form": "v1"
+    },
+    {
+     "text": "He swore to tell the truth.",
+     "word": "swore",
+     "form": "v2"
+    },
+    {
+     "text": "She has sworn never to lie again.",
+     "word": "sworn",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "tear",
+   "v1": "tear",
+   "v2": "tore",
+   "v3": "torn",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yirtmoq",
+   "ipa": {
+    "v1": "/teə/",
+    "v2": "/tɔː/",
+    "v3": "/tɔːn/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "Don't tear the page!",
+     "word": "tear",
+     "form": "v1"
+    },
+    {
+     "text": "He tore his jeans on the fence.",
+     "word": "tore",
+     "form": "v2"
+    },
+    {
+     "text": "The map has torn in half.",
+     "word": "torn",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "bend",
+   "v1": "bend",
+   "v2": "bent",
+   "v3": "bent",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "egmoq, bukmoq",
+   "ipa": {
+    "v1": "/bend/",
+    "v2": "/bent/",
+    "v3": "/bent/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Bend your knees when you lift something heavy.",
+     "word": "Bend",
+     "form": "v1"
+    },
+    {
+     "text": "He bent down to pick up the coin.",
+     "word": "bent",
+     "form": "v2"
+    },
+    {
+     "text": "The wind has bent the young trees.",
+     "word": "bent",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "bet",
+   "v1": "bet",
+   "v2": "bet",
+   "v3": "bet",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "garov o'ynamoq, ishonmoq",
+   "ipa": {
+    "v1": "/bet/",
+    "v2": "/bet/",
+    "v3": "/bet/"
+   },
+   "level": "B1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "I bet you can't jump that high!",
+     "word": "bet",
+     "form": "v1"
+    },
+    {
+     "text": "He bet me that it would rain.",
+     "word": "bet",
+     "form": "v2"
+    },
+    {
+     "text": "I have bet on the wrong team again.",
+     "word": "bet",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "upset",
+   "v1": "upset",
+   "v2": "upset",
+   "v3": "upset",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "xafa qilmoq",
+   "ipa": {
+    "v1": "/ʌpˈset/",
+    "v2": "/ʌpˈset/",
+    "v3": "/ʌpˈset/"
+   },
+   "level": "B1",
+   "group": "AAA",
+   "examples": [
+    {
+     "text": "I didn't want to upset you.",
+     "word": "upset",
+     "form": "v1"
+    },
+    {
+     "text": "The bad news upset her.",
+     "word": "upset",
+     "form": "v2"
+    },
+    {
+     "text": "His words have upset everyone.",
+     "word": "upset",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "lay",
+   "v1": "lay",
+   "v2": "laid",
+   "v3": "laid",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "qo'ymoq, tuxum qo'ymoq",
+   "ipa": {
+    "v1": "/leɪ/",
+    "v2": "/leɪd/",
+    "v3": "/leɪd/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "Chickens lay eggs.",
+     "word": "lay",
+     "form": "v1"
+    },
+    {
+     "text": "She laid the baby on the bed.",
+     "word": "laid",
+     "form": "v2"
+    },
+    {
+     "text": "They have laid a new carpet in the hall.",
+     "word": "laid",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "smell",
+   "v1": "smell",
+   "v2": "smelt",
+   "v3": "smelt",
+   "alt": {
+    "v2": [
+     "smelled"
+    ],
+    "v3": [
+     "smelled"
+    ]
+   },
+   "uz": "hidlamoq, hid taratmoq",
+   "ipa": {
+    "v1": "/smel/",
+    "v2": "/smelt/",
+    "v3": "/smelt/"
+   },
+   "level": "B1",
+   "group": "ABB",
+   "examples": [
+    {
+     "text": "The flowers smell lovely.",
+     "word": "smell",
+     "form": "v1"
+    },
+    {
+     "text": "I smelt smoke in the kitchen.",
+     "word": "smelt",
+     "form": "v2"
+    },
+    {
+     "text": "Have you ever smelt fresh coffee?",
+     "word": "smelt",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "beat",
+   "v1": "beat",
+   "v2": "beat",
+   "v3": "beaten",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "yengmoq, urmoq",
+   "ipa": {
+    "v1": "/biːt/",
+    "v2": "/biːt/",
+    "v3": "/ˈbiːtən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "I always beat my brother at chess.",
+     "word": "beat",
+     "form": "v1"
+    },
+    {
+     "text": "Our team beat them three to one.",
+     "word": "beat",
+     "form": "v2"
+    },
+    {
+     "text": "We have never been beaten at home.",
+     "word": "beaten",
+     "form": "v3"
+    }
+   ]
+  },
+  {
+   "id": "forbid",
+   "v1": "forbid",
+   "v2": "forbade",
+   "v3": "forbidden",
+   "alt": {
+    "v2": [],
+    "v3": []
+   },
+   "uz": "taqiqlamoq",
+   "ipa": {
+    "v1": "/fəˈbɪd/",
+    "v2": "/fəˈbæd/",
+    "v3": "/fəˈbɪdən/"
+   },
+   "level": "B1",
+   "group": "ABC",
+   "examples": [
+    {
+     "text": "My parents forbid me to play games late at night.",
+     "word": "forbid",
+     "form": "v1"
+    },
+    {
+     "text": "The school forbade phones in class.",
+     "word": "forbade",
+     "form": "v2"
+    },
+    {
+     "text": "Smoking is forbidden here.",
+     "word": "forbidden",
+     "form": "v3"
+    }
+   ]
+  }
+ ]
+}

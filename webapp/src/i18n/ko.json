@@ -1,0 +1,398 @@
+{
+  "brand": {
+    "name": "Ustozpro",
+    "tagline": "언어 학습 플랫폼"
+  },
+  "nav": {
+    "home": "홈",
+    "course": "강좌",
+    "practice": "연습",
+    "progress": "진도",
+    "more": "더보기"
+  },
+  "home": {
+    "hello": "안녕하세요, {{name}}님!",
+    "subtitle": "매일 조금씩, 계속 공부해요!",
+    "continue": "이어서 학습하기",
+    "startLearning": "학습 시작",
+    "noCourseTitle": "첫 강좌를 골라 보세요",
+    "noCourseText": "무료 강좌를 둘러보거나 비공개 강좌에 참여를 요청하세요.",
+    "explore": "강좌 둘러보기",
+    "tiles": {
+      "myCourse": "내 강좌",
+      "extraPractice": "추가 연습",
+      "dailyTask": "오늘의 과제",
+      "marathons": "마라톤",
+      "games": "게임",
+      "myProgress": "내 진도",
+      "leaderboard": "순위",
+      "resources": "자료실"
+    }
+  },
+  "course": {
+    "myCourses": "내 강좌",
+    "explore": "강좌 둘러보기",
+    "units": "단원",
+    "overview": "개요",
+    "unit": "{{number}}단원",
+    "lesson": "{{number}}과",
+    "lessons": "수업",
+    "materials": "자료",
+    "lessonsCount": "수업 {{count}}개",
+    "monthOf": "{{total}}개월 중 {{current}}개월",
+    "free": "무료",
+    "private": "비공개",
+    "accessUntil": "{{date}}까지 이용 가능",
+    "unlimited": "무제한 이용",
+    "join": "참여 요청",
+    "requestSent": "요청을 보냈어요",
+    "pendingText": "선생님의 승인을 기다리고 있어요. 텔레그램으로 알려 드릴게요.",
+    "expiredText": "이용 기간이 끝났어요. 계속하려면 다시 요청하세요.",
+    "lockedText": "승인된 학생만 이용할 수 있는 강좌예요. 요청을 보내면 선생님이 확인합니다.",
+    "joinCourse": "강좌 참여하기",
+    "noMaterials": "수업을 열면 자료가 여기에 나타나요.",
+    "progressLabel": "수업 {{total}}개 중 {{completed}}개 완료"
+  },
+  "lesson": {
+    "activities": "수업 활동",
+    "noVideo": "이 수업의 영상은 곧 추가됩니다.",
+    "markComplete": "수업 완료로 표시",
+    "completed": "완료",
+    "next": "다음 수업",
+    "locked": "이전 수업을 마치면 열려요.",
+    "noActivities": "이 수업에는 아직 활동이 없어요.",
+    "watchVideo": "영상 보기",
+    "videoInChat": "영상은 봇 채팅에서 열려요. 전달과 저장은 막혀 있어요.",
+    "videoSent": "영상을 봇 채팅으로 보냈어요.",
+    "goToChat": "채팅으로 이동",
+    "watchedIt": "영상을 봤어요",
+    "sendFailed": "영상을 보내지 못했어요. 다시 시도해 주세요.",
+    "botNotStarted": "먼저 봇을 열고 시작을 누른 뒤 다시 시도하세요."
+  },
+  "activity": {
+    "check": "정답 확인",
+    "tryAgain": "다시 하기",
+    "result": "{{total}}문제 중 {{correct}}문제 정답",
+    "backToLesson": "수업으로 돌아가기",
+    "download": "학습지 다운로드",
+    "markDone": "완료로 표시",
+    "done": "완료",
+    "speakingHint": "음성 메시지로 답을 녹음해(최대 {{minutes}}분) 텔레그램으로 선생님께 보내세요.",
+    "best": "최고 점수: {{score}}%",
+    "fileUnavailable": "파일이 아직 준비되지 않았어요."
+  },
+  "progress": {
+    "title": "내 진도",
+    "overview": "개요",
+    "skills": "영역별 진도",
+    "lessonsDone": "완료한 수업",
+    "activitiesDone": "완료한 활동",
+    "noData": "아직 데이터가 없어요",
+    "empty": "강좌를 시작하면 진도가 여기에 표시돼요."
+  },
+  "more": {
+    "title": "더보기",
+    "language": "앱 언어",
+    "role": {
+      "admin": "선생님(관리자)",
+      "student": "학생"
+    },
+    "about": "{{school}}은(는) 짧은 수업과 매일의 연습으로 학습을 도와요.",
+    "version": "버전 {{version}}",
+    "languageHint": "선생님이 고른 언어예요."
+  },
+  "soon": {
+    "title": "곧 공개",
+    "text": "이 메뉴를 준비하고 있어요. 다음 업데이트에서 만나요."
+  },
+  "skills": {
+    "vocabulary": "어휘",
+    "grammar": "문법",
+    "listening": "듣기",
+    "reading": "읽기",
+    "speaking": "말하기",
+    "writing": "쓰기"
+  },
+  "kinds": {
+    "vocabulary": "어휘",
+    "grammar": "문법",
+    "reading": "읽기",
+    "listening": "듣기",
+    "speaking": "말하기",
+    "writing": "쓰기",
+    "quiz": "퀴즈",
+    "worksheet": "학습지"
+  },
+  "errors": {
+    "generic": "문제가 생겼어요. 다시 시도해 주세요.",
+    "retry": "다시 시도",
+    "notFound": "찾을 수 없어요",
+    "auth": "학원의 텔레그램 봇에서 앱을 열어 주세요.",
+    "course_access_required": "이 수업을 열려면 강좌 이용 권한이 필요해요.",
+    "lesson_locked": "이전 수업을 마치면 열려요.",
+    "timeout": "서버가 응답하지 않아요. 연결을 확인하고 다시 시도하세요.",
+    "otherTeacher": "다른 선생님의 학생이에요. 내 선생님의 봇에서 앱을 열어 주세요.",
+    "emptySection": "아직 비어 있어요. 선생님이 곧 활동을 추가할 거예요 🙂",
+    "sectionOff": "이 메뉴는 학원에서 꺼져 있어요."
+  },
+  "daily": {
+    "title": "오늘의 말하기 과제",
+    "today": "오늘의 주제",
+    "answer": "음성 메시지로 답하기",
+    "answerHint": "주제가 봇 채팅으로 전송돼요. 그곳에서 음성 메시지(최대 {{minutes}}분)로 답하면 AI가 바로 평가해요.",
+    "sent": "주제를 봇 채팅으로 보냈어요. 음성 메시지로 답해 주세요.",
+    "goToChat": "채팅으로 이동",
+    "attempts": "오늘 시도: {{used}} / {{max}}",
+    "limit": "오늘의 시도를 모두 사용했어요. 내일 새 주제로 만나요!",
+    "streak": "{{count}}일 연속",
+    "noStreak": "오늘부터 연속 기록을 시작해요",
+    "best": "오늘 최고 점수",
+    "lastResult": "최근 피드백",
+    "aiOff": "AI 평가는 현재 꺼져 있어요. 선생님이 직접 확인해요.",
+    "failed": "주제를 보내지 못했어요. 다시 시도해 주세요.",
+    "botNotStarted": "먼저 봇을 열고 시작을 누른 뒤 다시 시도하세요.",
+    "week": ["월", "화", "수", "목", "금", "토", "일"],
+    "level": "내 수준",
+    "levelNames": {
+      "A2": "초급",
+      "B1": "중급",
+      "B2": "중상급",
+      "C1": "고급"
+    },
+    "questions": "생각해 볼 질문",
+    "newTopic": "수준에 맞는 주제를 준비하고 있어요…"
+  },
+  "practice": {
+    "vocabReady": "단어장",
+    "readingReady": "책",
+    "sections_other": "섹션 {{count}}개",
+    "sets_other": "세트 {{count}}개",
+    "books_other": "책 {{count}}권"
+  },
+  "access": {
+    "formTitle": "선생님 승인이 필요해요",
+    "formText": "{{school}}은(는) 선생님이 승인한 학생만 이용할 수 있어요. 이름과 반을 보내 주세요.",
+    "again": "이전 요청이 승인되지 않았어요. 정보를 확인하고 다시 보내 주세요.",
+    "name": "이름과 성",
+    "group": "반 (예: 10-A)",
+    "send": "요청 보내기",
+    "badInput": "이름 전체(3글자 이상)와 반을 입력하세요.",
+    "pendingTitle": "요청을 보냈어요 ⏳",
+    "pendingText": "선생님이 승인하면 앱이 자동으로 열리고 봇이 메시지를 보내요.",
+    "check": "확인하기",
+    "toChat": "봇으로 돌아가기",
+    "rejectedTitle": "요청이 승인되지 않았어요",
+    "rejectedText": "실수라면 아래 타이머가 끝난 뒤 다시 요청할 수 있어요."
+  },
+  "certificate": {
+    "title": "축하해요, 강좌를 마쳤어요!",
+    "text": "수료증이 PDF로 봇 채팅에 도착해요.",
+    "get": "수료증 받기",
+    "sent": "봇 채팅으로 보냈어요 ✓"
+  },
+  "sections": {
+    "resources": {
+      "title": "자료실",
+      "empty": "선생님이 아직 자료를 올리지 않았어요.",
+      "open": "열기",
+      "kinds": {
+        "link": "링크",
+        "video": "영상",
+        "audio": "오디오",
+        "pdf": "PDF",
+        "note": "메모"
+      }
+    },
+    "practice": {
+      "title": "연습 문제 세트",
+      "fromTeacher": "선생님이 준비한 연습",
+      "questions": "{{count}}문제",
+      "best": "최고: {{score}}%",
+      "start": "시작",
+      "submit": "정답 확인",
+      "score": "내 점수: {{score}}%",
+      "again": "다시 하기",
+      "back": "세트 목록으로",
+      "answered": "{{total}}문제 중 {{done}}문제 답함",
+      "empty": "아직 연습 문제 세트가 없어요.",
+      "correct": "정답",
+      "wrong": "오답",
+      "answer": "정답: {{answer}}",
+      "continue": "이어서 하기",
+      "topics_other": "주제 {{count}}개"
+    },
+    "marathons": {
+      "title": "마라톤",
+      "empty": "아직 마라톤이 없어요. 선생님이 곧 시작할 거예요.",
+      "days": "{{count}}일",
+      "participants": "참가자 {{count}}명",
+      "join": "마라톤 참가하기",
+      "day": "{{day}}일차",
+      "locked": "{{day}}일차에 열려요",
+      "done": "완료",
+      "markDone": "오늘 과제를 다 했어요",
+      "progress": "{{total}}일 중 {{done}}일 완료",
+      "prize": "상품",
+      "points": "하루 +{{points}}점",
+      "openSet": "연습 열기",
+      "openLink": "링크 열기",
+      "battle": "배틀 — 실시간 대결",
+      "battleText": "친구와 1:1 단어 대결",
+      "kinds": {
+        "tasks": "매일 과제",
+        "streak": "연속 학습",
+        "points": "포인트 레이스",
+        "collection": "섹션 완주"
+      },
+      "rules": {
+        "streak": "{{days}}일 연속으로 연습하세요.",
+        "points": "{{ends}}까지 포인트를 가장 많이 모은 사람이 우승해요.",
+        "collection": "{{ends}}까지 단어 {{goal}}개를 모두 외우세요."
+      },
+      "mine": {
+        "tasks": "{{goal}}일 중 {{value}}일 완료",
+        "streak": "{{goal}}일 중 {{value}}일 연속",
+        "points": "내 포인트: {{value}}",
+        "collection": "단어 {{goal}}개 중 {{value}}개 외움"
+      },
+      "go": "연습하러 가기",
+      "standings": "순위"
+    },
+    "leaderboard": {
+      "title": "순위",
+      "week": "이번 주",
+      "month": "이번 달",
+      "all": "전체",
+      "points": "{{points}}점",
+      "you": "나",
+      "empty": "아직 점수가 없어요. 수업, 연습, 마라톤으로 순위에 올라 보세요!",
+      "how": "점수: 수업 10 · 활동 2 · 연습 세트 최대 20 · 마라톤 하루 10"
+    },
+    "closed": {
+      "title": "앱이 일시 중지되었어요",
+      "text": "{{school}}의 구독이 만료되었어요. 학습 기록은 안전해요 — 선생님이 갱신하면 바로 다시 열려요.",
+      "toChat": "봇으로 돌아가기"
+    },
+    "learning": "학습 언어: {{language}}"
+  },
+  "grammar": {
+    "answer": "정답",
+    "delete": "삭제",
+    "findError": "1. 틀린 단어를 누르세요",
+    "fixWith": "2. 이것으로 바꾸세요",
+    "order": "단어를 올바른 순서로 누르세요",
+    "partly": "부분 정답 · {{percent}}%",
+    "right": "정답!",
+    "writeHere": "여기에 답을 쓰세요",
+    "wrong": "아쉬워요"
+  },
+  "collections": {
+    "kinds": {
+      "word_path": "하루하루 단어",
+      "word_units": "단원별 단어 게임",
+      "forms": "형태 표",
+      "embed": "인터랙티브 활동"
+    },
+    "question": "{{total}}문제 중 {{n}}번",
+    "card": "{{total}}장 중 {{n}}번째 카드",
+    "whichWord": "어떤 단어일까요?",
+    "meaning": "무슨 뜻일까요?",
+    "writeForm": "형태를 쓰세요",
+    "writeWord": "단어를 쓰세요",
+    "letters": "{{count}}글자",
+    "rightAnswer": "정답",
+    "next": "다음",
+    "check": "확인",
+    "tapToFlip": "카드를 눌러 정답을 보세요",
+    "dontKnow": "몰라요",
+    "know": "알아요",
+    "matchPairs": "짝을 맞추세요",
+    "games": {
+      "flashcards": {
+        "name": "플래시카드",
+        "text": "카드를 뒤집고 알았는지 표시하세요"
+      },
+      "quiz": {
+        "name": "퀴즈",
+        "text": "알맞은 뜻을 고르세요"
+      },
+      "reverse": {
+        "name": "거꾸로",
+        "text": "뜻 → 단어"
+      },
+      "match": {
+        "name": "짝 맞추기",
+        "text": "단어와 뜻을 연결하세요"
+      },
+      "typing": {
+        "name": "받아쓰기",
+        "text": "단어를 직접 쓰세요"
+      }
+    },
+    "learnedHint": "정답을 맞히면 외운 단어가 되고, 틀리면 다시 나옵니다.",
+    "battleText": "이 단어로 친구와 대결하세요",
+    "openOutside": "브라우저에서 열기",
+    "empty": "선생님이 아직 아무것도 추가하지 않았어요.",
+    "learn": "학습",
+    "units": "단원",
+    "mixed": "모든 단원 섞기",
+    "revision": "복습",
+    "mistakesCount_other": "복습할 단어 {{count}}개",
+    "practise": "연습",
+    "search": "검색…",
+    "translation": "번역",
+    "nothingHere": "아직 연습할 것이 없어요.",
+    "materials": "강좌 자료",
+    "continue": "이어서 하기",
+    "mixedTitle": "섞어서",
+    "direction": "방향",
+    "chooseGame": "게임 선택",
+    "showWords": "단어 목록 보기",
+    "hideWords": "목록 닫기",
+    "fillGap": "빈칸 채우기",
+    "step1": "1/2단계 · 플래시카드",
+    "step2": "2/2단계 · 퀴즈",
+    "pathLine": "하루 {{per}}단어 · {{days}}일 과정",
+    "unitsLine_other": "{{count}}개 단원 단어 게임",
+    "vocab": {
+      "learn": {
+        "name": "플래시카드 + 퀴즈",
+        "text": "카드로 익히고 퀴즈 풀기"
+      },
+      "gap": {
+        "name": "빈칸 채우기",
+        "text": "문장을 완성하는 단어 고르기"
+      },
+      "match": {
+        "name": "짝 맞추기",
+        "text": "단어 6개와 뜻을 빠르게 연결"
+      },
+      "spelling": {
+        "name": "철자 스프린트",
+        "text": "뜻을 보고 단어 쓰기 · 60초"
+      }
+    }
+  },
+  "battle": {
+    "sources": {
+      "custom": "선생님 단어"
+    },
+    "wordsCount_other": "단어 {{count}}개"
+  },
+  "vocab": {
+    "result": "결과",
+    "accuracy": "정확도",
+    "yourMistakes": "틀린 문제",
+    "noMistakes": "하나도 안 틀렸어요! 🎉",
+    "playAgain": "다시 하기",
+    "practiseMistakes": "틀린 것만 연습",
+    "menu": "메뉴",
+    "unit": "{{n}}단원",
+    "words_other": "단어 {{count}}개"
+  },
+  "path": {
+    "today": "오늘의 학습",
+    "day": "{{n}}일차",
+    "days": "일차"
+  }
+}

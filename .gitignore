@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.demo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local SQLite database
+*.db
+
+# Server
+backups/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# local demo database
+backend/demo.db
+
+# Publisher word lists are not redistributed (load your own with `make content`)
+content/vocab/enterprise3.csv

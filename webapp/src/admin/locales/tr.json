@@ -1,0 +1,521 @@
+{
+  "nav": {
+    "overview": "Genel bakış",
+    "inbox": "İncelenecekler",
+    "students": "Öğrenciler",
+    "classes": "Sınıflar",
+    "gradebook": "Not defteri",
+    "requests": "İstekler",
+    "announcements": "Duyurular",
+    "reading": "Okuma",
+    "content": "Kurslar ve kelimeler",
+    "settings": "Ayarlar",
+    "history": "Geçmiş",
+    "teachers": "Öğretmenler",
+    "platform": "Platform",
+    "profile": "Diller ve bölümler",
+    "practice": "Ek pratik",
+    "marathons": "Maratonlar",
+    "resources": "Kaynaklar",
+    "leaderboard": "Sıralama",
+    "billing": "Ödemeler",
+    "console": "Ödeme konsolu",
+    "signOut": "Çıkış",
+    "language": "Panel dili",
+    "groupSchool": "Okul",
+    "groupContent": "İçerik",
+    "groupBusiness": "İşletme",
+    "sections": "Bölüm oluşturucu",
+    "leads": "Başvurular",
+    "apps": "Bölümler",
+    "groupOwner": "Platform"
+  },
+  "common": {
+    "save": "Kaydet",
+    "saved": "Kaydedildi ✓",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "add": "Ekle",
+    "create": "Oluştur",
+    "published": "Yayında",
+    "draft": "Taslak",
+    "error": "Bir şeyler ters gitti",
+    "confirmDelete": "Silinsin mi? Geri alınamaz.",
+    "back": "Geri",
+    "days": "gün",
+    "none": "Henüz bir şey yok.",
+    "tips": "İpuçları",
+    "students": "öğrenci",
+    "open": "Aç"
+  },
+  "profile": {
+    "title": "Diller ve bölümler",
+    "sub": "Okulunun öğrettiği dil, uygulamanın dilleri ve öğrencilerin gördüğü bölümler.",
+    "target": "Öğrettiğin dil",
+    "targetHint": "Telaffuz sesini ve içeriğin yazısını belirler.",
+    "ui": "Öğrenciler için uygulama dilleri",
+    "uiHint": "Öğrenciler bu diller arasında geçiş yapabilir.",
+    "default": "Varsayılan dil",
+    "sections": "Ana ekran bölümleri",
+    "sectionsHint": "Kapatılan bölüm uygulamadan kaybolur.",
+    "alwaysOn": "her zaman açık",
+    "leaderboard": "Sıralama dönemi",
+    "week": "Hafta",
+    "month": "Ay",
+    "all": "Tüm zamanlar"
+  },
+  "setup": {
+    "title": "Hoş geldin! Okulunu kuralım",
+    "sub": "4 kısa adım. Her şeyi sonra değiştirebilirsin.",
+    "step1": "Ad ve görünüm",
+    "step2": "Diller",
+    "step3": "Bölümler",
+    "step4": "İlk içerik",
+    "next": "İleri",
+    "back": "Geri",
+    "finish": "Bitir",
+    "skip": "Sonra",
+    "appTitle": "Uygulama adı",
+    "tagline": "Slogan",
+    "color": "Renk",
+    "firstContent": "Hazır bir şablonla başla — sonra doldurursun:",
+    "courseTpl": "Kurs iskeleti",
+    "marathonTpl": "Maraton",
+    "importTpl": "Dilbilgisi kitabını (JSON) alıştırma seti olarak içe aktar",
+    "created": "Oluşturuldu ✓",
+    "doneTitle": "Okulun hazır 🎉",
+    "doneText": "Öğrencileri bot bağlantısıyla davet et, sonra içeriği doldur.",
+    "step5": "Telegram botu",
+    "botIntro": "Öğrenciler uygulamayı sizin botunuzla açar. Bir dakika sürer:",
+    "bot1": "Telegram’da @BotFather’ı açın ve /newbot gönderin.",
+    "bot2": "Bir ad ve “bot” ile biten bir kullanıcı adı verin.",
+    "bot3": "BotFather’ın verdiği tokeni buraya yapıştırın.",
+    "botConnect": "Botu bağla",
+    "botOk": "Bot bağlandı: @{{name}}",
+    "botLater": "Bunu daha sonra “Diller ve bölümler” sayfasında da yapabilirsiniz."
+  },
+  "billing": {
+    "title": "Ödemeler",
+    "sub": "Planın, ödemelerin ve faturaların.",
+    "platform": "Platform",
+    "platformHint": "Öğrencilerin için uygulama ve yönetim paneli.",
+    "ai": "Yapay zekâ eklentisi",
+    "aiHint": "Konuşmayı yapay zekâ değerlendirir. Kapalıysa cevaplar sana gelir.",
+    "setup": "Kurulum ücreti (tek sefer)",
+    "setupText": "Okul, yönetim paneli, eğitim ve ilk ay dahil.",
+    "payNow": "Öde",
+    "state": {
+      "active": "Aktif",
+      "grace": "Ödeme gecikti",
+      "suspended": "Durduruldu",
+      "unpaid": "Ödenmedi",
+      "off": "Kapalı",
+      "exempt": "Ücretsiz (platform okulu)"
+    },
+    "paidUntil": "{{date}} tarihine kadar ödendi",
+    "daysLeft": "{{days}} gün kaldı",
+    "overdue": "{{days}} gün gecikti — {{date}} tarihinde durdurulacak",
+    "trial": "Ücretsiz deneme",
+    "buy": "Uzat",
+    "months": "{{count}} ay",
+    "perMonth": "/ ay",
+    "off10": "−%10",
+    "off20": "−%20",
+    "payCard": "Kartla öde",
+    "cardNumber": "Kart numarası",
+    "testCards": "Test kartları: {{ok}} başarılı, {{bad}} reddedilir.",
+    "pay": "${{amount}} öde",
+    "transfer": "Havale/EFT ile ödedim",
+    "transferNote": "Havale bilgileri",
+    "transferHint": "Tarih, tutar, kartın son 4 hanesi — sahip kontrol edip onaylar.",
+    "send": "Onaya gönder",
+    "invoices": "Faturalar",
+    "number": "No",
+    "product": "Hizmet",
+    "amount": "Tutar",
+    "status": "Durum",
+    "method": "Yöntem",
+    "inv": {
+      "open": "Ödeme bekleniyor",
+      "pending_review": "Onay bekleniyor",
+      "paid": "Ödendi",
+      "rejected": "Reddedildi",
+      "void": "İptal edildi"
+    },
+    "prod": {
+      "setup": "Kurulum",
+      "platform": "Platform",
+      "ai": "Yapay zekâ"
+    },
+    "aiOn": "Yapay zekâyı aç",
+    "aiOff": "Yapay zekâyı kapat",
+    "exempt": "Bu okuldan ücret alınmaz.",
+    "fail": {
+      "insufficient_funds": "Reddedildi: yetersiz bakiye",
+      "card_expired": "Reddedildi: kartın süresi dolmuş",
+      "invalid_card": "Kart numarası 16 haneli olmalı",
+      "unknown_test_card": "Test kartlarından birini gir"
+    },
+    "paid": "Ödeme alındı ✓",
+    "sent": "Gönderildi. Sahip onaylayacak."
+  },
+  "console": {
+    "title": "Ödeme konsolu",
+    "sub": "Tüm okulların planları, onaylanacak havaleler ve test saati.",
+    "schools": "Okullar",
+    "pending": "Onaylanacak havaleler",
+    "noPending": "Onaylanacak bir şey yok.",
+    "confirm": "Onayla",
+    "reject": "Reddet",
+    "reason": "Sebep (isteğe bağlı)",
+    "revenue": "Gelir (ödenen)",
+    "extend": "Günleri değiştir",
+    "exempt": "Ücretsiz",
+    "clock": "Test saati",
+    "clockHint": "Hatırlatmaları, ek süreyi ve durdurmayı görmek için zamanı ileri al. Sadece test için.",
+    "clockNow": "Platform zamanı: {{date}} ({{days}} gün kayma)",
+    "reset": "Bugüne dön",
+    "newSchool": "Yeni okul (botsuz, test için)",
+    "slug": "Kısa kimlik (ör. hangeul)",
+    "name": "Okul adı",
+    "adminId": "Öğretmenin Telegram ID'si",
+    "target": "Öğrettiği dil",
+    "recent": "Son ödemeler",
+    "setupPaid": "kurulum ödendi",
+    "setupUnpaid": "kurulum ödenmedi"
+  },
+  "practice": {
+    "title": "Ek pratik",
+    "sub": "Öğrencilerin “Ek pratik” bölümünde çözdüğü soru setleri. Cevaplar sunucuda kontrol edilir.",
+    "new": "Yeni set",
+    "titleField": "Başlık",
+    "description": "Kural veya açıklama",
+    "skill": "Beceri",
+    "level": "Seviye",
+    "group": "Grup (ör. Ünite 1)",
+    "questions": "Sorular",
+    "addQuestion": "Soru ekle",
+    "type": "Tür",
+    "question": "Soru",
+    "options": "Seçenekler (her satıra bir tane)",
+    "answer": "Doğru cevap",
+    "answers": "Kabul edilen cevaplar (her satıra bir tane)",
+    "sentence": "Cümle — boşluğu ___ ile işaretle",
+    "errorWord": "Yanlış kelime(ler), cümledeki gibi",
+    "fixes": "Düzeltme seçenekleri (her satıra bir tane, doğrusu ilk)",
+    "instruction": "Yönerge",
+    "source": "Yeniden yazılacak cümle",
+    "words": "Doğru sıradaki kelimeler (her satıra bir tane)",
+    "explanation": "Yanlış cevaptan sonra gösterilecek açıklama",
+    "import": "JSON içe aktar",
+    "importHint": "Dilbilgisi kitabı dosyası (ünite → konu → alıştırma): her konu bir set olur.",
+    "imported": "{{count}} set içe aktarıldı ✓",
+    "count": "{{count}} soru",
+    "average": "ortalama %{{score}}",
+    "types": {
+      "mcq": "Çoktan seçmeli",
+      "gap_fill": "Boşluk doldurma",
+      "error_correction": "Hatayı bul ve düzelt",
+      "transformation": "Yeniden yaz",
+      "word_order": "Cümle kur"
+    },
+    "sheetTitle": "Dosyayı bırakın — gerisini sistem yapar",
+    "sheetText": "Excel veya CSV: her satır bir soru. Sütunlar: unit, topic, question, options veya A/B/C/D, answer, explanation. Sütun adları Özbekçe, İngilizce, Rusça, Korece ve Türkçe tanınır. Sorular ünite → konu setlerine ayrılır, her üniteye karışık test eklenir.",
+    "sheetTemplate": "Örnek dosya",
+    "sheetDrop": "Dosyayı buraya bırakın veya tıklayın",
+    "sheetFound": "{{groups}} ünite · {{sets}} set · {{questions}} soru",
+    "sheetAi": "sütunları AI tanıdı",
+    "sheetSkipped_one": "{{count}} satır atlandı:",
+    "sheetSkipped_other": "{{count}} satır atlandı:",
+    "sheetSave": "{{count}} seti kaydet"
+  },
+  "marathons": {
+    "title": "Maratonlar",
+    "sub": "N günlük meydan okuma: öğrenci katıldıktan sonra her gün bir gün açılır.",
+    "new": "Boş maraton",
+    "fromTemplate": "Şablondan",
+    "dayPoints": "Günlük puan",
+    "prize": "Ödül",
+    "days": "Günler",
+    "addDay": "Gün ekle",
+    "dayTitle": "Gün başlığı",
+    "addTask": "Görev ekle",
+    "taskText": "Görev",
+    "taskLink": "Bağlantı",
+    "taskPractice": "Alıştırma seti",
+    "url": "https://…",
+    "chooseSet": "Set seç",
+    "participants": "{{count}} katılımcı",
+    "dayN": "{{day}}. gün",
+    "kind": "Maraton türü",
+    "kinds": {
+      "tasks": "Günlük görevler",
+      "streak": "Art arda günler",
+      "points": "Puan yarışı",
+      "collection": "Bölümü bitir"
+    },
+    "kindText": {
+      "tasks": "Yazdığınız görevler her gün bir gün açılır.",
+      "streak": "N gün art arda çalışma — uygulama kendisi sayar.",
+      "points": "Sürede en çok puanı toplayan kazanır.",
+      "collection": "Bir bölümün kelimelerini süre bitmeden öğrenme yarışı."
+    },
+    "streakDays": "Art arda gün",
+    "length": "Süre (gün)",
+    "start": "Başlangıç tarihi",
+    "collection": "Hangi bölüm"
+  },
+  "resources": {
+    "title": "Kaynaklar",
+    "sub": "Öğrencilerin için bağlantılar, videolar, dosyalar ve notlar.",
+    "new": "Kaynak ekle",
+    "kind": "Tür",
+    "url": "Bağlantı (https://…)",
+    "body": "Metin",
+    "tag": "Etiket (ör. Dilbilgisi)",
+    "kinds": {
+      "link": "Bağlantı",
+      "video": "Video",
+      "audio": "Ses",
+      "pdf": "PDF",
+      "note": "Not"
+    }
+  },
+  "leaderboard": {
+    "title": "Sıralama",
+    "sub": "Puanlar: ders 10, etkinlik 2, alıştırma seti en fazla 20, maraton günü 10.",
+    "empty": "Henüz puan yok."
+  },
+  "builder": {
+    "title": "Bölüm oluşturucu",
+    "sub": "Her dilde kendi bölümlerinizi oluşturun: kelime yolu, ünite oyunları, çekim tablosu veya dış etkinlik. Öğrenciler Laylo ile aynı ekranları görür.",
+    "pickEngine": "1. Bölüm türünü seçin",
+    "yours": "Bölümleriniz",
+    "none": "Henüz bölüm yok — yukarıdan bir tür seçin.",
+    "example": "Örnek",
+    "kinds": {
+      "word_path": {
+        "title": "Kelime yolu (günler)",
+        "text": "Her gün yeni kelimeler; gün bitince sonraki açılır."
+      },
+      "word_units": {
+        "title": "Kelime oyunları (üniteler)",
+        "text": "Kitap ünitelerine göre kelimeler ve 5 oyun."
+      },
+      "forms": {
+        "title": "Çekim tablosu",
+        "text": "Düzensiz fiiller gibi: sütun adlarını siz verirsiniz."
+      },
+      "embed": {
+        "title": "Dış etkinlik",
+        "text": "H5P, Wordwall, Quizlet, YouTube — bağlantıyla uygulama içinde."
+      }
+    },
+    "placements": {
+      "practice": "Extra Practice",
+      "games": "Oyunlar",
+      "both": "Extra Practice ve Oyunlar",
+      "course": "Sadece kurs içinde"
+    },
+    "rows_one": "{{count}} satır",
+    "rows_other": "{{count}} satır",
+    "learners_one": "{{count}} öğrenci",
+    "learners_other": "{{count}} öğrenci",
+    "confirmDelete": "“{{title}}” ve öğrencilerin buradaki sonuçları silinsin mi?",
+    "titleField": "Başlık (ör. Türkçe 1000)",
+    "subtitleField": "Kısa açıklama (kartta)",
+    "descriptionField": "Açıklama (bölüm sayfasında)",
+    "icon": "Simge",
+    "color": "Renk",
+    "where": "Nerede görünsün",
+    "placement": "Yer",
+    "course": "Kursa bağla",
+    "noCourse": "Bağlı değil",
+    "courseHint": "Bağlı bölümler kurs sayfasında “Kurs materyalleri”nde de görünür; “Sadece kurs içinde” yalnızca kayıtlı öğrencilere görünür.",
+    "url": "Etkinlik bağlantısı",
+    "urlHint": "Gömme (iframe) bağlantısını yapıştırın; açılmazsa öğrenci tarayıcıda açar.",
+    "games": "Oyunlar",
+    "gameNames": {
+      "flashcards": "Kartlar",
+      "quiz": "Test",
+      "reverse": "Ters test",
+      "match": "Eşleştirme",
+      "typing": "Yazma"
+    },
+    "formNames": "Sütun (biçim) adları",
+    "formNamesHint": "Ör. Mastar · Geçmiş · Gelecek, ya da V1 · V2 · V3.",
+    "addColumn": "sütun",
+    "perDay": "Günlük kelime",
+    "battle": "Öğrenciler bu kelimelerle Battle oynayabilir",
+    "saveAndAdd": "Kaydet ve kelime ekle",
+    "back": "Listeye dön",
+    "preview": "Öğrenci böyle görür",
+    "content": "2. İçerik",
+    "contentHint": "Sütunlar: {{columns}}. Zorunlu: {{required}}. Excel/CSV yükleyin, tablodan yapıştırın veya burada yazın.",
+    "upload": "Excel / CSV yükle",
+    "template": "Örnek dosya",
+    "pasteHint": "Excel veya Google Sheets’ten satırları kopyalayıp buraya yapıştırın (Ctrl+V)",
+    "uploaded": "Kaydedildi: {{count}} satır",
+    "addRow": "Satır ekle",
+    "saveRows": "{{count}} satırı kaydet",
+    "columns": {
+      "day": "Gün",
+      "unit": "Ünite",
+      "group": "Grup",
+      "term": "Kelime",
+      "translation": "Çeviri",
+      "transcription": "Okunuş",
+      "example": "Örnek",
+      "example_translation": "Örnek çevirisi"
+    },
+    "fromVocab": {
+      "title": "Kelimeler artık “Bölüm oluşturucu”da",
+      "text": "Her dilde: güne göre kelimeler, ünite oyunları veya çekim tablosu — kursa da bağlanır."
+    }
+  },
+  "leads": {
+    "title": "Başvurular",
+    "sub": "/start sayfasından kaydolanlar ve onlar için otomatik açılan okullar.",
+    "none": "Henüz kimse yok.",
+    "who": "Kim",
+    "organisation": "Kurum",
+    "students": "Öğrenci",
+    "contact": "İletişim",
+    "result": "Sonuç",
+    "when": "Ne zaman",
+    "created": "Okul #{{id}} açıldı",
+    "audience": {
+      "tutor": "Özel öğretmen",
+      "center": "Kurs merkezi",
+      "university": "Üniversite"
+    }
+  },
+  "apps": {
+    "title": "Bölümler",
+    "sub": "Öğrencilerin gördüğü uygulama düzeninde. Bir bölümü açıp doldurun.",
+    "off": "Kapalı",
+    "toggle": "Bölümleri aç / kapat",
+    "soon": "Yakında",
+    "extraSub": "Öğrenci Extra Practice’i açınca bu 6 beceriyi görür. Bir beceriyi açıp içerik ekleyin.",
+    "tiles": {
+      "courses": {
+        "title": "Kurslarım",
+        "text": "Kurslar, üniteler, dersler, video"
+      },
+      "extra_practice": {
+        "title": "Extra Practice",
+        "text": "Kelime, dilbilgisi, okuma…"
+      },
+      "daily_task": {
+        "title": "Daily Task",
+        "text": "Günlük konuşma konuları"
+      },
+      "marathons": {
+        "title": "Maratonlar",
+        "text": "Görev, seri, yarış"
+      },
+      "games": {
+        "title": "Oyunlar",
+        "text": "Ünite oyunları ve Battle"
+      },
+      "progress": {
+        "title": "İlerleme",
+        "text": "Not defteri: her öğrenci"
+      },
+      "leaderboard": {
+        "title": "Sıralama",
+        "text": "Puanlar ve kazananlar"
+      },
+      "resources": {
+        "title": "Kaynaklar",
+        "text": "Bağlantı, video, PDF, ses"
+      }
+    },
+    "skills": {
+      "vocabulary": {
+        "title": "Vocabulary",
+        "text": "Kelime bölümleri (Excel)"
+      },
+      "grammar": {
+        "title": "Grammar",
+        "text": "Soru setleri (Excel)"
+      },
+      "reading": {
+        "title": "Reading",
+        "text": "Kitaplar (PDF) ve görevler"
+      },
+      "listening": {
+        "title": "Listening",
+        "text": "Dinleme alıştırmaları"
+      },
+      "speaking": {
+        "title": "Speaking",
+        "text": "Daily Task konuları"
+      },
+      "writing": {
+        "title": "Writing",
+        "text": "Yazma görevleri"
+      }
+    },
+    "count": {
+      "sections_one": "{{count}} bölüm",
+      "sections_other": "{{count}} bölüm",
+      "sets_one": "{{count}} set",
+      "sets_other": "{{count}} set",
+      "books_one": "{{count}} kitap",
+      "books_other": "{{count}} kitap",
+      "daily": "Daily Task"
+    },
+    "pageSub": {
+      "courses": "Kurslar, üniteler, dersler ve videolar.",
+      "topics": "Her gün ve seviye (A2–C1) için bir konu. Boş bıraktığınız günler için AI yazar."
+    }
+  },
+  "vocab": {
+    "title": "Vocabulary",
+    "sub": "Kelime türleri oluşturun (Beginner 1000 veya Enterprise 3 gibi). Her birine bir CSV yükleyin — üniteler ve oyunlar otomatik hazırlanır.",
+    "new": "Yeni kelime türü",
+    "name": "Ad (ör. Enterprise 3)",
+    "line": "Kısa açıklama (isteğe bağlı)",
+    "create": "Oluştur ve CSV yükle",
+    "empty": "Henüz CSV yüklenmedi",
+    "perDay": "Günlük kelime",
+    "unitsLine": "{{words}} kelime · {{units}} ünite",
+    "pathLine": "{{words}} kelime · {{days}} gün",
+    "kinds": {
+      "word_units": {
+        "title": "Ünitelere göre oyunlar",
+        "text": "Enterprise 3 gibi: tüm üniteler açık, her birinde 4 oyun"
+      },
+      "word_path": {
+        "title": "Günlük kelime yolu",
+        "text": "Beginner 1000 gibi: her gün yeni kelimeler"
+      }
+    },
+    "uploadTitle": "CSV yükleyin",
+    "drop": "CSV’yi buraya bırakın veya tıklayın",
+    "replace": "Yeni CSV yükle (eskisinin yerine geçer, ilerleme korunur)",
+    "reading": "Okunuyor…",
+    "uploaded": "Hazır: {{words}} kelime, {{units}} ünite.",
+    "formatTitle": "CSV’de neler olmalı",
+    "cols": {
+      "unit": "ünite numarası (1, 2, 3…). Boş hücre üstteki üniteyi sürdürür; sütun yoksa 20’şer bölünür",
+      "day": "gün numarası. Sütun yoksa günlük kelime sayısına göre bölünür",
+      "word": "öğrenilecek kelime ({{lang}}) — zorunlu",
+      "translation": "çevirisi (öğrencilerin dilinde)",
+      "definition": "tanımı — çeviri yoksa kullanılır (en az biri gerekli)",
+      "example": "bir örnek cümle; kelime cümlede geçiyorsa “Boşluk Doldurma” sorusu oluşur"
+    },
+    "formatNote": "İlk satır sütun adlarıdır (İngilizce, Özbekçe, Rusça, Korece veya Türkçe). Excel (.xlsx) de olur.",
+    "template": "Örnek dosyayı indir",
+    "result": "{{units}} ünite · {{words}} kelime",
+    "unit": "Ünite {{n}}",
+    "day": "{{n}}. gün",
+    "words_one": "{{count}} kelime",
+    "words_other": "{{count}} kelime",
+    "gamesNote": "Her ünitede öğrenci Kartlar + Test, Boşluk Doldurma, Eşleştirme, Yazım Yarışı ve iki yönü görür.",
+    "hide": "Gizle",
+    "show": "Öğrencilere göster"
+  }
+}

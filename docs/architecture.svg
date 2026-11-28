@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="590" viewBox="0 0 1220 590" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Laylo Ustozpro system architecture</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#6236b3" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7647d0"/>
+    </marker>
+    <marker id="arrow-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a07be8"/>
+    </marker>
+    <style>
+      .group { fill: #f8f5fe; stroke: #e2d6f8; stroke-width: 1.5; }
+      .group-label { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #8a5ce0; }
+      .card { fill: #ffffff; stroke: #e6ddf8; stroke-width: 1.2; filter: url(#shadow); }
+      .title { font-size: 15px; font-weight: 700; fill: #261c3c; }
+      .sub { font-size: 12px; fill: #6b6082; }
+      .flow { fill: none; stroke: #7647d0; stroke-width: 1.8; marker-end: url(#arrow); }
+      .signed { fill: none; stroke: #a07be8; stroke-width: 1.8; stroke-dasharray: 6 5; marker-end: url(#arrow-soft); }
+      .pill { fill: #ffffff; stroke: #e2d6f8; stroke-width: 1; }
+      .label { font-size: 11px; font-weight: 600; fill: #6236b3; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1219" height="589" rx="24" fill="#ffffff" stroke="#ebe4f8"/>
+
+  <!-- ===================== Groups ===================== -->
+  <rect class="group" x="30" y="90" width="280" height="450" rx="20"/>
+  <text class="group-label" x="52" y="118">TELEGRAM</text>
+
+  <rect class="group" x="340" y="90" width="540" height="450" rx="20" stroke-dasharray="7 6"/>
+  <text class="group-label" x="362" y="118">DIGITALOCEAN DROPLET · DOCKER COMPOSE</text>
+
+  <rect class="group" x="910" y="90" width="280" height="450" rx="20"/>
+  <text class="group-label" x="932" y="118">EXTERNAL SERVICES</text>
+
+  <!-- backend container -->
+  <rect x="600" y="140" width="255" height="250" rx="16" fill="#efe7fc" stroke="#d8c7f7" stroke-width="1.2"/>
+  <text x="616" y="160" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#7647d0">BACKEND · ONE PYTHON PROCESS</text>
+
+  <!-- ===================== Connections (drawn under cards) ===================== -->
+  <!-- Mini App -> Caddy -->
+  <path class="flow" d="M290 180 H368"/>
+  <!-- Caddy -> FastAPI -->
+  <path class="flow" d="M550 205 H618"/>
+  <!-- Caddy -> aiogram -->
+  <path class="flow" d="M500 225 V315 H618"/>
+  <!-- Bot chat -> Bot API -->
+  <path class="flow" d="M170 335 V383"/>
+  <!-- Bot API -> Caddy (webhook) -->
+  <path class="flow" d="M290 425 H420 V227"/>
+  <!-- aiogram -> Bot API (replies) -->
+  <path class="flow" d="M620 350 H585 V515 H170 V472"/>
+  <!-- backend -> PostgreSQL -->
+  <path class="flow" d="M727 390 V433"/>
+  <!-- FastAPI -> Mux / Spaces (signed locally) -->
+  <path class="signed" d="M835 190 H928"/>
+  <path class="signed" d="M835 220 H880 V300 H928"/>
+  <!-- Mini App -> external media (signed URLs) -->
+  <path class="signed" d="M170 135 V52 H1150 V133"/>
+  <!-- shared code between FastAPI and aiogram -->
+  <path d="M727 255 V285" stroke="#a07be8" stroke-width="1.6" stroke-dasharray="3 4" fill="none"/>
+
+  <!-- ===================== Cards ===================== -->
+  <!-- Telegram -->
+  <rect class="card" x="50" y="135" width="240" height="90" rx="14"/>
+  <rect x="50" y="135" width="5" height="90" rx="2.5" fill="#8a5ce0"/>
+  <text class="title" x="72" y="170">Mini App</text>
+  <text class="sub" x="72" y="190">React · TypeScript · Tailwind</text>
+  <text class="sub" x="72" y="207">Student UI, EN / UZ</text>
+
+  <rect class="card" x="50" y="255" width="240" height="80" rx="14"/>
+  <rect x="50" y="255" width="5" height="80" rx="2.5" fill="#8a5ce0"/>
+  <text class="title" x="72" y="288">Bot chat</text>
+  <text class="sub" x="72" y="309">/start · access approvals · alerts</text>
+
+  <rect class="card" x="50" y="385" width="240" height="85" rx="14"/>
+  <rect x="50" y="385" width="5" height="85" rx="2.5" fill="#2aa1e0"/>
+  <text class="title" x="72" y="420">Telegram Bot API</text>
+  <text class="sub" x="72" y="441">Delivers updates to the server</text>
+
+  <!-- Droplet -->
+  <rect class="card" x="370" y="135" width="180" height="90" rx="14"/>
+  <rect x="370" y="135" width="5" height="90" rx="2.5" fill="#2fb36d"/>
+  <text class="title" x="390" y="168">Caddy</text>
+  <text class="sub" x="390" y="188">Automatic HTTPS</text>
+  <text class="sub" x="390" y="205">Static files · reverse proxy</text>
+
+  <rect class="card" x="620" y="175" width="215" height="80" rx="14"/>
+  <rect x="620" y="175" width="5" height="80" rx="2.5" fill="#009688"/>
+  <text class="title" x="640" y="207">FastAPI</text>
+  <text class="sub" x="640" y="227">REST API · auth · access rules</text>
+
+  <rect class="card" x="620" y="285" width="215" height="80" rx="14"/>
+  <rect x="620" y="285" width="5" height="80" rx="2.5" fill="#2aa1e0"/>
+  <text class="title" x="640" y="317">aiogram bot</text>
+  <text class="sub" x="640" y="337">Commands · notifications</text>
+
+  <rect class="card" x="620" y="435" width="215" height="75" rx="14"/>
+  <rect x="620" y="435" width="5" height="75" rx="2.5" fill="#4169e1"/>
+  <text class="title" x="640" y="466">PostgreSQL 16</text>
+  <text class="sub" x="640" y="486">Users · courses · progress</text>
+
+  <!-- External -->
+  <rect class="card" x="930" y="135" width="240" height="90" rx="14"/>
+  <rect x="930" y="135" width="5" height="90" rx="2.5" fill="#fa50b5"/>
+  <text class="title" x="952" y="170">Mux</text>
+  <text class="sub" x="952" y="190">Private video streaming</text>
+  <text class="sub" x="952" y="207">Signed playback tokens</text>
+
+  <rect class="card" x="930" y="255" width="240" height="90" rx="14"/>
+  <rect x="930" y="255" width="5" height="90" rx="2.5" fill="#0080ff"/>
+  <text class="title" x="952" y="290">DigitalOcean Spaces</text>
+  <text class="sub" x="952" y="310">Worksheets (PDF)</text>
+  <text class="sub" x="952" y="327">Expiring download links</text>
+
+  <rect x="930" y="375" width="240" height="135" rx="14" fill="none" stroke="#e2d6f8" stroke-dasharray="5 5"/>
+  <text class="sub" x="950" y="404" font-weight="700" fill="#6236b3">Secrets never leave the server</text>
+  <text class="sub" x="950" y="428">Tokens and file links are signed</text>
+  <text class="sub" x="950" y="446">by the API and expire quickly, so</text>
+  <text class="sub" x="950" y="464">a shared link stops working.</text>
+  <text class="sub" x="950" y="490">Correct answers stay server-side.</text>
+
+  <!-- ===================== Labels ===================== -->
+  <rect class="pill" x="300" y="158" width="60" height="20" rx="10"/>
+  <text class="label" x="330" y="172" text-anchor="middle">HTTPS</text>
+
+  <rect class="pill" x="560" y="184" width="46" height="20" rx="10"/>
+  <text class="label" x="583" y="198" text-anchor="middle">/api</text>
+
+  <rect class="pill" x="508" y="294" width="46" height="20" rx="10"/>
+  <text class="label" x="531" y="308" text-anchor="middle">/bot</text>
+
+  <rect class="pill" x="310" y="404" width="76" height="20" rx="10"/>
+  <text class="label" x="348" y="418" text-anchor="middle">webhook</text>
+
+  <rect class="pill" x="370" y="505" width="120" height="20" rx="10"/>
+  <text class="label" x="430" y="519" text-anchor="middle">replies · alerts</text>
+
+  <rect class="pill" x="184" y="349" width="76" height="20" rx="10"/>
+  <text class="label" x="222" y="363" text-anchor="middle">messages</text>
+
+  <rect class="pill" x="738" y="402" width="110" height="20" rx="10"/>
+  <text class="label" x="793" y="416" text-anchor="middle">SQLAlchemy async</text>
+
+  <rect class="pill" x="740" y="260" width="96" height="20" rx="10"/>
+  <text class="label" x="788" y="274" text-anchor="middle">shared services</text>
+
+  <rect class="pill" x="862" y="164" width="56" height="20" rx="10"/>
+  <text class="label" x="890" y="178" text-anchor="middle">signs</text>
+
+  <rect class="pill" x="460" y="42" width="300" height="20" rx="10"/>
+  <text class="label" x="610" y="56" text-anchor="middle">video stream &amp; worksheet downloads (signed URLs)</text>
+
+  <!-- ===================== Legend ===================== -->
+  <path class="flow" d="M40 568 H78"/>
+  <text class="sub" x="88" y="572">Request / data flow</text>
+  <path class="signed" d="M230 568 H268"/>
+  <text class="sub" x="278" y="572">Access through short-lived signed tokens</text>
+</svg>

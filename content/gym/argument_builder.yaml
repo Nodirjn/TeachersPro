@@ -1,0 +1,93 @@
+# Critical Thinking Gym — 2. Argument Builder (PEEL: Point, Explanation, Example, Link)
+# tasks: four sentences in the right order (shown shuffled); why: why this order works.
+# own: the student writes a PEEL argument; keywords mark it as on topic.
+
+activity: argument_builder
+sets:
+  - id: ab-breakfast
+    title: Breakfast and school
+    topic: Health
+    grades: [10, 11]
+    level: beginner
+    tasks:
+      - statement: Students should eat breakfast before school.
+        point: Eating breakfast helps students learn better at school.
+        explanation: This is because the brain needs energy to concentrate after a long night.
+        example: For example, students who eat porridge or eggs in the morning often feel less tired in the first lesson.
+        link: Therefore, a good breakfast is an easy way for students to improve their results.
+      - statement: Every school should have a library.
+        point: A school library gives every student free access to books.
+        explanation: This matters because not all families can buy books for their children.
+        example: For instance, a student who cannot afford novels can still read twenty books a year from the library.
+        link: This is why a library makes education fairer for all students.
+    why: >-
+      A PEEL paragraph starts with the main idea (Point), then says why it is true
+      (Explanation), shows it in real life (Example) and finally connects back to the
+      question (Link). Words like "This is because", "For example" and "Therefore" are
+      clues to the order.
+    own:
+      statement: Teenagers should do sport every week.
+      keywords: [sport, exercise, health, healthy, fit, body, energy, stress, team, friends, week, active]
+      model:
+        point: Teenagers should do sport every week because it keeps them healthy.
+        explanation: Regular exercise makes the heart stronger and reduces stress after long school days.
+        example: For example, my cousin started playing football twice a week and now he sleeps better and feels calmer before exams.
+        link: Therefore, weekly sport is a simple habit that helps teenagers both in body and in mind.
+
+  - id: ab-public-transport
+    title: Public transport
+    topic: City life
+    grades: [10, 11]
+    level: intermediate
+    tasks:
+      - statement: Cities should make public transport free.
+        point: Free public transport would reduce traffic in city centres.
+        explanation: If buses and the metro cost nothing, many drivers would leave their cars at home.
+        example: When one European city made its buses free, car journeys in the centre fell noticeably within a year.
+        link: For this reason, free transport could make cities cleaner and less crowded.
+      - statement: Bicycles should have their own lanes in every city.
+        point: Separate bike lanes make cycling much safer.
+        explanation: Cyclists who share the road with cars and buses are at high risk of accidents.
+        example: In cities with protected lanes, such as Copenhagen, cycling accidents are far less common.
+        link: Consequently, bike lanes would encourage more people to cycle without fear.
+    why: >-
+      The Point makes a claim, the Explanation shows the cause and effect, the Example
+      gives evidence from the real world, and the Link returns to the statement and
+      shows the result.
+    own:
+      statement: Cars should not be allowed in city centres.
+      keywords: [car, cars, city, centre, traffic, pollution, air, walk, bus, metro, shop, business, noise, safe]
+      model:
+        point: Banning cars from city centres would make the air cleaner.
+        explanation: Fewer engines mean fewer exhaust gases in the streets where people walk and shop.
+        example: For instance, after some streets in central Tashkent became pedestrian on holidays, families could walk there without breathing heavy traffic fumes.
+        link: Therefore, car-free centres could make cities healthier places to live.
+
+  - id: ab-ai-homework
+    title: AI and homework
+    topic: Technology
+    grades: [11]
+    level: advanced
+    tasks:
+      - statement: Students should be allowed to use AI tools for homework.
+        point: AI tools can act as a personal tutor when no teacher is available.
+        explanation: A student can ask the same question many times and get an explanation at their own speed.
+        example: A learner who is stuck on a maths problem at 10 p.m. can ask an AI assistant to explain each step.
+        link: Used this way, AI supports learning rather than replacing it.
+      - statement: Schools should teach students how to check information online.
+        point: Learning to check sources protects students from false information.
+        explanation: Much online content is written to attract clicks, not to tell the truth.
+        example: A student who compares three reliable websites before sharing a news story is less likely to spread a rumour.
+        link: For this reason, information checking is as important today as reading and writing.
+    why: >-
+      Advanced PEEL paragraphs often have no obvious linking words, so look at the
+      logic: the claim must come first, the cause-and-effect before the evidence, and
+      the conclusion that answers the statement last.
+    own:
+      statement: Online learning can replace classroom teaching.
+      keywords: [online, internet, classroom, teacher, student, lesson, video, interact, discipline, home, school, social, flexible, technology]
+      model:
+        point: Online learning cannot fully replace the classroom because students need direct interaction.
+        explanation: In a classroom, a teacher can notice confusion immediately and change the explanation, which is harder through a screen.
+        example: During the pandemic, many students in our school said they understood less in video lessons because they were afraid to interrupt.
+        link: Therefore, online learning works best as an addition to classroom teaching, not a replacement.

@@ -1,0 +1,78 @@
+# Critical Thinking Gym — 1. The Why Ladder
+# Opinion → reason → explanation → example → complete argument → reflection.
+# Every set: id, title, topic, grades, level (beginner | intermediate | advanced),
+# statement, keywords (words that show a reply is on topic), reasons (answer bank:
+# ideas with keywords, used to recognise relevant reasons — original ideas are never
+# marked wrong), model (a model argument shown after submitting).
+
+activity: why_ladder
+sets:
+  - id: wl-homework
+    title: Homework every day
+    topic: School life
+    grades: [10, 11]
+    level: beginner
+    statement: Students should get homework every day.
+    keywords: [homework, school, study, students, learn, practice, time, teacher, lesson, exam, free time, tired, rest, family]
+    reasons:
+      - idea: Homework helps students practise what they learn in class.
+        keywords: [practice, practise, remember, revise, review, learn, understand]
+      - idea: Daily homework builds good study habits.
+        keywords: [habit, routine, discipline, responsible, organised, every day]
+      - idea: Too much homework leaves no time for rest, sport or family.
+        keywords: [rest, tired, sleep, free time, hobby, sport, family, stress]
+      - idea: Homework helps students get ready for exams.
+        keywords: [exam, test, grade, result, prepare]
+    model: >-
+      I agree that students should get some homework every day. The main reason is
+      that short daily tasks help us remember what we learned in class. This happens
+      because we practise the new words and rules again at home, so they stay in our
+      memory. For example, when my English teacher gives us ten new words every
+      evening, I remember most of them in the test on Friday.
+
+  - id: wl-phones
+    title: Phones in the classroom
+    topic: Technology
+    grades: [10, 11]
+    level: intermediate
+    statement: Mobile phones should be allowed in lessons.
+    keywords: [phone, mobile, lesson, class, students, teacher, internet, dictionary, distract, attention, learn, games, social media, notification]
+    reasons:
+      - idea: Phones give quick access to dictionaries and information.
+        keywords: [dictionary, translate, search, information, internet, google, app]
+      - idea: Phones distract students from the lesson.
+        keywords: [distract, attention, focus, concentrate, games, social media, notification, message]
+      - idea: Phones can be used for learning apps and quizzes.
+        keywords: [app, quiz, kahoot, learning, video, presentation]
+      - idea: Phones can lead to cheating in tests.
+        keywords: [cheat, copy, test, exam]
+    model: >-
+      I disagree that phones should be allowed in lessons without rules. The main
+      reason is that notifications break students' concentration. This means that a
+      student who checks one message can miss an important explanation and then
+      struggle with the homework. For example, in our class a friend of mine missed
+      the teacher's instructions for a project because he was reading a group chat.
+
+  - id: wl-uni-abroad
+    title: Studying abroad
+    topic: Education
+    grades: [11]
+    level: advanced
+    statement: Studying at a university abroad is more valuable than studying in your own country.
+    keywords: [abroad, university, country, foreign, culture, language, experience, cost, expensive, family, job, career, degree, independent, home]
+    reasons:
+      - idea: Studying abroad improves language skills and independence.
+        keywords: [language, english, independent, independence, confidence, alone]
+      - idea: International experience can help with future careers.
+        keywords: [career, job, employer, cv, international, network, opportunity]
+      - idea: Studying abroad is expensive and far from family.
+        keywords: [expensive, cost, money, family, homesick, far, loan]
+      - idea: Local universities understand the needs of the local job market.
+        keywords: [local, job market, home, country, economy, connections]
+    model: >-
+      I partly agree. Studying abroad can be more valuable because students are forced
+      to use another language every day and solve problems on their own. As a result,
+      they often become more confident and independent than students who stay at home.
+      For instance, a graduate from Tashkent who studied in Korea may find it easier
+      to work for an international company. However, this value depends on the cost,
+      so a strong local university can be a wiser choice for many families.

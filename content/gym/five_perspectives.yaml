@@ -1,0 +1,94 @@
+# Critical Thinking Gym — 7. One Topic, Five Perspectives
+# For each perspective the student gives at least one advantage and one disadvantage
+# (notes are fine), can add an explanation, then chooses the most important
+# perspective and justifies the choice. keywords per perspective recognise relevant
+# ideas; samples are shown after submitting.
+
+activity: five_perspectives
+sets:
+  - id: fp-part-time
+    title: Teenagers and part-time jobs
+    topic: Work
+    grades: [10, 11]
+    level: beginner
+    statement: Should teenagers have part-time jobs?
+    keywords: [job, work, money, teen, teenager, study, school, time, experience, skill]
+    perspectives:
+      individual:
+        keywords: [money, skill, responsible, confidence, experience, tired, stress, time, independent]
+        advantage: Earn own money and become more responsible.
+        disadvantage: Less time for rest, hobbies and friends.
+      family:
+        keywords: [parents, family, help, money, home, together, worry, support]
+        advantage: Can help the family with costs.
+        disadvantage: Less time together at home; parents may worry.
+      education:
+        keywords: [study, homework, grades, exam, school, learn, tired, skill]
+        advantage: Learns real-life skills not taught at school.
+        disadvantage: Homework and exam results may suffer.
+      society:
+        keywords: [shop, business, worker, service, community, economy, adult, job]
+        advantage: Local businesses get workers; young people learn about society.
+        disadvantage: Young workers may take jobs from adults or be treated unfairly.
+      government:
+        keywords: [law, rule, tax, age, protect, safe, hours, control]
+        advantage: Fewer young people depend on state support; more people pay taxes.
+        disadvantage: Must make and check laws to protect young workers.
+
+  - id: fp-online-school
+    title: Online school
+    topic: Education
+    grades: [10, 11]
+    level: intermediate
+    statement: Should secondary schools teach some lessons online?
+    keywords: [online, internet, lesson, school, teacher, student, home, computer, video, learn]
+    perspectives:
+      individual:
+        keywords: [flexible, time, home, pace, lonely, discipline, focus, screen, eyes]
+        advantage: Learn at own pace and from home.
+        disadvantage: Harder to concentrate; feel lonely; screen time.
+      family:
+        keywords: [parents, internet, computer, cost, help, home, travel, supervise]
+        advantage: Less travel time and cost.
+        disadvantage: Families need computers and internet; parents must supervise.
+      education:
+        keywords: [teacher, explain, question, interaction, quality, video, record, repeat]
+        advantage: Recorded lessons can be watched again.
+        disadvantage: Less interaction and practical work with teachers.
+      society:
+        keywords: [equal, village, rural, access, digital, friends, social]
+        advantage: Students in villages can join lessons from top teachers.
+        disadvantage: Students without internet are left behind; fewer social skills.
+      government:
+        keywords: [budget, money, internet, infrastructure, investment, school, building]
+        advantage: Could save money on buildings and transport.
+        disadvantage: Must invest in internet and devices for everyone.
+
+  - id: fp-plastic-ban
+    title: Banning plastic bags
+    topic: Environment
+    grades: [11]
+    level: advanced
+    statement: Should the government ban single-use plastic bags?
+    keywords: [plastic, bag, ban, environment, pollution, shop, waste, nature, government]
+    perspectives:
+      individual:
+        keywords: [habit, convenient, carry, remember, reusable, cost, buy]
+        advantage: Encourages healthier habits like reusable bags.
+        disadvantage: Less convenient; need to remember a bag.
+      family:
+        keywords: [shopping, cost, bags, children, example, home]
+        advantage: Children learn to care for nature from parents' example.
+        disadvantage: Extra cost of buying reusable bags.
+      education:
+        keywords: [awareness, learn, school, project, campaign, teach]
+        advantage: Schools can run awareness projects about waste.
+        disadvantage: Without education, people may just use other plastic.
+      society:
+        keywords: [rubbish, litter, street, river, animals, clean, shop, business]
+        advantage: Cleaner streets and rivers; animals are safer.
+        disadvantage: Plastic-bag producers and small shops lose money.
+      government:
+        keywords: [law, control, fine, police, check, cost, clean-up, tax]
+        advantage: Lower clean-up costs.
+        disadvantage: Needs to control shops and fine those who break the law.
